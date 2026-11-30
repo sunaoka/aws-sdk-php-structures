@@ -15,6 +15,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $SecondarySubnetId
  * @property string|null $SecondaryNetworkId
  * @property 'secondary'|null $InterfaceType
+ * @property list<InstanceSecondaryInterfaceIpv6Address>|null $Ipv6Addresses
+ * @property 'access'|null $VlanMode
  */
 class InstanceSecondaryInterface extends Shape
 {
@@ -29,7 +31,9 @@ class InstanceSecondaryInterface extends Shape
      *     Status?: 'available'|'in-use'|null,
      *     SecondarySubnetId?: string|null,
      *     SecondaryNetworkId?: string|null,
-     *     InterfaceType?: 'secondary'|null
+     *     InterfaceType?: 'secondary'|null,
+     *     Ipv6Addresses?: list<InstanceSecondaryInterfaceIpv6Address>|null,
+     *     VlanMode?: 'access'|null
      * } $args
      */
     public function __construct(array $args = [])

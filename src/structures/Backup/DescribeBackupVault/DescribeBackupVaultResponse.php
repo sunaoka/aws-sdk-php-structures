@@ -7,7 +7,7 @@ use Sunaoka\Aws\Structures\Response;
 /**
  * @property string|null $BackupVaultName
  * @property string|null $BackupVaultArn
- * @property 'BACKUP_VAULT'|'LOGICALLY_AIR_GAPPED_BACKUP_VAULT'|'RESTORE_ACCESS_BACKUP_VAULT'|null $VaultType
+ * @property 'BACKUP_VAULT'|'LOGICALLY_AIR_GAPPED_BACKUP_VAULT'|'RESTORE_ACCESS_BACKUP_VAULT'|'LOCAL_BACKUP_VAULT'|null $VaultType
  * @property 'CREATING'|'AVAILABLE'|'FAILED'|null $VaultState
  * @property string|null $EncryptionKeyArn
  * @property \Aws\Api\DateTimeResult|null $CreationDate
@@ -22,6 +22,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $MpaSessionArn
  * @property Shapes\LatestMpaApprovalTeamUpdate|null $LatestMpaApprovalTeamUpdate
  * @property 'AWS_OWNED_KMS_KEY'|'CUSTOMER_MANAGED_KMS_KEY'|null $EncryptionKeyType
+ * @property string|null $ApplianceArn
  */
 class DescribeBackupVaultResponse extends Response
 {

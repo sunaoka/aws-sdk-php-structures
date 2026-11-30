@@ -12,6 +12,7 @@ class BackupClient extends \Aws\Backup\BackupClient
     use CreateBackupVault\CreateBackupVaultTrait;
     use CreateFramework\CreateFrameworkTrait;
     use CreateLegalHold\CreateLegalHoldTrait;
+    use CreateLocalBackupVault\CreateLocalBackupVaultTrait;
     use CreateLogicallyAirGappedBackupVault\CreateLogicallyAirGappedBackupVaultTrait;
     use CreateReportPlan\CreateReportPlanTrait;
     use CreateRestoreAccessBackupVault\CreateRestoreAccessBackupVaultTrait;

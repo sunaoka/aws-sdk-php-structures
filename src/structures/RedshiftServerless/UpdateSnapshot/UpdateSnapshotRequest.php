@@ -5,15 +5,15 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\UpdateSnapshot;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property int|null $retentionPeriod
  * @property string $snapshotName
+ * @property int|null $retentionPeriod
  */
 class UpdateSnapshotRequest extends Request
 {
     /**
      * @param array{
-     *     retentionPeriod?: int|null,
-     *     snapshotName: string
+     *     snapshotName: string,
+     *     retentionPeriod?: int|null
      * } $args
      */
     public function __construct(array $args)

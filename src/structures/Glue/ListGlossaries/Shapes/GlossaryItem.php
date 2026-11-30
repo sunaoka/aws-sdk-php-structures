@@ -8,6 +8,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $Id
  * @property string|null $Name
  * @property string|null $Description
+ * @property \Aws\Api\DateTimeResult|null $CreatedAt
+ * @property \Aws\Api\DateTimeResult|null $UpdatedAt
  */
 class GlossaryItem extends Shape
 {
@@ -15,7 +17,9 @@ class GlossaryItem extends Shape
      * @param array{
      *     Id?: string|null,
      *     Name?: string|null,
-     *     Description?: string|null
+     *     Description?: string|null,
+     *     CreatedAt?: \Aws\Api\DateTimeResult|null,
+     *     UpdatedAt?: \Aws\Api\DateTimeResult|null
      * } $args
      */
     public function __construct(array $args = [])

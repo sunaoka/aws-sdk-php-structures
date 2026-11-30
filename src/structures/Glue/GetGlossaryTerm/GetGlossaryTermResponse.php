@@ -10,6 +10,8 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $Name
  * @property string|null $ShortDescription
  * @property string|null $LongDescription
+ * @property \Aws\Api\DateTimeResult|null $CreatedAt
+ * @property \Aws\Api\DateTimeResult|null $UpdatedAt
  */
 class GetGlossaryTermResponse extends Response
 {

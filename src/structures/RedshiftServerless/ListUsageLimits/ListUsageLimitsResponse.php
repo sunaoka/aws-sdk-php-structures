@@ -5,8 +5,8 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\ListUsageLimits;
 use Sunaoka\Aws\Structures\Response;
 
 /**
- * @property string|null $nextToken
  * @property list<Shapes\UsageLimit>|null $usageLimits
+ * @property string|null $nextToken
  */
 class ListUsageLimitsResponse extends Response
 {

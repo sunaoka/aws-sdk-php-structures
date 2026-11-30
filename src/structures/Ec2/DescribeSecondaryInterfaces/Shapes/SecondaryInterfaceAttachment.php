@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property \Aws\Api\DateTimeResult|null $AttachTime
  * @property bool|null $DeleteOnTermination
  * @property int|null $DeviceIndex
+ * @property int|null $EnaQueueCount
  * @property string|null $InstanceId
  * @property string|null $InstanceOwnerId
  * @property int|null $NetworkCardIndex
@@ -22,6 +23,7 @@ class SecondaryInterfaceAttachment extends Shape
      *     AttachTime?: \Aws\Api\DateTimeResult|null,
      *     DeleteOnTermination?: bool|null,
      *     DeviceIndex?: int|null,
+     *     EnaQueueCount?: int|null,
      *     InstanceId?: string|null,
      *     InstanceOwnerId?: string|null,
      *     NetworkCardIndex?: int|null,

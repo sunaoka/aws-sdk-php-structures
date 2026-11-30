@@ -35,6 +35,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $IpAddressType
  * @property bool|null $MultiAZ
  * @property bool|null $ExtraComputeForAutomaticOptimization
+ * @property Shapes\IdentityConfiguration|null $IdentityConfiguration
  */
 class ModifyClusterRequest extends Request
 {
@@ -69,7 +70,8 @@ class ModifyClusterRequest extends Request
      *     MasterPasswordSecretKmsKeyId?: string|null,
      *     IpAddressType?: string|null,
      *     MultiAZ?: bool|null,
-     *     ExtraComputeForAutomaticOptimization?: bool|null
+     *     ExtraComputeForAutomaticOptimization?: bool|null,
+     *     IdentityConfiguration?: Shapes\IdentityConfiguration|null
      * } $args
      */
     public function __construct(array $args)

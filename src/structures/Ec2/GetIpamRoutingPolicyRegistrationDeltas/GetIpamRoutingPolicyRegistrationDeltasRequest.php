@@ -11,7 +11,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property \Aws\Api\DateTimeResult|null $StartTime
  * @property \Aws\Api\DateTimeResult|null $EndTime
  * @property 'forward'|'reverse'|null $ChronologicalOrder
- * @property int<5, 1000>|null $MaxResults
+ * @property int<1, 1000>|null $MaxResults
  * @property string|null $NextToken
  */
 class GetIpamRoutingPolicyRegistrationDeltasRequest extends Request
@@ -24,7 +24,7 @@ class GetIpamRoutingPolicyRegistrationDeltasRequest extends Request
      *     StartTime?: \Aws\Api\DateTimeResult|null,
      *     EndTime?: \Aws\Api\DateTimeResult|null,
      *     ChronologicalOrder?: 'forward'|'reverse'|null,
-     *     MaxResults?: int<5, 1000>|null,
+     *     MaxResults?: int<1, 1000>|null,
      *     NextToken?: string|null
      * } $args
      */

@@ -1,0 +1,13 @@
+<?php
+
+namespace Sunaoka\Aws\Structures\Ec2\DeleteVirtualEdgeNetworkGatewayRouteTable;
+
+use Sunaoka\Aws\Structures\Response;
+
+/**
+ * @property Shapes\VirtualEdgeNetworkGatewayRouteTable|null $VirtualEdgeNetworkGatewayRouteTable
+ * @property string|null $ClientToken
+ */
+class DeleteVirtualEdgeNetworkGatewayRouteTableResponse extends Response
+{
+}

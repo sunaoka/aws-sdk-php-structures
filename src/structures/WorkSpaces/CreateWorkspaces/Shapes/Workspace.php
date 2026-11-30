@@ -25,6 +25,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<RelatedWorkspaceProperties>|null $RelatedWorkspaces
  * @property DataReplicationSettings|null $DataReplicationSettings
  * @property list<StandbyWorkspacesProperties>|null $StandbyWorkspacesProperties
+ * @property 'PERSONAL'|'AGENTIC'|null $WorkspaceCategory
  */
 class Workspace extends Shape
 {
@@ -49,7 +50,8 @@ class Workspace extends Shape
      *     ModificationStates?: list<ModificationState>|null,
      *     RelatedWorkspaces?: list<RelatedWorkspaceProperties>|null,
      *     DataReplicationSettings?: DataReplicationSettings|null,
-     *     StandbyWorkspacesProperties?: list<StandbyWorkspacesProperties>|null
+     *     StandbyWorkspacesProperties?: list<StandbyWorkspacesProperties>|null,
+     *     WorkspaceCategory?: 'PERSONAL'|'AGENTIC'|null
      * } $args
      */
     public function __construct(array $args = [])

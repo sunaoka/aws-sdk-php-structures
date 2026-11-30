@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property 'ON_DEMAND'|'SCHEDULED'|null $RunType
  * @property array<string, Shapes\Document>|null $OverrideParameters
  * @property Shapes\WorkflowRunDetail|null $RunDetail
+ * @property Shapes\OnBehalfOfDetails|null $OnBehalfOf
  */
 class GetWorkflowRunResponse extends Response
 {

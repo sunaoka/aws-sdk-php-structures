@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $ScheduleExpressionTimezone
  * @property list<IndexAction>|null $IndexActions
  * @property list<ScanAction>|null $ScanActions
+ * @property LocalBackupConfiguration|null $LocalBackupConfiguration
  */
 class BackupRule extends Shape
 {
@@ -37,7 +38,8 @@ class BackupRule extends Shape
      *     EnableContinuousBackup?: bool|null,
      *     ScheduleExpressionTimezone?: string|null,
      *     IndexActions?: list<IndexAction>|null,
-     *     ScanActions?: list<ScanAction>|null
+     *     ScanActions?: list<ScanAction>|null,
+     *     LocalBackupConfiguration?: LocalBackupConfiguration|null
      * } $args
      */
     public function __construct(array $args)

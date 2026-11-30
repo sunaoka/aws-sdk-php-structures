@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<DeltaTarget>|null $DeltaTargets
  * @property list<IcebergTarget>|null $IcebergTargets
  * @property list<HudiTarget>|null $HudiTargets
+ * @property list<LineageTarget>|null $LineageTargets
  */
 class CrawlerTargets extends Shape
 {
@@ -25,7 +26,8 @@ class CrawlerTargets extends Shape
      *     CatalogTargets?: list<CatalogTarget>|null,
      *     DeltaTargets?: list<DeltaTarget>|null,
      *     IcebergTargets?: list<IcebergTarget>|null,
-     *     HudiTargets?: list<HudiTarget>|null
+     *     HudiTargets?: list<HudiTarget>|null,
+     *     LineageTargets?: list<LineageTarget>|null
      * } $args
      */
     public function __construct(array $args = [])

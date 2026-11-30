@@ -6,7 +6,7 @@ use Sunaoka\Aws\Structures\Request;
 
 /**
  * @property bool|null $DryRun
- * @property int<5, 1000>|null $MaxResults
+ * @property int<1, 1000>|null $MaxResults
  * @property string|null $NextToken
  * @property string $IpamPolicyId
  * @property list<Shapes\Filter>|null $Filters
@@ -16,7 +16,7 @@ class GetIpamPolicyOrganizationTargetsRequest extends Request
     /**
      * @param array{
      *     DryRun?: bool|null,
-     *     MaxResults?: int<5, 1000>|null,
+     *     MaxResults?: int<1, 1000>|null,
      *     NextToken?: string|null,
      *     IpamPolicyId: string,
      *     Filters?: list<Shapes\Filter>|null

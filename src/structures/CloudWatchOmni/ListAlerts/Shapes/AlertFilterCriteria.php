@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<string>|null $ids
  * @property list<'OK'|'WARNING'|'CRITICAL'|'NODATA'>|null $stateValue
  * @property bool|null $notificationsEnabled
+ * @property list<string>|null $sloIds
  */
 class AlertFilterCriteria extends Shape
 {
@@ -19,7 +20,8 @@ class AlertFilterCriteria extends Shape
      *     namePrefix?: string|null,
      *     ids?: list<string>|null,
      *     stateValue?: list<'OK'|'WARNING'|'CRITICAL'|'NODATA'>|null,
-     *     notificationsEnabled?: bool|null
+     *     notificationsEnabled?: bool|null,
+     *     sloIds?: list<string>|null
      * } $args
      */
     public function __construct(array $args = [])

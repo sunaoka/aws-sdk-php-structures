@@ -6,6 +6,7 @@ class EfsClient extends \Aws\Efs\EfsClient
 {
     use CreateAccessPoint\CreateAccessPointTrait;
     use CreateFileSystem\CreateFileSystemTrait;
+    use CreateMountSession\CreateMountSessionTrait;
     use CreateMountTarget\CreateMountTargetTrait;
     use CreateReplicationConfiguration\CreateReplicationConfigurationTrait;
     use CreateTags\CreateTagsTrait;

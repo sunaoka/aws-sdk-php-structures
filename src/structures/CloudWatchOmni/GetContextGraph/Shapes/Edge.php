@@ -12,7 +12,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<string>|null $operations
  * @property EdgeProperties|null $edgeProperties
  * @property array<string, string>|null $telemetryAttributes
- * @property list<'LOGS'|'METRICS'|'TRACES'|'CONFIG'|'UNKNOWN'>|null $signalTypes
+ * @property list<'LOGS'|'METRICS'|'TRACES'|'CONFIG'|'UNKNOWN'|'PROFILES'>|null $signalTypes
  * @property list<'VPC_FLOW_LOG'|'CLOUDTRAIL'|'IAM_POLICY'|'CODE_SEMANTICS'|'TELEMETRY'|'AZURE_VNET_FLOW_LOG'|'ELB_ACCESS_LOG'|'CLOUDFRONT_ACCESS_LOG'|'S3_ACCESS_LOG'|'WAF_ACCESS_LOG'|'AWS_INTEGRATION'|'CONFIG'>|null $sources
  * @property Metadata|null $metadata
  * @property \Aws\Api\DateTimeResult|null $firstObservedAt
@@ -29,7 +29,7 @@ class Edge extends Shape
      *     operations?: list<string>|null,
      *     edgeProperties?: EdgeProperties|null,
      *     telemetryAttributes?: array<string, string>|null,
-     *     signalTypes?: list<'LOGS'|'METRICS'|'TRACES'|'CONFIG'|'UNKNOWN'>|null,
+     *     signalTypes?: list<'LOGS'|'METRICS'|'TRACES'|'CONFIG'|'UNKNOWN'|'PROFILES'>|null,
      *     sources?: list<'VPC_FLOW_LOG'|'CLOUDTRAIL'|'IAM_POLICY'|'CODE_SEMANTICS'|'TELEMETRY'|'AZURE_VNET_FLOW_LOG'|'ELB_ACCESS_LOG'|'CLOUDFRONT_ACCESS_LOG'|'S3_ACCESS_LOG'|'WAF_ACCESS_LOG'|'AWS_INTEGRATION'|'CONFIG'>|null,
      *     metadata?: Metadata|null,
      *     firstObservedAt?: \Aws\Api\DateTimeResult|null,

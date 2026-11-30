@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool|null $DryRun
  * @property string $IpamInternetRegistryAssociationId
  * @property string|null $Cidr
- * @property int<5, 1000>|null $MaxResults
+ * @property int<1, 1000>|null $MaxResults
  * @property string|null $NextToken
  */
 class GetIpamRouteOriginAuthorizationsRequest extends Request
@@ -18,7 +18,7 @@ class GetIpamRouteOriginAuthorizationsRequest extends Request
      *     DryRun?: bool|null,
      *     IpamInternetRegistryAssociationId: string,
      *     Cidr?: string|null,
-     *     MaxResults?: int<5, 1000>|null,
+     *     MaxResults?: int<1, 1000>|null,
      *     NextToken?: string|null
      * } $args
      */

@@ -5,19 +5,19 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\CreateSnapshotCopyConfigurat
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property string|null $destinationKmsKeyId
- * @property string $destinationRegion
  * @property string $namespaceName
+ * @property string $destinationRegion
  * @property int|null $snapshotRetentionPeriod
+ * @property string|null $destinationKmsKeyId
  */
 class CreateSnapshotCopyConfigurationRequest extends Request
 {
     /**
      * @param array{
-     *     destinationKmsKeyId?: string|null,
-     *     destinationRegion: string,
      *     namespaceName: string,
-     *     snapshotRetentionPeriod?: int|null
+     *     destinationRegion: string,
+     *     snapshotRetentionPeriod?: int|null,
+     *     destinationKmsKeyId?: string|null
      * } $args
      */
     public function __construct(array $args)

@@ -6,16 +6,16 @@ use Sunaoka\Aws\Structures\Request;
 
 /**
  * @property int $capacity
- * @property string|null $clientToken
  * @property string $offeringId
+ * @property string|null $clientToken
  */
 class CreateReservationRequest extends Request
 {
     /**
      * @param array{
      *     capacity: int,
-     *     clientToken?: string|null,
-     *     offeringId: string
+     *     offeringId: string,
+     *     clientToken?: string|null
      * } $args
      */
     public function __construct(array $args)

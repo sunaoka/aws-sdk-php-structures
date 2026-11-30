@@ -10,6 +10,7 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use AcceptTransitGatewayClientVpnAttachment\AcceptTransitGatewayClientVpnAttachmentTrait;
     use AcceptTransitGatewayMulticastDomainAssociations\AcceptTransitGatewayMulticastDomainAssociationsTrait;
     use AcceptTransitGatewayPeeringAttachment\AcceptTransitGatewayPeeringAttachmentTrait;
+    use AcceptTransitGatewaySseConnectAttachment\AcceptTransitGatewaySseConnectAttachmentTrait;
     use AcceptTransitGatewayVpcAttachment\AcceptTransitGatewayVpcAttachmentTrait;
     use AcceptVpcEndpointConnections\AcceptVpcEndpointConnectionsTrait;
     use AcceptVpcPeeringConnection\AcceptVpcPeeringConnectionTrait;
@@ -140,6 +141,9 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use CreateRouteServerPeer\CreateRouteServerPeerTrait;
     use CreateRouteTable\CreateRouteTableTrait;
     use CreateSecondaryNetwork\CreateSecondaryNetworkTrait;
+    use CreateSecondaryNetworkAcl\CreateSecondaryNetworkAclTrait;
+    use CreateSecondaryNetworkAclAssociation\CreateSecondaryNetworkAclAssociationTrait;
+    use CreateSecondaryNetworkAclEntries\CreateSecondaryNetworkAclEntriesTrait;
     use CreateSecondarySubnet\CreateSecondarySubnetTrait;
     use CreateSecurityGroup\CreateSecurityGroupTrait;
     use CreateSnapshot\CreateSnapshotTrait;
@@ -172,6 +176,12 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use CreateVerifiedAccessGroup\CreateVerifiedAccessGroupTrait;
     use CreateVerifiedAccessInstance\CreateVerifiedAccessInstanceTrait;
     use CreateVerifiedAccessTrustProvider\CreateVerifiedAccessTrustProviderTrait;
+    use CreateVirtualEdgeNetworkGateway\CreateVirtualEdgeNetworkGatewayTrait;
+    use CreateVirtualEdgeNetworkGatewayAllowedAdvertisement\CreateVirtualEdgeNetworkGatewayAllowedAdvertisementTrait;
+    use CreateVirtualEdgeNetworkGatewayRouteTable\CreateVirtualEdgeNetworkGatewayRouteTableTrait;
+    use CreateVirtualEdgeNetworkGatewayRouteTableAssociation\CreateVirtualEdgeNetworkGatewayRouteTableAssociationTrait;
+    use CreateVirtualEdgeNetworkGatewayRoutes\CreateVirtualEdgeNetworkGatewayRoutesTrait;
+    use CreateVirtualEdgeNetworkRouteServerPeer\CreateVirtualEdgeNetworkRouteServerPeerTrait;
     use CreateVolume\CreateVolumeTrait;
     use CreateVpc\CreateVpcTrait;
     use CreateVpcBlockPublicAccessExclusion\CreateVpcBlockPublicAccessExclusionTrait;
@@ -242,6 +252,9 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use DeleteRouteServerPeer\DeleteRouteServerPeerTrait;
     use DeleteRouteTable\DeleteRouteTableTrait;
     use DeleteSecondaryNetwork\DeleteSecondaryNetworkTrait;
+    use DeleteSecondaryNetworkAcl\DeleteSecondaryNetworkAclTrait;
+    use DeleteSecondaryNetworkAclAssociation\DeleteSecondaryNetworkAclAssociationTrait;
+    use DeleteSecondaryNetworkAclEntries\DeleteSecondaryNetworkAclEntriesTrait;
     use DeleteSecondarySubnet\DeleteSecondarySubnetTrait;
     use DeleteSecurityGroup\DeleteSecurityGroupTrait;
     use DeleteSnapshot\DeleteSnapshotTrait;
@@ -273,6 +286,12 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use DeleteVerifiedAccessGroup\DeleteVerifiedAccessGroupTrait;
     use DeleteVerifiedAccessInstance\DeleteVerifiedAccessInstanceTrait;
     use DeleteVerifiedAccessTrustProvider\DeleteVerifiedAccessTrustProviderTrait;
+    use DeleteVirtualEdgeNetworkGateway\DeleteVirtualEdgeNetworkGatewayTrait;
+    use DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement\DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementTrait;
+    use DeleteVirtualEdgeNetworkGatewayRouteTable\DeleteVirtualEdgeNetworkGatewayRouteTableTrait;
+    use DeleteVirtualEdgeNetworkGatewayRouteTableAssociation\DeleteVirtualEdgeNetworkGatewayRouteTableAssociationTrait;
+    use DeleteVirtualEdgeNetworkGatewayRoutes\DeleteVirtualEdgeNetworkGatewayRoutesTrait;
+    use DeleteVirtualEdgeNetworkRouteServerPeer\DeleteVirtualEdgeNetworkRouteServerPeerTrait;
     use DeleteVolume\DeleteVolumeTrait;
     use DeleteVpc\DeleteVpcTrait;
     use DeleteVpcBlockPublicAccessExclusion\DeleteVpcBlockPublicAccessExclusionTrait;
@@ -426,6 +445,9 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use DescribeScheduledInstanceAvailability\DescribeScheduledInstanceAvailabilityTrait;
     use DescribeScheduledInstances\DescribeScheduledInstancesTrait;
     use DescribeSecondaryInterfaces\DescribeSecondaryInterfacesTrait;
+    use DescribeSecondaryNetworkAclAssociations\DescribeSecondaryNetworkAclAssociationsTrait;
+    use DescribeSecondaryNetworkAclEntries\DescribeSecondaryNetworkAclEntriesTrait;
+    use DescribeSecondaryNetworkAcls\DescribeSecondaryNetworkAclsTrait;
     use DescribeSecondaryNetworks\DescribeSecondaryNetworksTrait;
     use DescribeSecondarySubnets\DescribeSecondarySubnetsTrait;
     use DescribeSecurityGroupReferences\DescribeSecurityGroupReferencesTrait;
@@ -468,6 +490,14 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use DescribeVerifiedAccessInstanceLoggingConfigurations\DescribeVerifiedAccessInstanceLoggingConfigurationsTrait;
     use DescribeVerifiedAccessInstances\DescribeVerifiedAccessInstancesTrait;
     use DescribeVerifiedAccessTrustProviders\DescribeVerifiedAccessTrustProvidersTrait;
+    use DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements\DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsTrait;
+    use DescribeVirtualEdgeNetworkGatewayRouteTableAssociations\DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsTrait;
+    use DescribeVirtualEdgeNetworkGatewayRouteTableFib\DescribeVirtualEdgeNetworkGatewayRouteTableFibTrait;
+    use DescribeVirtualEdgeNetworkGatewayRouteTableRib\DescribeVirtualEdgeNetworkGatewayRouteTableRibTrait;
+    use DescribeVirtualEdgeNetworkGatewayRouteTables\DescribeVirtualEdgeNetworkGatewayRouteTablesTrait;
+    use DescribeVirtualEdgeNetworkGatewayRoutes\DescribeVirtualEdgeNetworkGatewayRoutesTrait;
+    use DescribeVirtualEdgeNetworkGateways\DescribeVirtualEdgeNetworkGatewaysTrait;
+    use DescribeVirtualEdgeNetworkRouteServerPeers\DescribeVirtualEdgeNetworkRouteServerPeersTrait;
     use DescribeVolumeAttribute\DescribeVolumeAttributeTrait;
     use DescribeVolumeStatus\DescribeVolumeStatusTrait;
     use DescribeVolumes\DescribeVolumesTrait;
@@ -774,6 +804,7 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use RejectTransitGatewayClientVpnAttachment\RejectTransitGatewayClientVpnAttachmentTrait;
     use RejectTransitGatewayMulticastDomainAssociations\RejectTransitGatewayMulticastDomainAssociationsTrait;
     use RejectTransitGatewayPeeringAttachment\RejectTransitGatewayPeeringAttachmentTrait;
+    use RejectTransitGatewaySseConnectAttachment\RejectTransitGatewaySseConnectAttachmentTrait;
     use RejectTransitGatewayVpcAttachment\RejectTransitGatewayVpcAttachmentTrait;
     use RejectVpcEndpointConnections\RejectVpcEndpointConnectionsTrait;
     use RejectVpcPeeringConnection\RejectVpcPeeringConnectionTrait;

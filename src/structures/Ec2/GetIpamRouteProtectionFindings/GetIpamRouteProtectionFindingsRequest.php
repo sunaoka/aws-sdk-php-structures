@@ -9,7 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $IpamId
  * @property list<Shapes\Filter>|null $Filters
  * @property string|null $NextToken
- * @property int<5, 1000>|null $MaxResults
+ * @property int<1, 1000>|null $MaxResults
  */
 class GetIpamRouteProtectionFindingsRequest extends Request
 {
@@ -19,7 +19,7 @@ class GetIpamRouteProtectionFindingsRequest extends Request
      *     IpamId: string,
      *     Filters?: list<Shapes\Filter>|null,
      *     NextToken?: string|null,
-     *     MaxResults?: int<5, 1000>|null
+     *     MaxResults?: int<1, 1000>|null
      * } $args
      */
     public function __construct(array $args)

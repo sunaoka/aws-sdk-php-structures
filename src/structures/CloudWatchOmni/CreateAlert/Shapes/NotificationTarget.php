@@ -5,7 +5,7 @@ namespace Sunaoka\Aws\Structures\CloudWatchOmni\CreateAlert\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property 'sns'|'slack'|'pagerduty' $type
+ * @property 'sns'|'slack'|'pagerduty'|'investigation' $type
  * @property string $arn
  * @property array<string, string>|null $metadata
  */
@@ -13,7 +13,7 @@ class NotificationTarget extends Shape
 {
     /**
      * @param array{
-     *     type: 'sns'|'slack'|'pagerduty',
+     *     type: 'sns'|'slack'|'pagerduty'|'investigation',
      *     arn: string,
      *     metadata?: array<string, string>|null
      * } $args

@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property OAuth2PropertiesInput|null $OAuth2Properties
  * @property string|null $SecretArn
  * @property string|null $KmsKeyArn
+ * @property CredentialBrokerProperties|null $CredentialBrokerProperties
  * @property BasicAuthenticationCredentials|null $BasicAuthenticationCredentials
  * @property array<string, string>|null $CustomAuthenticationCredentials
  */
@@ -20,6 +21,7 @@ class AuthenticationConfigurationInput extends Shape
      *     OAuth2Properties?: OAuth2PropertiesInput|null,
      *     SecretArn?: string|null,
      *     KmsKeyArn?: string|null,
+     *     CredentialBrokerProperties?: CredentialBrokerProperties|null,
      *     BasicAuthenticationCredentials?: BasicAuthenticationCredentials|null,
      *     CustomAuthenticationCredentials?: array<string, string>|null
      * } $args

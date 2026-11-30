@@ -13,6 +13,9 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int<0, max>|null $TablesCreated
  * @property int<0, max>|null $TablesUpdated
  * @property int<0, max>|null $TablesDeleted
+ * @property int<0, max>|null $AssetsCreated
+ * @property int<0, max>|null $AssetsUpdated
+ * @property int<0, max>|null $AssetsDeleted
  */
 class CrawlerMetrics extends Shape
 {
@@ -25,7 +28,10 @@ class CrawlerMetrics extends Shape
      *     MedianRuntimeSeconds?: double|null,
      *     TablesCreated?: int<0, max>|null,
      *     TablesUpdated?: int<0, max>|null,
-     *     TablesDeleted?: int<0, max>|null
+     *     TablesDeleted?: int<0, max>|null,
+     *     AssetsCreated?: int<0, max>|null,
+     *     AssetsUpdated?: int<0, max>|null,
+     *     AssetsDeleted?: int<0, max>|null
      * } $args
      */
     public function __construct(array $args = [])

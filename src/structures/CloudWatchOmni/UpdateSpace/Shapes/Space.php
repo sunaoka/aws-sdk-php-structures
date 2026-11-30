@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $spaceArn
  * @property string|null $domainArn
  * @property string $region
+ * @property SpaceIdentityCenterConfiguration|null $identityCenterConfiguration
  * @property string $ownerAccountId
  * @property string $dataAccessRoleArn
  * @property \Aws\Api\DateTimeResult $createdAt
@@ -28,6 +29,7 @@ class Space extends Shape
      *     spaceArn: string,
      *     domainArn?: string|null,
      *     region: string,
+     *     identityCenterConfiguration?: SpaceIdentityCenterConfiguration|null,
      *     ownerAccountId: string,
      *     dataAccessRoleArn: string,
      *     createdAt: \Aws\Api\DateTimeResult,

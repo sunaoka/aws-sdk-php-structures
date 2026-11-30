@@ -6,6 +6,7 @@ class S3FilesClient extends \Aws\S3Files\S3FilesClient
 {
     use CreateAccessPoint\CreateAccessPointTrait;
     use CreateFileSystem\CreateFileSystemTrait;
+    use CreateMountSession\CreateMountSessionTrait;
     use CreateMountTarget\CreateMountTargetTrait;
     use DeleteAccessPoint\DeleteAccessPointTrait;
     use DeleteFileSystem\DeleteFileSystemTrait;

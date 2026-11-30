@@ -6,6 +6,7 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property string|null $ClusterIdentifier
+ * @property IdentityConfiguration|null $IdentityConfiguration
  * @property string|null $NodeType
  * @property string|null $ClusterStatus
  * @property string|null $ClusterAvailabilityStatus
@@ -75,6 +76,7 @@ class Cluster extends Shape
     /**
      * @param array{
      *     ClusterIdentifier?: string|null,
+     *     IdentityConfiguration?: IdentityConfiguration|null,
      *     NodeType?: string|null,
      *     ClusterStatus?: string|null,
      *     ClusterAvailabilityStatus?: string|null,

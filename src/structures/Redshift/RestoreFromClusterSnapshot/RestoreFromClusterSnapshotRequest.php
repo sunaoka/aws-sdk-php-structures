@@ -44,6 +44,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool|null $MultiAZ
  * @property string|null $CatalogName
  * @property string|null $RedshiftIdcApplicationArn
+ * @property Shapes\IdentityConfiguration|null $IdentityConfiguration
  */
 class RestoreFromClusterSnapshotRequest extends Request
 {
@@ -87,7 +88,8 @@ class RestoreFromClusterSnapshotRequest extends Request
      *     IpAddressType?: string|null,
      *     MultiAZ?: bool|null,
      *     CatalogName?: string|null,
-     *     RedshiftIdcApplicationArn?: string|null
+     *     RedshiftIdcApplicationArn?: string|null,
+     *     IdentityConfiguration?: Shapes\IdentityConfiguration|null
      * } $args
      */
     public function __construct(array $args)

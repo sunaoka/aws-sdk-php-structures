@@ -10,7 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $AddressRegion
  * @property list<Shapes\Filter>|null $Filters
  * @property string|null $NextToken
- * @property int<5, 1000>|null $MaxResults
+ * @property int<1, 1000>|null $MaxResults
  */
 class GetIpamDiscoveredPublicAddressesRequest extends Request
 {
@@ -21,7 +21,7 @@ class GetIpamDiscoveredPublicAddressesRequest extends Request
      *     AddressRegion: string,
      *     Filters?: list<Shapes\Filter>|null,
      *     NextToken?: string|null,
-     *     MaxResults?: int<5, 1000>|null
+     *     MaxResults?: int<1, 1000>|null
      * } $args
      */
     public function __construct(array $args)

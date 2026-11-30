@@ -37,6 +37,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $ResourceName
  * @property \Aws\Api\DateTimeResult|null $InitiationDate
  * @property string|null $MessageCategory
+ * @property string|null $JobStatusCode
  */
 class DescribeBackupJobResponse extends Response
 {

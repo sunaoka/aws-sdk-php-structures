@@ -5,29 +5,29 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\CreateScheduledAction;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property bool|null $enabled
- * @property \Aws\Api\DateTimeResult|null $endTime
- * @property string $namespaceName
- * @property string $roleArn
- * @property Shapes\Schedule $schedule
- * @property string|null $scheduledActionDescription
  * @property string $scheduledActionName
- * @property \Aws\Api\DateTimeResult|null $startTime
  * @property Shapes\TargetAction $targetAction
+ * @property Shapes\Schedule $schedule
+ * @property string $roleArn
+ * @property string $namespaceName
+ * @property bool|null $enabled
+ * @property string|null $scheduledActionDescription
+ * @property \Aws\Api\DateTimeResult|null $startTime
+ * @property \Aws\Api\DateTimeResult|null $endTime
  */
 class CreateScheduledActionRequest extends Request
 {
     /**
      * @param array{
-     *     enabled?: bool|null,
-     *     endTime?: \Aws\Api\DateTimeResult|null,
-     *     namespaceName: string,
-     *     roleArn: string,
-     *     schedule: Shapes\Schedule,
-     *     scheduledActionDescription?: string|null,
      *     scheduledActionName: string,
+     *     targetAction: Shapes\TargetAction,
+     *     schedule: Shapes\Schedule,
+     *     roleArn: string,
+     *     namespaceName: string,
+     *     enabled?: bool|null,
+     *     scheduledActionDescription?: string|null,
      *     startTime?: \Aws\Api\DateTimeResult|null,
-     *     targetAction: Shapes\TargetAction
+     *     endTime?: \Aws\Api\DateTimeResult|null
      * } $args
      */
     public function __construct(array $args)

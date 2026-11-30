@@ -5,43 +5,43 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\RestoreTableFromRecoveryPoin
 use Sunaoka\Aws\Structures\Shape;
 
 /**
+ * @property string|null $tableRestoreRequestId
+ * @property string|null $status
  * @property string|null $message
- * @property string|null $namespaceName
- * @property string|null $newTableName
- * @property int|null $progressInMegaBytes
- * @property string|null $recoveryPointId
  * @property \Aws\Api\DateTimeResult|null $requestTime
+ * @property string|null $namespaceName
+ * @property string|null $workgroupName
  * @property string|null $snapshotName
+ * @property int|null $progressInMegaBytes
+ * @property int|null $totalDataInMegaBytes
  * @property string|null $sourceDatabaseName
  * @property string|null $sourceSchemaName
  * @property string|null $sourceTableName
- * @property string|null $status
- * @property string|null $tableRestoreRequestId
  * @property string|null $targetDatabaseName
  * @property string|null $targetSchemaName
- * @property int|null $totalDataInMegaBytes
- * @property string|null $workgroupName
+ * @property string|null $newTableName
+ * @property string|null $recoveryPointId
  */
 class TableRestoreStatus extends Shape
 {
     /**
      * @param array{
+     *     tableRestoreRequestId?: string|null,
+     *     status?: string|null,
      *     message?: string|null,
-     *     namespaceName?: string|null,
-     *     newTableName?: string|null,
-     *     progressInMegaBytes?: int|null,
-     *     recoveryPointId?: string|null,
      *     requestTime?: \Aws\Api\DateTimeResult|null,
+     *     namespaceName?: string|null,
+     *     workgroupName?: string|null,
      *     snapshotName?: string|null,
+     *     progressInMegaBytes?: int|null,
+     *     totalDataInMegaBytes?: int|null,
      *     sourceDatabaseName?: string|null,
      *     sourceSchemaName?: string|null,
      *     sourceTableName?: string|null,
-     *     status?: string|null,
-     *     tableRestoreRequestId?: string|null,
      *     targetDatabaseName?: string|null,
      *     targetSchemaName?: string|null,
-     *     totalDataInMegaBytes?: int|null,
-     *     workgroupName?: string|null
+     *     newTableName?: string|null,
+     *     recoveryPointId?: string|null
      * } $args
      */
     public function __construct(array $args = [])

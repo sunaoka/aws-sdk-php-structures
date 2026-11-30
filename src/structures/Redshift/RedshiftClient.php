@@ -112,6 +112,7 @@ class RedshiftClient extends \Aws\Redshift\RedshiftClient
     use GetReservedNodeExchangeOfferings\GetReservedNodeExchangeOfferingsTrait;
     use GetResourcePolicy\GetResourcePolicyTrait;
     use ListRecommendations\ListRecommendationsTrait;
+    use ModifyAccountAttributes\ModifyAccountAttributesTrait;
     use ModifyAquaConfiguration\ModifyAquaConfigurationTrait;
     use ModifyAuthenticationProfile\ModifyAuthenticationProfileTrait;
     use ModifyCluster\ModifyClusterTrait;

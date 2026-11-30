@@ -9,6 +9,7 @@ class S3TablesClient extends \Aws\S3Tables\S3TablesClient
     use CreateTable\CreateTableTrait;
     use CreateTableBucket\CreateTableBucketTrait;
     use DeleteNamespace\DeleteNamespaceTrait;
+    use DeleteStorageLensConfiguration\DeleteStorageLensConfigurationTrait;
     use DeleteTable\DeleteTableTrait;
     use DeleteTableBucket\DeleteTableBucketTrait;
     use DeleteTableBucketEncryption\DeleteTableBucketEncryptionTrait;
@@ -18,7 +19,9 @@ class S3TablesClient extends \Aws\S3Tables\S3TablesClient
     use DeleteTablePolicy\DeleteTablePolicyTrait;
     use DeleteTableReplication\DeleteTableReplicationTrait;
     use DisassociateTableReplication\DisassociateTableReplicationTrait;
+    use GetChannel\GetChannelTrait;
     use GetNamespace\GetNamespaceTrait;
+    use GetStorageLensConfiguration\GetStorageLensConfigurationTrait;
     use GetTable\GetTableTrait;
     use GetTableBucket\GetTableBucketTrait;
     use GetTableBucketEncryption\GetTableBucketEncryptionTrait;
@@ -40,10 +43,13 @@ class S3TablesClient extends \Aws\S3Tables\S3TablesClient
     use GetTableReplicationStatus\GetTableReplicationStatusTrait;
     use GetTableStorageClass\GetTableStorageClassTrait;
     use ListNamespaces\ListNamespacesTrait;
+    use ListStorageLensConfigurations\ListStorageLensConfigurationsTrait;
     use ListTableBuckets\ListTableBucketsTrait;
     use ListTableMigrations\ListTableMigrationsTrait;
     use ListTables\ListTablesTrait;
     use ListTagsForResource\ListTagsForResourceTrait;
+    use PutRows\PutRowsTrait;
+    use PutStorageLensConfiguration\PutStorageLensConfigurationTrait;
     use PutTableBucketEncryption\PutTableBucketEncryptionTrait;
     use PutTableBucketLogging\PutTableBucketLoggingTrait;
     use PutTableBucketMaintenanceConfiguration\PutTableBucketMaintenanceConfigurationTrait;

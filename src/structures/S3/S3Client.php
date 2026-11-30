@@ -37,6 +37,7 @@ class S3Client extends \Aws\S3\S3Client
     use GetBucketAcl\GetBucketAclTrait;
     use GetBucketAnalyticsConfiguration\GetBucketAnalyticsConfigurationTrait;
     use GetBucketCors\GetBucketCorsTrait;
+    use GetBucketDefaultStorageClass\GetBucketDefaultStorageClassTrait;
     use GetBucketEncryption\GetBucketEncryptionTrait;
     use GetBucketIntelligentTieringConfiguration\GetBucketIntelligentTieringConfigurationTrait;
     use GetBucketInventoryConfiguration\GetBucketInventoryConfigurationTrait;
@@ -66,6 +67,7 @@ class S3Client extends \Aws\S3\S3Client
     use GetObjectRetention\GetObjectRetentionTrait;
     use GetObjectTagging\GetObjectTaggingTrait;
     use GetObjectTorrent\GetObjectTorrentTrait;
+    use GetPart\GetPartTrait;
     use GetPublicAccessBlock\GetPublicAccessBlockTrait;
     use HeadBucket\HeadBucketTrait;
     use HeadObject\HeadObjectTrait;
@@ -86,6 +88,7 @@ class S3Client extends \Aws\S3\S3Client
     use PutBucketAcl\PutBucketAclTrait;
     use PutBucketAnalyticsConfiguration\PutBucketAnalyticsConfigurationTrait;
     use PutBucketCors\PutBucketCorsTrait;
+    use PutBucketDefaultStorageClass\PutBucketDefaultStorageClassTrait;
     use PutBucketEncryption\PutBucketEncryptionTrait;
     use PutBucketIntelligentTieringConfiguration\PutBucketIntelligentTieringConfigurationTrait;
     use PutBucketInventoryConfiguration\PutBucketInventoryConfigurationTrait;

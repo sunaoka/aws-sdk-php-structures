@@ -1,0 +1,25 @@
+<?php
+
+namespace Sunaoka\Aws\Structures\WorkSpaces\GetAgenticWorkspaceConfiguration\Shapes;
+
+use Sunaoka\Aws\Structures\Shape;
+
+/**
+ * @property 'AVAILABLE'|'PENDING'|'IMPAIRED'|'ERROR'|'UNKNOWN' $Status
+ * @property 'BOOT'|'INSTALL'|'RECONCILE'|'SELF_UPDATE'|'ROLLBACK'|'AGENT_UPDATE_REQUIRED'|'CREDENTIAL_REFRESH_FAILING'|'PERMISSION_DENIED'|'SESSION_CAPACITY_EXHAUSTED'|'BOOT_TIMED_OUT'|'RECONCILE_TIMED_OUT'|'CODING_AGENT_BINARY_MISSING'|'CODING_AGENT_BINARY_CORRUPT'|'CREDENTIALS_EXPIRED'|'CONFIG_APPLY_FAILED'|'DCV_CHANNEL_UNAVAILABLE'|'WORKSPACE_NOT_RUNNING'|'AGENT_UNREACHABLE'|null $ErrorCode
+ * @property string|null $ErrorMessage
+ */
+class AgenticRuntimeState extends Shape
+{
+    /**
+     * @param array{
+     *     Status: 'AVAILABLE'|'PENDING'|'IMPAIRED'|'ERROR'|'UNKNOWN',
+     *     ErrorCode?: 'BOOT'|'INSTALL'|'RECONCILE'|'SELF_UPDATE'|'ROLLBACK'|'AGENT_UPDATE_REQUIRED'|'CREDENTIAL_REFRESH_FAILING'|'PERMISSION_DENIED'|'SESSION_CAPACITY_EXHAUSTED'|'BOOT_TIMED_OUT'|'RECONCILE_TIMED_OUT'|'CODING_AGENT_BINARY_MISSING'|'CODING_AGENT_BINARY_CORRUPT'|'CREDENTIALS_EXPIRED'|'CONFIG_APPLY_FAILED'|'DCV_CHANNEL_UNAVAILABLE'|'WORKSPACE_NOT_RUNNING'|'AGENT_UNREACHABLE'|null,
+     *     ErrorMessage?: string|null
+     * } $args
+     */
+    public function __construct(array $args)
+    {
+        $this->__data = $args;
+    }
+}

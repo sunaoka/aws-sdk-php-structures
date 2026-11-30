@@ -114,6 +114,7 @@ class GlueClient extends \Aws\Glue\GlueClient
     use GetBlueprintRun\GetBlueprintRunTrait;
     use GetBlueprintRuns\GetBlueprintRunsTrait;
     use GetCatalog\GetCatalogTrait;
+    use GetCatalogDiscovery\GetCatalogDiscoveryTrait;
     use GetCatalogImportStatus\GetCatalogImportStatusTrait;
     use GetCatalogs\GetCatalogsTrait;
     use GetClassifier\GetClassifierTrait;
@@ -158,6 +159,7 @@ class GlueClient extends \Aws\Glue\GlueClient
     use GetJobRuns\GetJobRunsTrait;
     use GetJobUpgradeAnalysis\GetJobUpgradeAnalysisTrait;
     use GetJobs\GetJobsTrait;
+    use GetLineageNode\GetLineageNodeTrait;
     use GetMLTaskRun\GetMLTaskRunTrait;
     use GetMLTaskRuns\GetMLTaskRunsTrait;
     use GetMLTransform\GetMLTransformTrait;
@@ -182,6 +184,7 @@ class GlueClient extends \Aws\Glue\GlueClient
     use GetStatement\GetStatementTrait;
     use GetSystemLogsForJobRun\GetSystemLogsForJobRunTrait;
     use GetSystemLogsForSession\GetSystemLogsForSessionTrait;
+    use GetSystemTable\GetSystemTableTrait;
     use GetTable\GetTableTrait;
     use GetTableOptimizer\GetTableOptimizerTrait;
     use GetTableVersion\GetTableVersionTrait;
@@ -237,9 +240,11 @@ class GlueClient extends \Aws\Glue\GlueClient
     use ListUsageProfiles\ListUsageProfilesTrait;
     use ListWorkflows\ListWorkflowsTrait;
     use ModifyIntegration\ModifyIntegrationTrait;
+    use PostLineageEvent\PostLineageEventTrait;
     use PublishDataQualityResultV2\PublishDataQualityResultV2Trait;
     use PutAsset\PutAssetTrait;
     use PutAttachment\PutAttachmentTrait;
+    use PutCatalogDiscovery\PutCatalogDiscoveryTrait;
     use PutDataCatalogEncryptionSettings\PutDataCatalogEncryptionSettingsTrait;
     use PutDataCatalogExportConfiguration\PutDataCatalogExportConfigurationTrait;
     use PutDataQualityProfileAnnotation\PutDataQualityProfileAnnotationTrait;
@@ -310,6 +315,7 @@ class GlueClient extends \Aws\Glue\GlueClient
     use UpdateRegistry\UpdateRegistryTrait;
     use UpdateSchema\UpdateSchemaTrait;
     use UpdateSourceControlFromJob\UpdateSourceControlFromJobTrait;
+    use UpdateSystemTable\UpdateSystemTableTrait;
     use UpdateTable\UpdateTableTrait;
     use UpdateTableOptimizer\UpdateTableOptimizerTrait;
     use UpdateTrigger\UpdateTriggerTrait;

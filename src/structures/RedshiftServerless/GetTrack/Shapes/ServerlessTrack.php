@@ -6,16 +6,16 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property string|null $trackName
- * @property list<UpdateTarget>|null $updateTargets
  * @property string|null $workgroupVersion
+ * @property list<UpdateTarget>|null $updateTargets
  */
 class ServerlessTrack extends Shape
 {
     /**
      * @param array{
      *     trackName?: string|null,
-     *     updateTargets?: list<UpdateTarget>|null,
-     *     workgroupVersion?: string|null
+     *     workgroupVersion?: string|null,
+     *     updateTargets?: list<UpdateTarget>|null
      * } $args
      */
     public function __construct(array $args = [])

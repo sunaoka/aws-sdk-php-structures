@@ -5,15 +5,15 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\DeleteCustomDomainAssociatio
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property string $customDomainName
  * @property string $workgroupName
+ * @property string $customDomainName
  */
 class DeleteCustomDomainAssociationRequest extends Request
 {
     /**
      * @param array{
-     *     customDomainName: string,
-     *     workgroupName: string
+     *     workgroupName: string,
+     *     customDomainName: string
      * } $args
      */
     public function __construct(array $args)

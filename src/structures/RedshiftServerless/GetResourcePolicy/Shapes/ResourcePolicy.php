@@ -5,15 +5,15 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\GetResourcePolicy\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property string|null $policy
  * @property string|null $resourceArn
+ * @property string|null $policy
  */
 class ResourcePolicy extends Shape
 {
     /**
      * @param array{
-     *     policy?: string|null,
-     *     resourceArn?: string|null
+     *     resourceArn?: string|null,
+     *     policy?: string|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -1,0 +1,23 @@
+<?php
+
+namespace Sunaoka\Aws\Structures\AppMonetization\GetPlan\Shapes;
+
+use Sunaoka\Aws\Structures\Shape;
+
+/**
+ * @property string $currencyCode
+ * @property string $amount
+ */
+class Price extends Shape
+{
+    /**
+     * @param array{
+     *     currencyCode: string,
+     *     amount: string
+     * } $args
+     */
+    public function __construct(array $args)
+    {
+        $this->__data = $args;
+    }
+}

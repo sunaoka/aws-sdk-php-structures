@@ -5,33 +5,33 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\CreateScheduledAction\Shapes
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property \Aws\Api\DateTimeResult|null $endTime
- * @property string|null $namespaceName
- * @property list<\Aws\Api\DateTimeResult>|null $nextInvocations
- * @property string|null $roleArn
+ * @property string|null $scheduledActionName
  * @property Schedule|null $schedule
  * @property string|null $scheduledActionDescription
- * @property string|null $scheduledActionName
- * @property string|null $scheduledActionUuid
- * @property \Aws\Api\DateTimeResult|null $startTime
+ * @property list<\Aws\Api\DateTimeResult>|null $nextInvocations
+ * @property string|null $roleArn
  * @property 'ACTIVE'|'DISABLED'|null $state
+ * @property \Aws\Api\DateTimeResult|null $startTime
+ * @property \Aws\Api\DateTimeResult|null $endTime
  * @property TargetAction|null $targetAction
+ * @property string|null $namespaceName
+ * @property string|null $scheduledActionUuid
  */
 class ScheduledActionResponse extends Shape
 {
     /**
      * @param array{
-     *     endTime?: \Aws\Api\DateTimeResult|null,
-     *     namespaceName?: string|null,
-     *     nextInvocations?: list<\Aws\Api\DateTimeResult>|null,
-     *     roleArn?: string|null,
+     *     scheduledActionName?: string|null,
      *     schedule?: Schedule|null,
      *     scheduledActionDescription?: string|null,
-     *     scheduledActionName?: string|null,
-     *     scheduledActionUuid?: string|null,
-     *     startTime?: \Aws\Api\DateTimeResult|null,
+     *     nextInvocations?: list<\Aws\Api\DateTimeResult>|null,
+     *     roleArn?: string|null,
      *     state?: 'ACTIVE'|'DISABLED'|null,
-     *     targetAction?: TargetAction|null
+     *     startTime?: \Aws\Api\DateTimeResult|null,
+     *     endTime?: \Aws\Api\DateTimeResult|null,
+     *     targetAction?: TargetAction|null,
+     *     namespaceName?: string|null,
+     *     scheduledActionUuid?: string|null
      * } $args
      */
     public function __construct(array $args = [])

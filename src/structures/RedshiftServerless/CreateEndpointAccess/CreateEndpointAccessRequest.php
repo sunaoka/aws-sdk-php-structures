@@ -6,20 +6,20 @@ use Sunaoka\Aws\Structures\Request;
 
 /**
  * @property string $endpointName
- * @property string|null $ownerAccount
  * @property list<string> $subnetIds
- * @property list<string>|null $vpcSecurityGroupIds
  * @property string $workgroupName
+ * @property list<string>|null $vpcSecurityGroupIds
+ * @property string|null $ownerAccount
  */
 class CreateEndpointAccessRequest extends Request
 {
     /**
      * @param array{
      *     endpointName: string,
-     *     ownerAccount?: string|null,
      *     subnetIds: list<string>,
+     *     workgroupName: string,
      *     vpcSecurityGroupIds?: list<string>|null,
-     *     workgroupName: string
+     *     ownerAccount?: string|null
      * } $args
      */
     public function __construct(array $args)

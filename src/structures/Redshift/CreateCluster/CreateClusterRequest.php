@@ -46,6 +46,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $RedshiftIdcApplicationArn
  * @property string|null $CatalogName
  * @property bool|null $ExtraComputeForAutomaticOptimization
+ * @property Shapes\IdentityConfiguration|null $IdentityConfiguration
  */
 class CreateClusterRequest extends Request
 {
@@ -91,7 +92,8 @@ class CreateClusterRequest extends Request
      *     MultiAZ?: bool|null,
      *     RedshiftIdcApplicationArn?: string|null,
      *     CatalogName?: string|null,
-     *     ExtraComputeForAutomaticOptimization?: bool|null
+     *     ExtraComputeForAutomaticOptimization?: bool|null,
+     *     IdentityConfiguration?: Shapes\IdentityConfiguration|null
      * } $args
      */
     public function __construct(array $args)

@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $AvailabilityZoneId
  * @property string|null $AvailabilityZoneName
  * @property string|null $VpcId
+ * @property string|null $StatusMessage
  */
 class MountTargetDescription extends Shape
 {
@@ -31,7 +32,8 @@ class MountTargetDescription extends Shape
      *     NetworkInterfaceId?: string|null,
      *     AvailabilityZoneId?: string|null,
      *     AvailabilityZoneName?: string|null,
-     *     VpcId?: string|null
+     *     VpcId?: string|null,
+     *     StatusMessage?: string|null
      * } $args
      */
     public function __construct(array $args)

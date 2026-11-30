@@ -22,6 +22,9 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use CreateLink\CreateLinkTrait;
     use CreateSite\CreateSiteTrait;
     use CreateSiteToSiteVpnAttachment\CreateSiteToSiteVpnAttachmentTrait;
+    use CreateSseConnect\CreateSseConnectTrait;
+    use CreateSseConnectAttachment\CreateSseConnectAttachmentTrait;
+    use CreateSseConnectTransitGatewayAttachment\CreateSseConnectTransitGatewayAttachmentTrait;
     use CreateTransitGatewayPeering\CreateTransitGatewayPeeringTrait;
     use CreateTransitGatewayRouteTableAttachment\CreateTransitGatewayRouteTableAttachmentTrait;
     use CreateVpcAttachment\CreateVpcAttachmentTrait;
@@ -38,6 +41,8 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use DeletePeering\DeletePeeringTrait;
     use DeleteResourcePolicy\DeleteResourcePolicyTrait;
     use DeleteSite\DeleteSiteTrait;
+    use DeleteSseConnect\DeleteSseConnectTrait;
+    use DeleteSseConnectTransitGatewayAttachment\DeleteSseConnectTransitGatewayAttachmentTrait;
     use DeregisterTransitGateway\DeregisterTransitGatewayTrait;
     use DescribeGlobalNetworks\DescribeGlobalNetworksTrait;
     use DisassociateConnectPeer\DisassociateConnectPeerTrait;
@@ -71,6 +76,10 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use GetRouteAnalysis\GetRouteAnalysisTrait;
     use GetSiteToSiteVpnAttachment\GetSiteToSiteVpnAttachmentTrait;
     use GetSites\GetSitesTrait;
+    use GetSseConnect\GetSseConnectTrait;
+    use GetSseConnectAttachment\GetSseConnectAttachmentTrait;
+    use GetSseConnectRoutes\GetSseConnectRoutesTrait;
+    use GetSseConnectTransitGatewayAttachment\GetSseConnectTransitGatewayAttachmentTrait;
     use GetTransitGatewayConnectPeerAssociations\GetTransitGatewayConnectPeerAssociationsTrait;
     use GetTransitGatewayPeering\GetTransitGatewayPeeringTrait;
     use GetTransitGatewayRegistrations\GetTransitGatewayRegistrationsTrait;
@@ -90,6 +99,9 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use ListCoreNetworks\ListCoreNetworksTrait;
     use ListOrganizationServiceAccessStatus\ListOrganizationServiceAccessStatusTrait;
     use ListPeerings\ListPeeringsTrait;
+    use ListSSERegions\ListSSERegionsTrait;
+    use ListSseConnectTransitGatewayAttachments\ListSseConnectTransitGatewayAttachmentsTrait;
+    use ListSseConnects\ListSseConnectsTrait;
     use ListTagsForResource\ListTagsForResourceTrait;
     use PutAttachmentRoutingPolicyLabel\PutAttachmentRoutingPolicyLabelTrait;
     use PutCoreNetworkPolicy\PutCoreNetworkPolicyTrait;
@@ -112,5 +124,6 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use UpdateLink\UpdateLinkTrait;
     use UpdateNetworkResourceMetadata\UpdateNetworkResourceMetadataTrait;
     use UpdateSite\UpdateSiteTrait;
+    use UpdateSseConnect\UpdateSseConnectTrait;
     use UpdateVpcAttachment\UpdateVpcAttachmentTrait;
 }

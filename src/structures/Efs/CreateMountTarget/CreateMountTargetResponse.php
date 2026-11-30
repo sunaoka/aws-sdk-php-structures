@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $AvailabilityZoneId
  * @property string|null $AvailabilityZoneName
  * @property string|null $VpcId
+ * @property string|null $StatusMessage
  */
 class CreateMountTargetResponse extends Response
 {

@@ -6,8 +6,8 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property string $namespaceName
- * @property int|null $retentionPeriod
  * @property string $snapshotNamePrefix
+ * @property int|null $retentionPeriod
  * @property list<Tag>|null $tags
  */
 class CreateSnapshotScheduleActionParameters extends Shape
@@ -15,8 +15,8 @@ class CreateSnapshotScheduleActionParameters extends Shape
     /**
      * @param array{
      *     namespaceName: string,
-     *     retentionPeriod?: int|null,
      *     snapshotNamePrefix: string,
+     *     retentionPeriod?: int|null,
      *     tags?: list<Tag>|null
      * } $args
      */

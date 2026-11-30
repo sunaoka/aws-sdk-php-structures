@@ -5,8 +5,8 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\ListEndpointAccess;
 use Sunaoka\Aws\Structures\Response;
 
 /**
- * @property list<Shapes\EndpointAccess> $endpoints
  * @property string|null $nextToken
+ * @property list<Shapes\EndpointAccess> $endpoints
  */
 class ListEndpointAccessResponse extends Response
 {

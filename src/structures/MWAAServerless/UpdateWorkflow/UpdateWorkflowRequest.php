@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\NetworkConfiguration|null $NetworkConfiguration
  * @property Shapes\Environment|null $Environment
  * @property string|null $TriggerMode
+ * @property 'EXECUTION_ROLE'|'ORIGIN_IDENTITY'|null $OnBehalfOf
  */
 class UpdateWorkflowRequest extends Request
 {
@@ -29,7 +30,8 @@ class UpdateWorkflowRequest extends Request
      *     EngineVersion?: int|null,
      *     NetworkConfiguration?: Shapes\NetworkConfiguration|null,
      *     Environment?: Shapes\Environment|null,
-     *     TriggerMode?: string|null
+     *     TriggerMode?: string|null,
+     *     OnBehalfOf?: 'EXECUTION_ROLE'|'ORIGIN_IDENTITY'|null
      * } $args
      */
     public function __construct(array $args)

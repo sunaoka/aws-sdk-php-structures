@@ -5,21 +5,21 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\RestoreFromRecoveryPoint\Sha
 use Sunaoka\Aws\Structures\Shape;
 
 /**
+ * @property list<string>|null $s3Tables
+ * @property string|null $s3TableNamespace
+ * @property 'namespace'|'account'|null $s3TableGranularity
  * @property bool|null $enabledAll
  * @property array<string, string>|null $lastIngestionTimes
- * @property 'namespace'|'account'|null $s3TableGranularity
- * @property string|null $s3TableNamespace
- * @property list<string>|null $s3Tables
  */
 class S3TablePublishStatus extends Shape
 {
     /**
      * @param array{
-     *     enabledAll?: bool|null,
-     *     lastIngestionTimes?: array<string, string>|null,
-     *     s3TableGranularity?: 'namespace'|'account'|null,
+     *     s3Tables?: list<string>|null,
      *     s3TableNamespace?: string|null,
-     *     s3Tables?: list<string>|null
+     *     s3TableGranularity?: 'namespace'|'account'|null,
+     *     enabledAll?: bool|null,
+     *     lastIngestionTimes?: array<string, string>|null
      * } $args
      */
     public function __construct(array $args = [])

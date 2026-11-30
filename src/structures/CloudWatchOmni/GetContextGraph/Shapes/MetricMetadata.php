@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property MetricSemantics|null $semantics
  * @property 'delta'|'cumulative'|null $aggregationTemporality
  * @property 'monotonic'|'non_monotonic'|null $monotonicity
+ * @property list<string>|null $operations
  */
 class MetricMetadata extends Shape
 {
@@ -23,7 +24,8 @@ class MetricMetadata extends Shape
      *     attributes?: array<string, string>|null,
      *     semantics?: MetricSemantics|null,
      *     aggregationTemporality?: 'delta'|'cumulative'|null,
-     *     monotonicity?: 'monotonic'|'non_monotonic'|null
+     *     monotonicity?: 'monotonic'|'non_monotonic'|null,
+     *     operations?: list<string>|null
      * } $args
      */
     public function __construct(array $args = [])

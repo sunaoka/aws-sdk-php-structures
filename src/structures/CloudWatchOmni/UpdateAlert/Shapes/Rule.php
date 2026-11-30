@@ -6,11 +6,15 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property TelemetryRule|null $telemetryRule
+ * @property SloRule|null $sloRule
  */
 class Rule extends Shape
 {
     /**
-     * @param array{telemetryRule?: TelemetryRule|null} $args
+     * @param array{
+     *     telemetryRule?: TelemetryRule|null,
+     *     sloRule?: SloRule|null
+     * } $args
      */
     public function __construct(array $args = [])
     {

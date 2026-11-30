@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool|null $DryRun
  * @property string $IpamPrefixListResolverId
  * @property list<int>|null $IpamPrefixListResolverVersions
- * @property int<5, 1000>|null $MaxResults
+ * @property int<1, 1000>|null $MaxResults
  * @property list<Shapes\Filter>|null $Filters
  * @property string|null $NextToken
  */
@@ -19,7 +19,7 @@ class GetIpamPrefixListResolverVersionsRequest extends Request
      *     DryRun?: bool|null,
      *     IpamPrefixListResolverId: string,
      *     IpamPrefixListResolverVersions?: list<int>|null,
-     *     MaxResults?: int<5, 1000>|null,
+     *     MaxResults?: int<1, 1000>|null,
      *     Filters?: list<Shapes\Filter>|null,
      *     NextToken?: string|null
      * } $args

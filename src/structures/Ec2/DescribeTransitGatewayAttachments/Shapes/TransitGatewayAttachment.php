@@ -9,7 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $TransitGatewayId
  * @property string|null $TransitGatewayOwnerId
  * @property string|null $ResourceOwnerId
- * @property 'vpc'|'vpn'|'vpn-concentrator'|'direct-connect-gateway'|'connect'|'peering'|'tgw-peering'|'network-function'|'client-vpn'|null $ResourceType
+ * @property 'vpc'|'vpn'|'vpn-concentrator'|'direct-connect-gateway'|'connect'|'peering'|'tgw-peering'|'network-function'|'client-vpn'|'sse-connect'|null $ResourceType
  * @property string|null $ResourceId
  * @property 'initiating'|'initiatingRequest'|'pendingAcceptance'|'rollingBack'|'pending'|'available'|'modifying'|'deleting'|'deleted'|'failed'|'rejected'|'rejecting'|'failing'|null $State
  * @property TransitGatewayAttachmentAssociation|null $Association
@@ -25,7 +25,7 @@ class TransitGatewayAttachment extends Shape
      *     TransitGatewayId?: string|null,
      *     TransitGatewayOwnerId?: string|null,
      *     ResourceOwnerId?: string|null,
-     *     ResourceType?: 'vpc'|'vpn'|'vpn-concentrator'|'direct-connect-gateway'|'connect'|'peering'|'tgw-peering'|'network-function'|'client-vpn'|null,
+     *     ResourceType?: 'vpc'|'vpn'|'vpn-concentrator'|'direct-connect-gateway'|'connect'|'peering'|'tgw-peering'|'network-function'|'client-vpn'|'sse-connect'|null,
      *     ResourceId?: string|null,
      *     State?: 'initiating'|'initiatingRequest'|'pendingAcceptance'|'rollingBack'|'pending'|'available'|'modifying'|'deleting'|'deleted'|'failed'|'rejected'|'rejecting'|'failing'|null,
      *     Association?: TransitGatewayAttachmentAssociation|null,

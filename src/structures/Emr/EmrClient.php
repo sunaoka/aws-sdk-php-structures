@@ -33,6 +33,7 @@ class EmrClient extends \Aws\Emr\EmrClient
     use GetSession\GetSessionTrait;
     use GetSessionEndpoint\GetSessionEndpointTrait;
     use GetStudioSessionMapping\GetStudioSessionMappingTrait;
+    use GetSystemTablesConfiguration\GetSystemTablesConfigurationTrait;
     use ListBootstrapActions\ListBootstrapActionsTrait;
     use ListClusters\ListClustersTrait;
     use ListInstanceFleets\ListInstanceFleetsTrait;
@@ -53,6 +54,7 @@ class EmrClient extends \Aws\Emr\EmrClient
     use PutAutoTerminationPolicy\PutAutoTerminationPolicyTrait;
     use PutBlockPublicAccessConfiguration\PutBlockPublicAccessConfigurationTrait;
     use PutManagedScalingPolicy\PutManagedScalingPolicyTrait;
+    use PutSystemTablesConfiguration\PutSystemTablesConfigurationTrait;
     use RemoveAutoScalingPolicy\RemoveAutoScalingPolicyTrait;
     use RemoveAutoTerminationPolicy\RemoveAutoTerminationPolicyTrait;
     use RemoveManagedScalingPolicy\RemoveManagedScalingPolicyTrait;

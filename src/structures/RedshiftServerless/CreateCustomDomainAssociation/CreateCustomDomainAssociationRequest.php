@@ -5,17 +5,17 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\CreateCustomDomainAssociatio
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property string $customDomainCertificateArn
- * @property string $customDomainName
  * @property string $workgroupName
+ * @property string $customDomainName
+ * @property string $customDomainCertificateArn
  */
 class CreateCustomDomainAssociationRequest extends Request
 {
     /**
      * @param array{
-     *     customDomainCertificateArn: string,
+     *     workgroupName: string,
      *     customDomainName: string,
-     *     workgroupName: string
+     *     customDomainCertificateArn: string
      * } $args
      */
     public function __construct(array $args)

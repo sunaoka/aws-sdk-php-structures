@@ -24,6 +24,8 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\Environment|null $Environment
  * @property string|null $TriggerMode
  * @property string|null $WorkflowDefinition
+ * @property Shapes\OnBehalfOfDetails|null $OnBehalfOf
+ * @property Shapes\IdentityContextStatus|null $IdentityContextStatus
  */
 class GetWorkflowResponse extends Response
 {

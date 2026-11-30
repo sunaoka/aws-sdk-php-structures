@@ -8,6 +8,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $name
  * @property string|null $alertId
  * @property string|null $spaceId
+ * @property string|null $sloId
  * @property string|null $profileId
  * @property 'ENABLED'|'DISABLED'|null $notificationStatus
  * @property AlertStateInfo $state
@@ -22,6 +23,7 @@ class AlertSummary extends Shape
      *     name: string,
      *     alertId?: string|null,
      *     spaceId?: string|null,
+     *     sloId?: string|null,
      *     profileId?: string|null,
      *     notificationStatus?: 'ENABLED'|'DISABLED'|null,
      *     state: AlertStateInfo,

@@ -7,7 +7,7 @@ use Sunaoka\Aws\Structures\Request;
 /**
  * @property bool|null $DryRun
  * @property list<Shapes\Filter>|null $Filters
- * @property int<5, 1000>|null $MaxResults
+ * @property int<1, 1000>|null $MaxResults
  * @property string|null $NextToken
  * @property string $IpamScopeId
  * @property string|null $IpamPoolId
@@ -22,7 +22,7 @@ class GetIpamResourceCidrsRequest extends Request
      * @param array{
      *     DryRun?: bool|null,
      *     Filters?: list<Shapes\Filter>|null,
-     *     MaxResults?: int<5, 1000>|null,
+     *     MaxResults?: int<1, 1000>|null,
      *     NextToken?: string|null,
      *     IpamScopeId: string,
      *     IpamPoolId?: string|null,

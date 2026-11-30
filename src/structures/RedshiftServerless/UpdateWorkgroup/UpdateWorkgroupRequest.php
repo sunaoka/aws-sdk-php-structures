@@ -5,37 +5,37 @@ namespace Sunaoka\Aws\Structures\RedshiftServerless\UpdateWorkgroup;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property int|null $baseCapacity
- * @property list<Shapes\ConfigParameter>|null $configParameters
- * @property bool|null $enhancedVpcRouting
- * @property bool|null $extraComputeForAutomaticOptimization
- * @property string|null $ipAddressType
- * @property int|null $maxCapacity
- * @property int|null $port
- * @property Shapes\PerformanceTarget|null $pricePerformanceTarget
- * @property bool|null $publiclyAccessible
- * @property list<string>|null $securityGroupIds
- * @property list<string>|null $subnetIds
- * @property string|null $trackName
  * @property string $workgroupName
+ * @property int|null $baseCapacity
+ * @property bool|null $enhancedVpcRouting
+ * @property list<Shapes\ConfigParameter>|null $configParameters
+ * @property bool|null $publiclyAccessible
+ * @property list<string>|null $subnetIds
+ * @property list<string>|null $securityGroupIds
+ * @property int|null $port
+ * @property int|null $maxCapacity
+ * @property string|null $ipAddressType
+ * @property Shapes\PerformanceTarget|null $pricePerformanceTarget
+ * @property string|null $trackName
+ * @property bool|null $extraComputeForAutomaticOptimization
  */
 class UpdateWorkgroupRequest extends Request
 {
     /**
      * @param array{
+     *     workgroupName: string,
      *     baseCapacity?: int|null,
-     *     configParameters?: list<Shapes\ConfigParameter>|null,
      *     enhancedVpcRouting?: bool|null,
-     *     extraComputeForAutomaticOptimization?: bool|null,
-     *     ipAddressType?: string|null,
-     *     maxCapacity?: int|null,
-     *     port?: int|null,
-     *     pricePerformanceTarget?: Shapes\PerformanceTarget|null,
+     *     configParameters?: list<Shapes\ConfigParameter>|null,
      *     publiclyAccessible?: bool|null,
-     *     securityGroupIds?: list<string>|null,
      *     subnetIds?: list<string>|null,
+     *     securityGroupIds?: list<string>|null,
+     *     port?: int|null,
+     *     maxCapacity?: int|null,
+     *     ipAddressType?: string|null,
+     *     pricePerformanceTarget?: Shapes\PerformanceTarget|null,
      *     trackName?: string|null,
-     *     workgroupName: string
+     *     extraComputeForAutomaticOptimization?: bool|null
      * } $args
      */
     public function __construct(array $args)

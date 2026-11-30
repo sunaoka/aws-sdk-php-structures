@@ -6,8 +6,8 @@ use Sunaoka\Aws\Structures\Request;
 
 /**
  * @property string $recoveryPointId
- * @property int|null $retentionPeriod
  * @property string $snapshotName
+ * @property int|null $retentionPeriod
  * @property list<Shapes\Tag>|null $tags
  */
 class ConvertRecoveryPointToSnapshotRequest extends Request
@@ -15,8 +15,8 @@ class ConvertRecoveryPointToSnapshotRequest extends Request
     /**
      * @param array{
      *     recoveryPointId: string,
-     *     retentionPeriod?: int|null,
      *     snapshotName: string,
+     *     retentionPeriod?: int|null,
      *     tags?: list<Shapes\Tag>|null
      * } $args
      */

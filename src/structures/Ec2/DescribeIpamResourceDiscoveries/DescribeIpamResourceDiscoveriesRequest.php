@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool|null $DryRun
  * @property list<string>|null $IpamResourceDiscoveryIds
  * @property string|null $NextToken
- * @property int<5, 1000>|null $MaxResults
+ * @property int<1, 1000>|null $MaxResults
  * @property list<Shapes\Filter>|null $Filters
  */
 class DescribeIpamResourceDiscoveriesRequest extends Request
@@ -18,7 +18,7 @@ class DescribeIpamResourceDiscoveriesRequest extends Request
      *     DryRun?: bool|null,
      *     IpamResourceDiscoveryIds?: list<string>|null,
      *     NextToken?: string|null,
-     *     MaxResults?: int<5, 1000>|null,
+     *     MaxResults?: int<1, 1000>|null,
      *     Filters?: list<Shapes\Filter>|null
      * } $args
      */

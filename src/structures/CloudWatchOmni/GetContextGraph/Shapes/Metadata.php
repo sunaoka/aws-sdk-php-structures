@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property NodeSemantics|null $semantics
  * @property list<LogMetadata>|null $logs
  * @property list<TraceMetadata>|null $traces
+ * @property list<ProfileMetadata>|null $profiles
  */
 class Metadata extends Shape
 {
@@ -17,7 +18,8 @@ class Metadata extends Shape
      *     metrics?: list<MetricMetadata>|null,
      *     semantics?: NodeSemantics|null,
      *     logs?: list<LogMetadata>|null,
-     *     traces?: list<TraceMetadata>|null
+     *     traces?: list<TraceMetadata>|null,
+     *     profiles?: list<ProfileMetadata>|null
      * } $args
      */
     public function __construct(array $args = [])
