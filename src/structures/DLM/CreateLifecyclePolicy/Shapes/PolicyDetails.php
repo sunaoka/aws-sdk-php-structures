@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int<1, max>|null $RetainInterval
  * @property bool|null $CopyTags
  * @property list<CrossRegionCopyTarget>|null $CrossRegionCopyTargets
+ * @property CrossRegionCopyConfiguration|null $CrossRegionCopyConfiguration
  * @property bool|null $ExtendDeletion
  * @property Exclusions|null $Exclusions
  */
@@ -40,6 +41,7 @@ class PolicyDetails extends Shape
      *     RetainInterval?: int<1, max>|null,
      *     CopyTags?: bool|null,
      *     CrossRegionCopyTargets?: list<CrossRegionCopyTarget>|null,
+     *     CrossRegionCopyConfiguration?: CrossRegionCopyConfiguration|null,
      *     ExtendDeletion?: bool|null,
      *     Exclusions?: Exclusions|null
      * } $args

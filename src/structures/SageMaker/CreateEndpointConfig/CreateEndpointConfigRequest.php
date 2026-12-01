@@ -17,6 +17,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\VpcConfig|null $VpcConfig
  * @property bool|null $EnableNetworkIsolation
  * @property Shapes\MetricsConfig|null $MetricsConfig
+ * @property Shapes\TracingConfig|null $TracingConfig
  * @property Shapes\CrossRegionTrafficConfig|null $CrossRegionTrafficConfig
  */
 class CreateEndpointConfigRequest extends Request
@@ -35,6 +36,7 @@ class CreateEndpointConfigRequest extends Request
      *     VpcConfig?: Shapes\VpcConfig|null,
      *     EnableNetworkIsolation?: bool|null,
      *     MetricsConfig?: Shapes\MetricsConfig|null,
+     *     TracingConfig?: Shapes\TracingConfig|null,
      *     CrossRegionTrafficConfig?: Shapes\CrossRegionTrafficConfig|null
      * } $args
      */

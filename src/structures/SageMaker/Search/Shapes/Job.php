@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $JobName
  * @property string|null $JobArn
  * @property string|null $RoleArn
- * @property 'AgentRFT'|'SyntheticDataGeneration'|'DataQualityEvaluation'|'AgentRFTEvaluation'|'DataTransformation'|null $JobCategory
+ * @property 'AgentRFT'|'SyntheticDataGeneration'|'DataQualityEvaluation'|'AgentRFTEvaluation'|'GenAIEvaluation'|'GapAnalysis'|'DataTransformation'|null $JobCategory
  * @property string|null $JobConfigSchemaVersion
  * @property string|null $JobConfigDocument
  * @property \Aws\Api\DateTimeResult|null $CreationTime
@@ -27,7 +27,7 @@ class Job extends Shape
      *     JobName?: string|null,
      *     JobArn?: string|null,
      *     RoleArn?: string|null,
-     *     JobCategory?: 'AgentRFT'|'SyntheticDataGeneration'|'DataQualityEvaluation'|'AgentRFTEvaluation'|'DataTransformation'|null,
+     *     JobCategory?: 'AgentRFT'|'SyntheticDataGeneration'|'DataQualityEvaluation'|'AgentRFTEvaluation'|'GenAIEvaluation'|'GapAnalysis'|'DataTransformation'|null,
      *     JobConfigSchemaVersion?: string|null,
      *     JobConfigDocument?: string|null,
      *     CreationTime?: \Aws\Api\DateTimeResult|null,

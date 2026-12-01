@@ -6,7 +6,7 @@ use Sunaoka\Aws\Structures\Request;
 
 /**
  * @property string $name
- * @property 'CoinbaseCDP'|'StripePrivy' $credentialProviderVendor
+ * @property 'CoinbaseCDP'|'StripePrivy'|'Stripe'|'PayPal'|'AmazonPay' $credentialProviderVendor
  * @property Shapes\PaymentProviderConfigurationInput $providerConfigurationInput
  */
 class UpdatePaymentCredentialProviderRequest extends Request
@@ -14,7 +14,7 @@ class UpdatePaymentCredentialProviderRequest extends Request
     /**
      * @param array{
      *     name: string,
-     *     credentialProviderVendor: 'CoinbaseCDP'|'StripePrivy',
+     *     credentialProviderVendor: 'CoinbaseCDP'|'StripePrivy'|'Stripe'|'PayPal'|'AmazonPay',
      *     providerConfigurationInput: Shapes\PaymentProviderConfigurationInput
      * } $args
      */

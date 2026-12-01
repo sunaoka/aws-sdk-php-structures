@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property array<string, string>|null $Tags
  * @property string|null $PolicyArn
  * @property bool|null $DefaultPolicy
+ * @property 'MULTI_AVAILABILITY_ZONE_POLICY'|null $PolicyClass
  */
 class LifecyclePolicy extends Shape
 {
@@ -31,7 +32,8 @@ class LifecyclePolicy extends Shape
      *     PolicyDetails?: PolicyDetails|null,
      *     Tags?: array<string, string>|null,
      *     PolicyArn?: string|null,
-     *     DefaultPolicy?: bool|null
+     *     DefaultPolicy?: bool|null,
+     *     PolicyClass?: 'MULTI_AVAILABILITY_ZONE_POLICY'|null
      * } $args
      */
     public function __construct(array $args = [])

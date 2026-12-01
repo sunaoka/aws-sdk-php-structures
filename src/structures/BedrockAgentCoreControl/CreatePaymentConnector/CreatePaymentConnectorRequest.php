@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $paymentManagerId
  * @property string $name
  * @property string|null $description
- * @property 'CoinbaseCDP'|'StripePrivy'|'AwsBilling' $type
+ * @property 'CoinbaseCDP'|'StripePrivy'|'Stripe'|'PayPal'|'AmazonPay'|'AwsBilling' $type
  * @property list<Shapes\CredentialsProviderConfiguration>|null $credentialProviderConfigurations
  * @property 'MANUAL'|'QUICK_CREATE'|null $provisionMode
  * @property string|null $clientToken
@@ -20,7 +20,7 @@ class CreatePaymentConnectorRequest extends Request
      *     paymentManagerId: string,
      *     name: string,
      *     description?: string|null,
-     *     type: 'CoinbaseCDP'|'StripePrivy'|'AwsBilling',
+     *     type: 'CoinbaseCDP'|'StripePrivy'|'Stripe'|'PayPal'|'AmazonPay'|'AwsBilling',
      *     credentialProviderConfigurations?: list<Shapes\CredentialsProviderConfiguration>|null,
      *     provisionMode?: 'MANUAL'|'QUICK_CREATE'|null,
      *     clientToken?: string|null

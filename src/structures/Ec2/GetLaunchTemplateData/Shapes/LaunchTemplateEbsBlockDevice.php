@@ -11,10 +11,11 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $KmsKeyId
  * @property string|null $SnapshotId
  * @property int|null $VolumeSize
- * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|null $VolumeType
+ * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|'gp3a'|'io2a'|null $VolumeType
  * @property int|null $Throughput
  * @property int|null $VolumeInitializationRate
  * @property int|null $EbsCardIndex
+ * @property MultiAvailabilityZoneVolumeConfiguration|null $MultiAvailabilityZoneConfiguration
  */
 class LaunchTemplateEbsBlockDevice extends Shape
 {
@@ -26,10 +27,11 @@ class LaunchTemplateEbsBlockDevice extends Shape
      *     KmsKeyId?: string|null,
      *     SnapshotId?: string|null,
      *     VolumeSize?: int|null,
-     *     VolumeType?: 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|null,
+     *     VolumeType?: 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|'gp3a'|'io2a'|null,
      *     Throughput?: int|null,
      *     VolumeInitializationRate?: int|null,
-     *     EbsCardIndex?: int|null
+     *     EbsCardIndex?: int|null,
+     *     MultiAvailabilityZoneConfiguration?: MultiAvailabilityZoneVolumeConfiguration|null
      * } $args
      */
     public function __construct(array $args = [])

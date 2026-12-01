@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property InitializationStatusDetails|null $InitializationStatusDetails
  * @property string|null $AvailabilityZoneId
  * @property OperatorResponse|null $Operator
+ * @property MultiAvailabilityZoneStatusDetails|null $MultiAvailabilityZoneStatusDetails
  */
 class VolumeStatusItem extends Shape
 {
@@ -29,7 +30,8 @@ class VolumeStatusItem extends Shape
      *     AttachmentStatuses?: list<VolumeStatusAttachmentStatus>|null,
      *     InitializationStatusDetails?: InitializationStatusDetails|null,
      *     AvailabilityZoneId?: string|null,
-     *     Operator?: OperatorResponse|null
+     *     Operator?: OperatorResponse|null,
+     *     MultiAvailabilityZoneStatusDetails?: MultiAvailabilityZoneStatusDetails|null
      * } $args
      */
     public function __construct(array $args = [])

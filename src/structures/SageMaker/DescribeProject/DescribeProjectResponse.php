@@ -17,6 +17,8 @@ use Sunaoka\Aws\Structures\Response;
  * @property \Aws\Api\DateTimeResult $CreationTime
  * @property \Aws\Api\DateTimeResult|null $LastModifiedTime
  * @property Shapes\UserContext|null $LastModifiedBy
+ * @property 'CLASSIC'|'STANDARD'|null $ProjectType
+ * @property Shapes\ProjectConfigDetails|null $ProjectConfigDetails
  */
 class DescribeProjectResponse extends Response
 {

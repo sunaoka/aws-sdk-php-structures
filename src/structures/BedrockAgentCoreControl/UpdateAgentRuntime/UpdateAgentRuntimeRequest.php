@@ -23,6 +23,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<Shapes\AllowedPort>|null $allowedPorts
  * @property list<Shapes\ResourceConfiguration>|null $resourceConfigurations
  * @property string|null $clientToken
+ * @property list<Shapes\CpuConfiguration>|null $cpuConfigurations
  */
 class UpdateAgentRuntimeRequest extends Request
 {
@@ -45,7 +46,8 @@ class UpdateAgentRuntimeRequest extends Request
      *     platformVersion?: string|null,
      *     allowedPorts?: list<Shapes\AllowedPort>|null,
      *     resourceConfigurations?: list<Shapes\ResourceConfiguration>|null,
-     *     clientToken?: string|null
+     *     clientToken?: string|null,
+     *     cpuConfigurations?: list<Shapes\CpuConfiguration>|null
      * } $args
      */
     public function __construct(array $args)

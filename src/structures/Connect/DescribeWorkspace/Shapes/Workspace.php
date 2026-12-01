@@ -5,7 +5,7 @@ namespace Sunaoka\Aws\Structures\Connect\DescribeWorkspace\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property 'ALL'|'ASSIGNED'|'NONE'|null $Visibility
+ * @property 'ALL'|'ASSIGNED'|'PUBLIC'|'NONE'|null $Visibility
  * @property string $Id
  * @property string $Name
  * @property string $Arn
@@ -20,7 +20,7 @@ class Workspace extends Shape
 {
     /**
      * @param array{
-     *     Visibility?: 'ALL'|'ASSIGNED'|'NONE'|null,
+     *     Visibility?: 'ALL'|'ASSIGNED'|'PUBLIC'|'NONE'|null,
      *     Id: string,
      *     Name: string,
      *     Arn: string,

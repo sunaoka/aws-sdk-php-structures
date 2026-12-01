@@ -4,13 +4,18 @@ namespace Sunaoka\Aws\Structures\BedrockAgentCore;
 
 class BedrockAgentCoreClient extends \Aws\BedrockAgentCore\BedrockAgentCoreClient
 {
+    use AuthorizePaymentIntent\AuthorizePaymentIntentTrait;
     use BatchCreateMemoryRecords\BatchCreateMemoryRecordsTrait;
     use BatchDeleteMemoryRecords\BatchDeleteMemoryRecordsTrait;
     use BatchUpdateMemoryRecords\BatchUpdateMemoryRecordsTrait;
+    use CancelPaymentIntent\CancelPaymentIntentTrait;
+    use CapturePaymentIntent\CapturePaymentIntentTrait;
     use CompleteResourceTokenAuth\CompleteResourceTokenAuthTrait;
     use CreateABTest\CreateABTestTrait;
+    use CreateBuyerApprovalUrl\CreateBuyerApprovalUrlTrait;
     use CreateEvent\CreateEventTrait;
     use CreatePaymentInstrument\CreatePaymentInstrumentTrait;
+    use CreatePaymentIntent\CreatePaymentIntentTrait;
     use CreatePaymentSession\CreatePaymentSessionTrait;
     use DeleteABTest\DeleteABTestTrait;
     use DeleteBatchEvaluation\DeleteBatchEvaluationTrait;
@@ -33,6 +38,7 @@ class BedrockAgentCoreClient extends \Aws\BedrockAgentCore\BedrockAgentCoreClien
     use GetMemoryRecord\GetMemoryRecordTrait;
     use GetPaymentInstrument\GetPaymentInstrumentTrait;
     use GetPaymentInstrumentBalance\GetPaymentInstrumentBalanceTrait;
+    use GetPaymentIntent\GetPaymentIntentTrait;
     use GetPaymentSession\GetPaymentSessionTrait;
     use GetRecommendation\GetRecommendationTrait;
     use GetResourceApiKey\GetResourceApiKeyTrait;
@@ -42,6 +48,7 @@ class BedrockAgentCoreClient extends \Aws\BedrockAgentCore\BedrockAgentCoreClien
     use GetWorkloadAccessTokenForJWT\GetWorkloadAccessTokenForJWTTrait;
     use GetWorkloadAccessTokenForUserId\GetWorkloadAccessTokenForUserIdTrait;
     use IngestData\IngestDataTrait;
+    use InitiatePaymentIntent\InitiatePaymentIntentTrait;
     use InvokeAgentRuntime\InvokeAgentRuntimeTrait;
     use InvokeAgentRuntimeCommand\InvokeAgentRuntimeCommandTrait;
     use InvokeBrowser\InvokeBrowserTrait;

@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property array<string, string>|null $Tags
  * @property 'EBS_SNAPSHOT_MANAGEMENT'|'IMAGE_MANAGEMENT'|'EVENT_BASED_POLICY'|null $PolicyType
  * @property bool|null $DefaultPolicy
+ * @property 'MULTI_AVAILABILITY_ZONE_POLICY'|null $PolicyClass
  */
 class LifecyclePolicySummary extends Shape
 {
@@ -21,7 +22,8 @@ class LifecyclePolicySummary extends Shape
      *     State?: 'ENABLED'|'DISABLED'|'ERROR'|null,
      *     Tags?: array<string, string>|null,
      *     PolicyType?: 'EBS_SNAPSHOT_MANAGEMENT'|'IMAGE_MANAGEMENT'|'EVENT_BASED_POLICY'|null,
-     *     DefaultPolicy?: bool|null
+     *     DefaultPolicy?: bool|null,
+     *     PolicyClass?: 'MULTI_AVAILABILITY_ZONE_POLICY'|null
      * } $args
      */
     public function __construct(array $args = [])

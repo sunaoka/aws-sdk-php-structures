@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $TypeArn
  * @property 'HOOK_IN_PROGRESS'|'HOOK_COMPLETE_SUCCEEDED'|'HOOK_COMPLETE_FAILED'|'HOOK_FAILED'|null $Status
  * @property string|null $NextToken
+ * @property 'MANAGED'|'CUSTOM'|null $HookCategory
  */
 class ListHookResultsRequest extends Request
 {
@@ -19,7 +20,8 @@ class ListHookResultsRequest extends Request
      *     TargetId?: string|null,
      *     TypeArn?: string|null,
      *     Status?: 'HOOK_IN_PROGRESS'|'HOOK_COMPLETE_SUCCEEDED'|'HOOK_COMPLETE_FAILED'|'HOOK_FAILED'|null,
-     *     NextToken?: string|null
+     *     NextToken?: string|null,
+     *     HookCategory?: 'MANAGED'|'CUSTOM'|null
      * } $args
      */
     public function __construct(array $args = [])

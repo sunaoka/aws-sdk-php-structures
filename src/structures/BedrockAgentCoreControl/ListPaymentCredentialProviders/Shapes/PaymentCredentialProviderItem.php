@@ -6,7 +6,7 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property string $name
- * @property 'CoinbaseCDP'|'StripePrivy' $credentialProviderVendor
+ * @property 'CoinbaseCDP'|'StripePrivy'|'Stripe'|'PayPal'|'AmazonPay' $credentialProviderVendor
  * @property string $credentialProviderArn
  * @property \Aws\Api\DateTimeResult $createdTime
  * @property \Aws\Api\DateTimeResult $lastUpdatedTime
@@ -16,7 +16,7 @@ class PaymentCredentialProviderItem extends Shape
     /**
      * @param array{
      *     name: string,
-     *     credentialProviderVendor: 'CoinbaseCDP'|'StripePrivy',
+     *     credentialProviderVendor: 'CoinbaseCDP'|'StripePrivy'|'Stripe'|'PayPal'|'AmazonPay',
      *     credentialProviderArn: string,
      *     createdTime: \Aws\Api\DateTimeResult,
      *     lastUpdatedTime: \Aws\Api\DateTimeResult

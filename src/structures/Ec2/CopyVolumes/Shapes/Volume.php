@@ -10,7 +10,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $SourceVolumeId
  * @property int|null $Iops
  * @property list<Tag>|null $Tags
- * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|null $VolumeType
+ * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|'gp3a'|'io2a'|null $VolumeType
  * @property bool|null $FastRestored
  * @property bool|null $MultiAttachEnabled
  * @property int|null $Throughput
@@ -19,6 +19,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int|null $VolumeInitializationRate
  * @property string|null $VolumeArn
  * @property string|null $OwnerId
+ * @property MultiAvailabilityZoneVolumeConfiguration|null $MultiAvailabilityZoneConfiguration
+ * @property 'enabled'|'disabled'|null $TrimOnAttach
  * @property string|null $VolumeId
  * @property int|null $Size
  * @property string|null $SnapshotId
@@ -38,7 +40,7 @@ class Volume extends Shape
      *     SourceVolumeId?: string|null,
      *     Iops?: int|null,
      *     Tags?: list<Tag>|null,
-     *     VolumeType?: 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|null,
+     *     VolumeType?: 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|'gp3a'|'io2a'|null,
      *     FastRestored?: bool|null,
      *     MultiAttachEnabled?: bool|null,
      *     Throughput?: int|null,
@@ -47,6 +49,8 @@ class Volume extends Shape
      *     VolumeInitializationRate?: int|null,
      *     VolumeArn?: string|null,
      *     OwnerId?: string|null,
+     *     MultiAvailabilityZoneConfiguration?: MultiAvailabilityZoneVolumeConfiguration|null,
+     *     TrimOnAttach?: 'enabled'|'disabled'|null,
      *     VolumeId?: string|null,
      *     Size?: int|null,
      *     SnapshotId?: string|null,

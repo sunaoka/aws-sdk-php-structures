@@ -9,7 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'AWS_SYSTEMS_MANAGER'|null $ExecutionHandlerService
  * @property string $ExecutionHandler
  * @property bool|null $ExecuteOperationOnScriptFailure
- * @property int<10, 120>|null $ExecutionTimeout
+ * @property int<10, 300>|null $ExecutionTimeout
  * @property int<0, 3>|null $MaximumRetryCount
  */
 class Script extends Shape
@@ -20,7 +20,7 @@ class Script extends Shape
      *     ExecutionHandlerService?: 'AWS_SYSTEMS_MANAGER'|null,
      *     ExecutionHandler: string,
      *     ExecuteOperationOnScriptFailure?: bool|null,
-     *     ExecutionTimeout?: int<10, 120>|null,
+     *     ExecutionTimeout?: int<10, 300>|null,
      *     MaximumRetryCount?: int<0, 3>|null
      * } $args
      */

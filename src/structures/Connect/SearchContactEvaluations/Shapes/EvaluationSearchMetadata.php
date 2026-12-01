@@ -19,7 +19,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $AcknowledgerComment
  * @property string|null $SamplingJobId
  * @property string|null $ReviewId
- * @property 'AGENT'|'SYSTEM'|'CUSTOM_BOT'|'CUSTOMER'|null $ContactParticipantRole
+ * @property 'AGENT'|'SYSTEM'|'CUSTOM_BOT'|'CUSTOMER'|'LEX_BOT'|'AI_AGENT'|null $ContactParticipantRole
  * @property string|null $ContactParticipantId
  * @property int|null $EarnedPoints
  * @property int|null $MaxBasePoint
@@ -43,7 +43,7 @@ class EvaluationSearchMetadata extends Shape
      *     AcknowledgerComment?: string|null,
      *     SamplingJobId?: string|null,
      *     ReviewId?: string|null,
-     *     ContactParticipantRole?: 'AGENT'|'SYSTEM'|'CUSTOM_BOT'|'CUSTOMER'|null,
+     *     ContactParticipantRole?: 'AGENT'|'SYSTEM'|'CUSTOM_BOT'|'CUSTOMER'|'LEX_BOT'|'AI_AGENT'|null,
      *     ContactParticipantId?: string|null,
      *     EarnedPoints?: int|null,
      *     MaxBasePoint?: int|null,

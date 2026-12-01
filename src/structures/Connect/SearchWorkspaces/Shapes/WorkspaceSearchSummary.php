@@ -7,7 +7,7 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string|null $Id
  * @property string|null $Name
- * @property 'ALL'|'ASSIGNED'|'NONE'|null $Visibility
+ * @property 'ALL'|'ASSIGNED'|'PUBLIC'|'NONE'|null $Visibility
  * @property string|null $Description
  * @property string|null $Title
  * @property string|null $Arn
@@ -20,7 +20,7 @@ class WorkspaceSearchSummary extends Shape
      * @param array{
      *     Id?: string|null,
      *     Name?: string|null,
-     *     Visibility?: 'ALL'|'ASSIGNED'|'NONE'|null,
+     *     Visibility?: 'ALL'|'ASSIGNED'|'PUBLIC'|'NONE'|null,
      *     Description?: string|null,
      *     Title?: string|null,
      *     Arn?: string|null,

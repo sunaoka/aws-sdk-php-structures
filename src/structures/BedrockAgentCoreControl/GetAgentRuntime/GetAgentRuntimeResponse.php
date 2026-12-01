@@ -30,6 +30,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $platformVersion
  * @property list<Shapes\AllowedPort>|null $allowedPorts
  * @property list<Shapes\ResourceConfiguration>|null $resourceConfigurations
+ * @property list<Shapes\CpuConfiguration>|null $cpuConfigurations
  */
 class GetAgentRuntimeResponse extends Response
 {

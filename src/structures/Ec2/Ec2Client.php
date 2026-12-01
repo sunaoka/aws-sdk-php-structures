@@ -600,6 +600,7 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use ExportImage\ExportImageTrait;
     use ExportTransitGatewayRoutes\ExportTransitGatewayRoutesTrait;
     use ExportVerifiedAccessInstanceClientConfiguration\ExportVerifiedAccessInstanceClientConfigurationTrait;
+    use FailoverVolumes\FailoverVolumesTrait;
     use GetActiveVpnTunnelStatus\GetActiveVpnTunnelStatusTrait;
     use GetAllowedImagesSettings\GetAllowedImagesSettingsTrait;
     use GetAssociatedEnclaveCertificateIamRoles\GetAssociatedEnclaveCertificateIamRolesTrait;

@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $Content
  * @property TestCaseEntryPoint|null $EntryPoint
  * @property string|null $InitializationData
+ * @property SyntheticCustomerConfiguration|null $SyntheticCustomerConfiguration
  * @property string|null $Description
  * @property 'PUBLISHED'|'SAVED'|null $Status
  * @property \Aws\Api\DateTimeResult|null $LastModifiedTime
@@ -28,6 +29,7 @@ class TestCase extends Shape
      *     Content?: string|null,
      *     EntryPoint?: TestCaseEntryPoint|null,
      *     InitializationData?: string|null,
+     *     SyntheticCustomerConfiguration?: SyntheticCustomerConfiguration|null,
      *     Description?: string|null,
      *     Status?: 'PUBLISHED'|'SAVED'|null,
      *     LastModifiedTime?: \Aws\Api\DateTimeResult|null,

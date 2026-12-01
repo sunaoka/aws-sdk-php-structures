@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $ArtifactStoreUri
  * @property string $RoleArn
  * @property string|null $KmsKeyId
+ * @property Shapes\AccessControlConfiguration|null $AccessControlConfiguration
  * @property 'AutoModelRegistrationEnabled'|'AutoModelRegistrationDisabled'|null $ModelRegistrationMode
  * @property string|null $WeeklyMaintenanceWindowStart
  * @property 'ENABLED'|'DISABLED'|null $AccountDefaultStatus
@@ -23,6 +24,7 @@ class CreateMlflowAppRequest extends Request
      *     ArtifactStoreUri: string,
      *     RoleArn: string,
      *     KmsKeyId?: string|null,
+     *     AccessControlConfiguration?: Shapes\AccessControlConfiguration|null,
      *     ModelRegistrationMode?: 'AutoModelRegistrationEnabled'|'AutoModelRegistrationDisabled'|null,
      *     WeeklyMaintenanceWindowStart?: string|null,
      *     AccountDefaultStatus?: 'ENABLED'|'DISABLED'|null,

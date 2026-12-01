@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property array<string, string>|null $environmentVariables
  * @property list<Shapes\FilesystemConfiguration>|null $filesystemConfigurations
  * @property Shapes\CapacityProviderConfiguration|null $capacityProviderConfiguration
+ * @property list<Shapes\CpuConfiguration>|null $cpuConfigurations
  * @property array<string, string>|null $tags
  * @property string|null $platformVersion
  * @property list<Shapes\AllowedPort>|null $allowedPorts
@@ -42,6 +43,7 @@ class CreateAgentRuntimeRequest extends Request
      *     environmentVariables?: array<string, string>|null,
      *     filesystemConfigurations?: list<Shapes\FilesystemConfiguration>|null,
      *     capacityProviderConfiguration?: Shapes\CapacityProviderConfiguration|null,
+     *     cpuConfigurations?: list<Shapes\CpuConfiguration>|null,
      *     tags?: array<string, string>|null,
      *     platformVersion?: string|null,
      *     allowedPorts?: list<Shapes\AllowedPort>|null,

@@ -7,6 +7,7 @@ use Sunaoka\Aws\Structures\Response;
 /**
  * @property string|null $registryId
  * @property string|null $repositoryName
+ * @property 'FREE'|'PREMIUM'|null $repositoryType
  * @property string|null $uploadId
  * @property int<0, max>|null $lastByteReceived
  */

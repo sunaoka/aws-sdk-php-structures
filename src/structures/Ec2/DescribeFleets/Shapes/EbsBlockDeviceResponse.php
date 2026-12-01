@@ -12,7 +12,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $KmsKeyId
  * @property string|null $SnapshotId
  * @property int|null $VolumeSize
- * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|null $VolumeType
+ * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|'gp3a'|'io2a'|null $VolumeType
+ * @property MultiAvailabilityZoneVolumeConfiguration|null $MultiAvailabilityZoneConfiguration
  */
 class EbsBlockDeviceResponse extends Shape
 {
@@ -25,7 +26,8 @@ class EbsBlockDeviceResponse extends Shape
      *     KmsKeyId?: string|null,
      *     SnapshotId?: string|null,
      *     VolumeSize?: int|null,
-     *     VolumeType?: 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|null
+     *     VolumeType?: 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|'gp3a'|'io2a'|null,
+     *     MultiAvailabilityZoneConfiguration?: MultiAvailabilityZoneVolumeConfiguration|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -6,7 +6,7 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property string|null $VolumeId
- * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|null $VolumeType
+ * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|'gp3a'|'io2a'|null $VolumeType
  * @property 'creating'|'available'|'in-use'|'deleting'|'deleted'|'error'|null $State
  * @property int|null $Size
  * @property int|null $Iops
@@ -20,13 +20,14 @@ use Sunaoka\Aws\Structures\Shape;
  * @property \Aws\Api\DateTimeResult|null $CreateTime
  * @property \Aws\Api\DateTimeResult|null $RecycleBinEnterTime
  * @property \Aws\Api\DateTimeResult|null $RecycleBinExitTime
+ * @property MultiAvailabilityZoneVolumeConfiguration|null $MultiAvailabilityZoneConfiguration
  */
 class VolumeRecycleBinInfo extends Shape
 {
     /**
      * @param array{
      *     VolumeId?: string|null,
-     *     VolumeType?: 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|null,
+     *     VolumeType?: 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|'gp3a'|'io2a'|null,
      *     State?: 'creating'|'available'|'in-use'|'deleting'|'deleted'|'error'|null,
      *     Size?: int|null,
      *     Iops?: int|null,
@@ -39,7 +40,8 @@ class VolumeRecycleBinInfo extends Shape
      *     Operator?: OperatorResponse|null,
      *     CreateTime?: \Aws\Api\DateTimeResult|null,
      *     RecycleBinEnterTime?: \Aws\Api\DateTimeResult|null,
-     *     RecycleBinExitTime?: \Aws\Api\DateTimeResult|null
+     *     RecycleBinExitTime?: \Aws\Api\DateTimeResult|null,
+     *     MultiAvailabilityZoneConfiguration?: MultiAvailabilityZoneVolumeConfiguration|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -1,0 +1,23 @@
+<?php
+
+namespace Sunaoka\Aws\Structures\SageMaker\CreateModelMonitorConfig\Shapes;
+
+use Sunaoka\Aws\Structures\Shape;
+
+/**
+ * @property double $SamplingPercentage
+ * @property int<1, 5000>|null $MaxRecords
+ */
+class ModelMonitorSampling extends Shape
+{
+    /**
+     * @param array{
+     *     SamplingPercentage: double,
+     *     MaxRecords?: int<1, 5000>|null
+     * } $args
+     */
+    public function __construct(array $args)
+    {
+        $this->__data = $args;
+    }
+}

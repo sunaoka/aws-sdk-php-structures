@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'PASSED'|'FAILED'|'IN_PROGRESS'|'STOPPED'|null $Status
  * @property \Aws\Api\DateTimeResult|null $Timestamp
  * @property string|null $Record
+ * @property 'INITIATION'|'EXECUTION_START'|'OBSERVATION'|'COMPLETION'|'MESSAGE'|null $RecordType
  */
 class ExecutionRecord extends Shape
 {
@@ -17,7 +18,8 @@ class ExecutionRecord extends Shape
      *     ObservationId?: string|null,
      *     Status?: 'PASSED'|'FAILED'|'IN_PROGRESS'|'STOPPED'|null,
      *     Timestamp?: \Aws\Api\DateTimeResult|null,
-     *     Record?: string|null
+     *     Record?: string|null,
+     *     RecordType?: 'INITIATION'|'EXECUTION_START'|'OBSERVATION'|'COMPLETION'|'MESSAGE'|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $Content
  * @property Shapes\TestCaseEntryPoint|null $EntryPoint
  * @property string|null $InitializationData
+ * @property Shapes\SyntheticCustomerConfiguration|null $SyntheticCustomerConfiguration
  * @property string|null $Name
  * @property string|null $Description
  * @property 'PUBLISHED'|'SAVED'|null $Status
@@ -25,6 +26,7 @@ class UpdateTestCaseRequest extends Request
      *     Content?: string|null,
      *     EntryPoint?: Shapes\TestCaseEntryPoint|null,
      *     InitializationData?: string|null,
+     *     SyntheticCustomerConfiguration?: Shapes\SyntheticCustomerConfiguration|null,
      *     Name?: string|null,
      *     Description?: string|null,
      *     Status?: 'PUBLISHED'|'SAVED'|null,

@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $WeeklyMaintenanceWindowStart
  * @property list<string>|null $DefaultDomainIdList
  * @property 'ENABLED'|'DISABLED'|null $AccountDefaultStatus
+ * @property Shapes\AccessControlConfiguration|null $AccessControlConfiguration
  */
 class UpdateMlflowAppRequest extends Request
 {
@@ -23,7 +24,8 @@ class UpdateMlflowAppRequest extends Request
      *     ModelRegistrationMode?: 'AutoModelRegistrationEnabled'|'AutoModelRegistrationDisabled'|null,
      *     WeeklyMaintenanceWindowStart?: string|null,
      *     DefaultDomainIdList?: list<string>|null,
-     *     AccountDefaultStatus?: 'ENABLED'|'DISABLED'|null
+     *     AccountDefaultStatus?: 'ENABLED'|'DISABLED'|null,
+     *     AccessControlConfiguration?: Shapes\AccessControlConfiguration|null
      * } $args
      */
     public function __construct(array $args)

@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $Content
  * @property Shapes\TestCaseEntryPoint|null $EntryPoint
  * @property string|null $InitializationData
+ * @property Shapes\SyntheticCustomerConfiguration|null $SyntheticCustomerConfiguration
  * @property 'PUBLISHED'|'SAVED'|null $Status
  * @property string|null $TestCaseId
  * @property array<string, string>|null $Tags
@@ -27,6 +28,7 @@ class CreateTestCaseRequest extends Request
      *     Content: string,
      *     EntryPoint?: Shapes\TestCaseEntryPoint|null,
      *     InitializationData?: string|null,
+     *     SyntheticCustomerConfiguration?: Shapes\SyntheticCustomerConfiguration|null,
      *     Status?: 'PUBLISHED'|'SAVED'|null,
      *     TestCaseId?: string|null,
      *     Tags?: array<string, string>|null,

@@ -18,6 +18,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $TargetId
  * @property string|null $TypeArn
  * @property string|null $HookExecutionTarget
+ * @property 'MANAGED'|'CUSTOM'|null $HookCategory
  */
 class HookResultSummary extends Shape
 {
@@ -35,7 +36,8 @@ class HookResultSummary extends Shape
      *     TargetType?: 'CHANGE_SET'|'STACK'|'RESOURCE'|'CLOUD_CONTROL'|null,
      *     TargetId?: string|null,
      *     TypeArn?: string|null,
-     *     HookExecutionTarget?: string|null
+     *     HookExecutionTarget?: string|null,
+     *     HookCategory?: 'MANAGED'|'CUSTOM'|null
      * } $args
      */
     public function __construct(array $args = [])

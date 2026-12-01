@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<string>|null $TargetTags
  * @property list<string>|null $TagsToAdd
  * @property 'VOLUME'|'INSTANCE'|'ALL'|null $DefaultPolicyType
+ * @property 'MULTI_AVAILABILITY_ZONE_POLICY'|null $PolicyClass
  */
 class GetLifecyclePoliciesRequest extends Request
 {
@@ -21,7 +22,8 @@ class GetLifecyclePoliciesRequest extends Request
      *     ResourceTypes?: list<'VOLUME'|'INSTANCE'>|null,
      *     TargetTags?: list<string>|null,
      *     TagsToAdd?: list<string>|null,
-     *     DefaultPolicyType?: 'VOLUME'|'INSTANCE'|'ALL'|null
+     *     DefaultPolicyType?: 'VOLUME'|'INSTANCE'|'ALL'|null,
+     *     PolicyClass?: 'MULTI_AVAILABILITY_ZONE_POLICY'|null
      * } $args
      */
     public function __construct(array $args = [])

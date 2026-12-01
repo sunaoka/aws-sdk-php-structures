@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $reversedDirectionSourceServerArn
  * @property string|null $sourceNetworkID
  * @property string|null $agentVersion
+ * @property 'MULTI_AZ_ENABLED_VOLUME'|null $multiAzEnabledType
  */
 class DisconnectSourceServerResponse extends Response
 {

@@ -5,6 +5,7 @@ namespace Sunaoka\Aws\Structures\LakeFormation;
 class LakeFormationClient extends \Aws\LakeFormation\LakeFormationClient
 {
     use AddLFTagsToResource\AddLFTagsToResourceTrait;
+    use AnalyzeAccess\AnalyzeAccessTrait;
     use AssumeDecoratedRoleWithSAML\AssumeDecoratedRoleWithSAMLTrait;
     use AttachRLSPolicy\AttachRLSPolicyTrait;
     use BatchGrantPermissions\BatchGrantPermissionsTrait;

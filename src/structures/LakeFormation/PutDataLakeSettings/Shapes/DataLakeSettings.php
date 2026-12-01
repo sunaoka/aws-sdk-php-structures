@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property bool|null $AllowFullTableExternalDataAccess
  * @property list<DataLakePrincipal>|null $ExternalDataFilteringAllowList
  * @property list<string>|null $AuthorizedSessionTagValueList
+ * @property IdpSettings|null $IdpSettings
  */
 class DataLakeSettings extends Shape
 {
@@ -29,7 +30,8 @@ class DataLakeSettings extends Shape
      *     AllowExternalDataFiltering?: bool|null,
      *     AllowFullTableExternalDataAccess?: bool|null,
      *     ExternalDataFilteringAllowList?: list<DataLakePrincipal>|null,
-     *     AuthorizedSessionTagValueList?: list<string>|null
+     *     AuthorizedSessionTagValueList?: list<string>|null,
+     *     IdpSettings?: IdpSettings|null
      * } $args
      */
     public function __construct(array $args = [])

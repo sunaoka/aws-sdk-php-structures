@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $reversedDirectionSourceServerArn
  * @property string|null $sourceNetworkID
  * @property string|null $agentVersion
+ * @property 'MULTI_AZ_ENABLED_VOLUME'|null $multiAzEnabledType
  */
 class SourceServer extends Shape
 {
@@ -37,7 +38,8 @@ class SourceServer extends Shape
      *     replicationDirection?: 'FAILOVER'|'FAILBACK'|null,
      *     reversedDirectionSourceServerArn?: string|null,
      *     sourceNetworkID?: string|null,
-     *     agentVersion?: string|null
+     *     agentVersion?: string|null,
+     *     multiAzEnabledType?: 'MULTI_AZ_ENABLED_VOLUME'|null
      * } $args
      */
     public function __construct(array $args = [])

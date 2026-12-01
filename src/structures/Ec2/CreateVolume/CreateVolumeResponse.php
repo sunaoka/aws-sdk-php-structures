@@ -10,7 +10,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $SourceVolumeId
  * @property int|null $Iops
  * @property list<Shapes\Tag>|null $Tags
- * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|null $VolumeType
+ * @property 'standard'|'io1'|'io2'|'gp2'|'sc1'|'st1'|'gp3'|'gp3a'|'io2a'|null $VolumeType
  * @property bool|null $FastRestored
  * @property bool|null $MultiAttachEnabled
  * @property int|null $Throughput
@@ -19,6 +19,8 @@ use Sunaoka\Aws\Structures\Response;
  * @property int|null $VolumeInitializationRate
  * @property string|null $VolumeArn
  * @property string|null $OwnerId
+ * @property Shapes\MultiAvailabilityZoneVolumeConfiguration|null $MultiAvailabilityZoneConfiguration
+ * @property 'enabled'|'disabled'|null $TrimOnAttach
  * @property string|null $VolumeId
  * @property int|null $Size
  * @property string|null $SnapshotId

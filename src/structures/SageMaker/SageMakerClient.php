@@ -5,6 +5,7 @@ namespace Sunaoka\Aws\Structures\SageMaker;
 class SageMakerClient extends \Aws\SageMaker\SageMakerClient
 {
     use AddAssociation\AddAssociationTrait;
+    use AddCandidate\AddCandidateTrait;
     use AddInferenceGateway\AddInferenceGatewayTrait;
     use AddTags\AddTagsTrait;
     use AssociateTrialComponent\AssociateTrialComponentTrait;
@@ -57,6 +58,7 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use CreateInferenceRouter\CreateInferenceRouterTrait;
     use CreateJob\CreateJobTrait;
     use CreateLabelingJob\CreateLabelingJobTrait;
+    use CreateLeaderboard\CreateLeaderboardTrait;
     use CreateMlflowApp\CreateMlflowAppTrait;
     use CreateMlflowTrackingServer\CreateMlflowTrackingServerTrait;
     use CreateModel\CreateModelTrait;
@@ -64,6 +66,7 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use CreateModelCard\CreateModelCardTrait;
     use CreateModelCardExportJob\CreateModelCardExportJobTrait;
     use CreateModelExplainabilityJobDefinition\CreateModelExplainabilityJobDefinitionTrait;
+    use CreateModelMonitorConfig\CreateModelMonitorConfigTrait;
     use CreateModelPackage\CreateModelPackageTrait;
     use CreateModelPackageGroup\CreateModelPackageGroupTrait;
     use CreateModelQualityJobDefinition\CreateModelQualityJobDefinitionTrait;
@@ -100,6 +103,7 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use DeleteAppImageConfig\DeleteAppImageConfigTrait;
     use DeleteArtifact\DeleteArtifactTrait;
     use DeleteAssociation\DeleteAssociationTrait;
+    use DeleteCandidate\DeleteCandidateTrait;
     use DeleteCluster\DeleteClusterTrait;
     use DeleteClusterExtension\DeleteClusterExtensionTrait;
     use DeleteClusterSchedulerConfig\DeleteClusterSchedulerConfigTrait;
@@ -130,12 +134,14 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use DeleteInferenceExperiment\DeleteInferenceExperimentTrait;
     use DeleteInferenceRouter\DeleteInferenceRouterTrait;
     use DeleteJob\DeleteJobTrait;
+    use DeleteLeaderboard\DeleteLeaderboardTrait;
     use DeleteMlflowApp\DeleteMlflowAppTrait;
     use DeleteMlflowTrackingServer\DeleteMlflowTrackingServerTrait;
     use DeleteModel\DeleteModelTrait;
     use DeleteModelBiasJobDefinition\DeleteModelBiasJobDefinitionTrait;
     use DeleteModelCard\DeleteModelCardTrait;
     use DeleteModelExplainabilityJobDefinition\DeleteModelExplainabilityJobDefinitionTrait;
+    use DeleteModelMonitorConfig\DeleteModelMonitorConfigTrait;
     use DeleteModelPackage\DeleteModelPackageTrait;
     use DeleteModelPackageGroup\DeleteModelPackageGroupTrait;
     use DeleteModelPackageGroupPolicy\DeleteModelPackageGroupPolicyTrait;
@@ -247,10 +253,14 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use DisassociateTrialComponent\DisassociateTrialComponentTrait;
     use EnableSagemakerServicecatalogPortfolio\EnableSagemakerServicecatalogPortfolioTrait;
     use ExtendTrainingPlan\ExtendTrainingPlanTrait;
+    use GetCandidate\GetCandidateTrait;
     use GetCapacityReservationUsage\GetCapacityReservationUsageTrait;
     use GetDeviceFleetReport\GetDeviceFleetReportTrait;
     use GetEndpointPolicy\GetEndpointPolicyTrait;
+    use GetLeaderboard\GetLeaderboardTrait;
     use GetLineageGroupPolicy\GetLineageGroupPolicyTrait;
+    use GetModelMonitorConfig\GetModelMonitorConfigTrait;
+    use GetModelMonitorExecution\GetModelMonitorExecutionTrait;
     use GetModelPackageGroupPolicy\GetModelPackageGroupPolicyTrait;
     use GetSagemakerServicecatalogPortfolioStatus\GetSagemakerServicecatalogPortfolioStatusTrait;
     use GetScalingConfigurationRecommendation\GetScalingConfigurationRecommendationTrait;
@@ -267,6 +277,7 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use ListArtifacts\ListArtifactsTrait;
     use ListAssociations\ListAssociationsTrait;
     use ListAutoMLJobs\ListAutoMLJobsTrait;
+    use ListCandidates\ListCandidatesTrait;
     use ListCandidatesForAutoMLJob\ListCandidatesForAutoMLJobTrait;
     use ListCapacityReservations\ListCapacityReservationsTrait;
     use ListClusterEvents\ListClusterEventsTrait;
@@ -309,6 +320,7 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use ListJobs\ListJobsTrait;
     use ListLabelingJobs\ListLabelingJobsTrait;
     use ListLabelingJobsForWorkteam\ListLabelingJobsForWorkteamTrait;
+    use ListLeaderboards\ListLeaderboardsTrait;
     use ListLineageGroups\ListLineageGroupsTrait;
     use ListMlflowApps\ListMlflowAppsTrait;
     use ListMlflowTrackingServers\ListMlflowTrackingServersTrait;
@@ -318,6 +330,8 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use ListModelCards\ListModelCardsTrait;
     use ListModelExplainabilityJobDefinitions\ListModelExplainabilityJobDefinitionsTrait;
     use ListModelMetadata\ListModelMetadataTrait;
+    use ListModelMonitorConfigs\ListModelMonitorConfigsTrait;
+    use ListModelMonitorExecutions\ListModelMonitorExecutionsTrait;
     use ListModelPackageGroups\ListModelPackageGroupsTrait;
     use ListModelPackages\ListModelPackagesTrait;
     use ListModelQualityJobDefinitions\ListModelQualityJobDefinitionsTrait;
@@ -425,6 +439,7 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use UpdateMlflowApp\UpdateMlflowAppTrait;
     use UpdateMlflowTrackingServer\UpdateMlflowTrackingServerTrait;
     use UpdateModelCard\UpdateModelCardTrait;
+    use UpdateModelMonitorConfig\UpdateModelMonitorConfigTrait;
     use UpdateModelPackage\UpdateModelPackageTrait;
     use UpdateMonitoringAlert\UpdateMonitoringAlertTrait;
     use UpdateMonitoringSchedule\UpdateMonitoringScheduleTrait;

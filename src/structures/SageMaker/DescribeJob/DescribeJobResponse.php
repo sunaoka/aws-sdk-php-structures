@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string $JobName
  * @property string $JobArn
  * @property string $RoleArn
- * @property 'AgentRFT'|'SyntheticDataGeneration'|'DataQualityEvaluation'|'AgentRFTEvaluation'|'DataTransformation' $JobCategory
+ * @property 'AgentRFT'|'SyntheticDataGeneration'|'DataQualityEvaluation'|'AgentRFTEvaluation'|'GenAIEvaluation'|'GapAnalysis'|'DataTransformation' $JobCategory
  * @property string $JobConfigSchemaVersion
  * @property string|null $JobConfigDocument
  * @property \Aws\Api\DateTimeResult $CreationTime

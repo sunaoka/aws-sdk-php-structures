@@ -17,6 +17,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property \Aws\Api\DateTimeResult $updatedAt
  * @property list<string>|null $failureReasons
  * @property list<MetadataConfiguration>|null $metadataConfigurations
+ * @property 'API_INPUT_ONLY'|'IDENTITY_ENHANCED_SESSION_ELSE_API_INPUT'|'IDENTITY_ENHANCED_SESSION'|null $userContextModeForRetrieval
+ * @property list<TrustedIdentitySource>|null $trustedIdentitySources
  */
 class KnowledgeBase extends Shape
 {
@@ -33,7 +35,9 @@ class KnowledgeBase extends Shape
      *     createdAt: \Aws\Api\DateTimeResult,
      *     updatedAt: \Aws\Api\DateTimeResult,
      *     failureReasons?: list<string>|null,
-     *     metadataConfigurations?: list<MetadataConfiguration>|null
+     *     metadataConfigurations?: list<MetadataConfiguration>|null,
+     *     userContextModeForRetrieval?: 'API_INPUT_ONLY'|'IDENTITY_ENHANCED_SESSION_ELSE_API_INPUT'|'IDENTITY_ENHANCED_SESSION'|null,
+     *     trustedIdentitySources?: list<TrustedIdentitySource>|null
      * } $args
      */
     public function __construct(array $args)

@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool|null $CopyTags
  * @property bool|null $ExtendDeletion
  * @property list<Shapes\CrossRegionCopyTarget>|null $CrossRegionCopyTargets
+ * @property Shapes\CrossRegionCopyConfiguration|null $CrossRegionCopyConfiguration
  * @property Shapes\Exclusions|null $Exclusions
  */
 class UpdateLifecyclePolicyRequest extends Request
@@ -31,6 +32,7 @@ class UpdateLifecyclePolicyRequest extends Request
      *     CopyTags?: bool|null,
      *     ExtendDeletion?: bool|null,
      *     CrossRegionCopyTargets?: list<Shapes\CrossRegionCopyTarget>|null,
+     *     CrossRegionCopyConfiguration?: Shapes\CrossRegionCopyConfiguration|null,
      *     Exclusions?: Shapes\Exclusions|null
      * } $args
      */

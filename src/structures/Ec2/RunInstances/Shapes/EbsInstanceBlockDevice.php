@@ -13,6 +13,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $VolumeOwnerId
  * @property OperatorResponse|null $Operator
  * @property int|null $EbsCardIndex
+ * @property MultiAvailabilityZoneVolumeConfiguration|null $MultiAvailabilityZoneConfiguration
+ * @property 'enabled'|'disabled'|null $TrimState
  */
 class EbsInstanceBlockDevice extends Shape
 {
@@ -25,7 +27,9 @@ class EbsInstanceBlockDevice extends Shape
      *     AssociatedResource?: string|null,
      *     VolumeOwnerId?: string|null,
      *     Operator?: OperatorResponse|null,
-     *     EbsCardIndex?: int|null
+     *     EbsCardIndex?: int|null,
+     *     MultiAvailabilityZoneConfiguration?: MultiAvailabilityZoneVolumeConfiguration|null,
+     *     TrimState?: 'enabled'|'disabled'|null
      * } $args
      */
     public function __construct(array $args = [])

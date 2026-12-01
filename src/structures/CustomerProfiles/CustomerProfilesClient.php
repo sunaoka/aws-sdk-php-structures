@@ -7,6 +7,7 @@ class CustomerProfilesClient extends \Aws\CustomerProfiles\CustomerProfilesClien
     use AddProfileKey\AddProfileKeyTrait;
     use AssociateStreamForSegments\AssociateStreamForSegmentsTrait;
     use BatchGetCalculatedAttributeForProfile\BatchGetCalculatedAttributeForProfileTrait;
+    use BatchGetIntentForProfile\BatchGetIntentForProfileTrait;
     use BatchGetProfile\BatchGetProfileTrait;
     use BatchPutProfileObject\BatchPutProfileObjectTrait;
     use CreateCalculatedAttributeDefinition\CreateCalculatedAttributeDefinitionTrait;
@@ -30,6 +31,7 @@ class CustomerProfilesClient extends \Aws\CustomerProfiles\CustomerProfilesClien
     use DeleteEventStream\DeleteEventStreamTrait;
     use DeleteEventTrigger\DeleteEventTriggerTrait;
     use DeleteIntegration\DeleteIntegrationTrait;
+    use DeleteIntentDefinition\DeleteIntentDefinitionTrait;
     use DeleteProfile\DeleteProfileTrait;
     use DeleteProfileKey\DeleteProfileKeyTrait;
     use DeleteProfileObject\DeleteProfileObjectTrait;
@@ -52,6 +54,7 @@ class CustomerProfilesClient extends \Aws\CustomerProfiles\CustomerProfilesClien
     use GetEventTrigger\GetEventTriggerTrait;
     use GetIdentityResolutionJob\GetIdentityResolutionJobTrait;
     use GetIntegration\GetIntegrationTrait;
+    use GetIntentDefinition\GetIntentDefinitionTrait;
     use GetMatches\GetMatchesTrait;
     use GetObjectTypeAttributeStatistics\GetObjectTypeAttributeStatisticsTrait;
     use GetProfileHistoryRecord\GetProfileHistoryRecordTrait;
@@ -82,6 +85,7 @@ class CustomerProfilesClient extends \Aws\CustomerProfiles\CustomerProfilesClien
     use ListEventTriggers\ListEventTriggersTrait;
     use ListIdentityResolutionJobs\ListIdentityResolutionJobsTrait;
     use ListIntegrations\ListIntegrationsTrait;
+    use ListIntentTypes\ListIntentTypesTrait;
     use ListObjectTypeAttributeValues\ListObjectTypeAttributeValuesTrait;
     use ListObjectTypeAttributes\ListObjectTypeAttributesTrait;
     use ListProfileAttributeValues\ListProfileAttributeValuesTrait;
@@ -102,6 +106,7 @@ class CustomerProfilesClient extends \Aws\CustomerProfiles\CustomerProfilesClien
     use MergeProfiles\MergeProfilesTrait;
     use PutDomainObjectType\PutDomainObjectTypeTrait;
     use PutIntegration\PutIntegrationTrait;
+    use PutIntentDefinition\PutIntentDefinitionTrait;
     use PutProfileObject\PutProfileObjectTrait;
     use PutProfileObjectType\PutProfileObjectTypeTrait;
     use PutSegmentSubscription\PutSegmentSubscriptionTrait;

@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $NextToken
  * @property 'Name'|'CreationTime'|null $SortBy
  * @property 'Ascending'|'Descending'|null $SortOrder
+ * @property 'CLASSIC'|'STANDARD'|null $ProjectType
  */
 class ListProjectsRequest extends Request
 {
@@ -23,7 +24,8 @@ class ListProjectsRequest extends Request
      *     NameContains?: string|null,
      *     NextToken?: string|null,
      *     SortBy?: 'Name'|'CreationTime'|null,
-     *     SortOrder?: 'Ascending'|'Descending'|null
+     *     SortOrder?: 'Ascending'|'Descending'|null,
+     *     ProjectType?: 'CLASSIC'|'STANDARD'|null
      * } $args
      */
     public function __construct(array $args = [])

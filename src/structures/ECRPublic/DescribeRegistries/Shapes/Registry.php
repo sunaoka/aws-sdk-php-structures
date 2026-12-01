@@ -10,6 +10,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $registryUri
  * @property bool $verified
  * @property list<RegistryAlias> $aliases
+ * @property 'ENABLED'|'DISABLED'|null $premiumStatus
+ * @property string|null $premiumRegistryUri
  */
 class Registry extends Shape
 {
@@ -19,7 +21,9 @@ class Registry extends Shape
      *     registryArn: string,
      *     registryUri: string,
      *     verified: bool,
-     *     aliases: list<RegistryAlias>
+     *     aliases: list<RegistryAlias>,
+     *     premiumStatus?: 'ENABLED'|'DISABLED'|null,
+     *     premiumRegistryUri?: string|null
      * } $args
      */
     public function __construct(array $args)

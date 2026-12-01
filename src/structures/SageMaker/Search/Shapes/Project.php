@@ -18,6 +18,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<Tag>|null $Tags
  * @property \Aws\Api\DateTimeResult|null $LastModifiedTime
  * @property UserContext|null $LastModifiedBy
+ * @property 'CLASSIC'|'STANDARD'|null $ProjectType
+ * @property ProjectConfigDetails|null $ProjectConfigDetails
  */
 class Project extends Shape
 {
@@ -35,7 +37,9 @@ class Project extends Shape
      *     TemplateProviderDetails?: list<TemplateProviderDetail>|null,
      *     Tags?: list<Tag>|null,
      *     LastModifiedTime?: \Aws\Api\DateTimeResult|null,
-     *     LastModifiedBy?: UserContext|null
+     *     LastModifiedBy?: UserContext|null,
+     *     ProjectType?: 'CLASSIC'|'STANDARD'|null,
+     *     ProjectConfigDetails?: ProjectConfigDetails|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -10,6 +10,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property \Aws\Api\DateTimeResult|null $imagePushedAt
  * @property string|null $imageManifestMediaType
  * @property string|null $artifactMediaType
+ * @property 'ACTIVE'|'DEPRECATED'|null $imageStatus
+ * @property \Aws\Api\DateTimeResult|null $scheduledDeletionAt
  */
 class ReferencedImageDetail extends Shape
 {
@@ -19,7 +21,9 @@ class ReferencedImageDetail extends Shape
      *     imageSizeInBytes?: int|null,
      *     imagePushedAt?: \Aws\Api\DateTimeResult|null,
      *     imageManifestMediaType?: string|null,
-     *     artifactMediaType?: string|null
+     *     artifactMediaType?: string|null,
+     *     imageStatus?: 'ACTIVE'|'DEPRECATED'|null,
+     *     scheduledDeletionAt?: \Aws\Api\DateTimeResult|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $ecrRepositoryPrefix
  * @property string|null $credentialArn
  * @property string|null $customRoleArn
+ * @property string|null $upstreamRoleArn
  */
 class UpdatePullThroughCacheRuleRequest extends Request
 {
@@ -17,7 +18,8 @@ class UpdatePullThroughCacheRuleRequest extends Request
      *     registryId?: string|null,
      *     ecrRepositoryPrefix: string,
      *     credentialArn?: string|null,
-     *     customRoleArn?: string|null
+     *     customRoleArn?: string|null,
+     *     upstreamRoleArn?: string|null
      * } $args
      */
     public function __construct(array $args)

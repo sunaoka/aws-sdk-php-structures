@@ -12,6 +12,9 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $aboutText
  * @property string|null $usageText
  * @property bool|null $marketplaceCertified
+ * @property list<'BASE_IMAGES'|'APPLICATION_RUNTIMES'|'DATABASES'|'AI_ML'|'NETWORKING'|'SECURITY'|'MONITORING'|'CI_CD_TOOLS'|'KUBERNETES_EXTENSIONS'|'WEB_SERVERS'|'STREAMING'>|null $categories
+ * @property list<'FIPS'|'STIG'|'SIGNED'|'SBOM'|'CIS'>|null $badges
+ * @property list<'IMAGE'|'HELM'>|null $artifactTypes
  */
 class RepositoryCatalogData extends Shape
 {
@@ -23,7 +26,10 @@ class RepositoryCatalogData extends Shape
      *     logoUrl?: string|null,
      *     aboutText?: string|null,
      *     usageText?: string|null,
-     *     marketplaceCertified?: bool|null
+     *     marketplaceCertified?: bool|null,
+     *     categories?: list<'BASE_IMAGES'|'APPLICATION_RUNTIMES'|'DATABASES'|'AI_ML'|'NETWORKING'|'SECURITY'|'MONITORING'|'CI_CD_TOOLS'|'KUBERNETES_EXTENSIONS'|'WEB_SERVERS'|'STREAMING'>|null,
+     *     badges?: list<'FIPS'|'STIG'|'SIGNED'|'SBOM'|'CIS'>|null,
+     *     artifactTypes?: list<'IMAGE'|'HELM'>|null
      * } $args
      */
     public function __construct(array $args = [])
