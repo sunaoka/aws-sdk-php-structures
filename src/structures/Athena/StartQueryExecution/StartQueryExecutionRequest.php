@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<string>|null $ExecutionParameters
  * @property Shapes\ResultReuseConfiguration|null $ResultReuseConfiguration
  * @property Shapes\EngineConfiguration|null $EngineConfiguration
+ * @property string|null $EngineVersion
  */
 class StartQueryExecutionRequest extends Request
 {
@@ -25,7 +26,8 @@ class StartQueryExecutionRequest extends Request
      *     WorkGroup?: string|null,
      *     ExecutionParameters?: list<string>|null,
      *     ResultReuseConfiguration?: Shapes\ResultReuseConfiguration|null,
-     *     EngineConfiguration?: Shapes\EngineConfiguration|null
+     *     EngineConfiguration?: Shapes\EngineConfiguration|null,
+     *     EngineVersion?: string|null
      * } $args
      */
     public function __construct(array $args)

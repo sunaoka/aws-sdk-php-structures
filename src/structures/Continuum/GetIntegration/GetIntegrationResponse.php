@@ -12,6 +12,8 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\ProviderDetails $providerDetails
  * @property \Aws\Api\DateTimeResult $createdAt
  * @property \Aws\Api\DateTimeResult $updatedAt
+ * @property string|null $kmsKeyId
+ * @property array<string, string>|null $tags
  */
 class GetIntegrationResponse extends Response
 {

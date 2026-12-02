@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $CertificateAuthorityArn
  * @property string $Principal
  * @property string|null $SourceAccount
- * @property list<'IssueCertificate'|'GetCertificate'|'ListPermissions'> $Actions
+ * @property list<'IssueCertificate'|'GetCertificate'|'ListPermissions'|'CreateCertificateAuthorityAssociation'|'DescribeCertificateAuthority'|'GetCertificateAuthorityCertificate'|'DeleteCertificateAuthorityAssociation'> $Actions
  */
 class CreatePermissionRequest extends Request
 {
@@ -17,7 +17,7 @@ class CreatePermissionRequest extends Request
      *     CertificateAuthorityArn: string,
      *     Principal: string,
      *     SourceAccount?: string|null,
-     *     Actions: list<'IssueCertificate'|'GetCertificate'|'ListPermissions'>
+     *     Actions: list<'IssueCertificate'|'GetCertificate'|'ListPermissions'|'CreateCertificateAuthorityAssociation'|'DescribeCertificateAuthority'|'GetCertificateAuthorityCertificate'|'DeleteCertificateAuthorityAssociation'>
      * } $args
      */
     public function __construct(array $args)

@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $QueryString
  * @property string|null $NamedQueryId
  * @property string|null $WorkGroup
+ * @property NamedQueryCompatibilityResult|null $CompatibilityResult
  */
 class NamedQuery extends Shape
 {
@@ -21,7 +22,8 @@ class NamedQuery extends Shape
      *     Database: string,
      *     QueryString: string,
      *     NamedQueryId?: string|null,
-     *     WorkGroup?: string|null
+     *     WorkGroup?: string|null,
+     *     CompatibilityResult?: NamedQueryCompatibilityResult|null
      * } $args
      */
     public function __construct(array $args)

@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool|null $disableSessionTags
  * @property string|null $targetRoleArn
  * @property string|null $policy
+ * @property Shapes\WorkloadIdentityConfigRequest|null $workloadIdentityConfig
  */
 class UpdatePodIdentityAssociationRequest extends Request
 {
@@ -23,7 +24,8 @@ class UpdatePodIdentityAssociationRequest extends Request
      *     clientRequestToken?: string|null,
      *     disableSessionTags?: bool|null,
      *     targetRoleArn?: string|null,
-     *     policy?: string|null
+     *     policy?: string|null,
+     *     workloadIdentityConfig?: Shapes\WorkloadIdentityConfigRequest|null
      * } $args
      */
     public function __construct(array $args)

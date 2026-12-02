@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property int<1, 1000>|null $MaxResults
  * @property string|null $NextToken
  * @property bool|null $ShowFilterExpression
+ * @property list<'BlendedCost'|'UnblendedCost'|'AmortizedCost'|'NetUnblendedCost'|'NetAmortizedCost'|'UsageQuantity'|'NormalizedUsageAmount'|'Hours'|'PublicOnDemandCost'|'EstimatedContractedCost'>|null $Metrics
  */
 class DescribeBudgetsRequest extends Request
 {
@@ -17,7 +18,8 @@ class DescribeBudgetsRequest extends Request
      *     AccountId: string,
      *     MaxResults?: int<1, 1000>|null,
      *     NextToken?: string|null,
-     *     ShowFilterExpression?: bool|null
+     *     ShowFilterExpression?: bool|null,
+     *     Metrics?: list<'BlendedCost'|'UnblendedCost'|'AmortizedCost'|'NetUnblendedCost'|'NetAmortizedCost'|'UsageQuantity'|'NormalizedUsageAmount'|'Hours'|'PublicOnDemandCost'|'EstimatedContractedCost'>|null
      * } $args
      */
     public function __construct(array $args)

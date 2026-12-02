@@ -20,8 +20,10 @@ class AgentRegistryControlClient extends \Aws\AgentRegistryControl\AgentRegistry
     use ListRegistries\ListRegistriesTrait;
     use ListRegistryRecords\ListRegistryRecordsTrait;
     use ListTagsForResource\ListTagsForResourceTrait;
+    use QuarantineRegisteredWorkload\QuarantineRegisteredWorkloadTrait;
     use SubmitRegistryRecordForApproval\SubmitRegistryRecordForApprovalTrait;
     use TagResource\TagResourceTrait;
+    use UnquarantineRegisteredWorkload\UnquarantineRegisteredWorkloadTrait;
     use UntagResource\UntagResourceTrait;
     use UpdatePublisherAssociationApprovalStatus\UpdatePublisherAssociationApprovalStatusTrait;
     use UpdateRegistry\UpdateRegistryTrait;

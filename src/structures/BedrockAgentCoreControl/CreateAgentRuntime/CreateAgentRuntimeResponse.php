@@ -7,6 +7,7 @@ use Sunaoka\Aws\Structures\Response;
 /**
  * @property string $agentRuntimeArn
  * @property Shapes\WorkloadIdentityDetails|null $workloadIdentityDetails
+ * @property string|null $workloadIdentityTemplateArn
  * @property string $agentRuntimeId
  * @property string $agentRuntimeVersion
  * @property \Aws\Api\DateTimeResult $createdAt

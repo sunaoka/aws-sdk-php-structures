@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int|null $ServiceProcessingTimeInMillis
  * @property ResultReuseInformation|null $ResultReuseInformation
  * @property double|null $DpuCount
+ * @property int|null $DpuConsumedInMillis
  */
 class QueryExecutionStatistics extends Shape
 {
@@ -29,7 +30,8 @@ class QueryExecutionStatistics extends Shape
      *     QueryPlanningTimeInMillis?: int|null,
      *     ServiceProcessingTimeInMillis?: int|null,
      *     ResultReuseInformation?: ResultReuseInformation|null,
-     *     DpuCount?: double|null
+     *     DpuCount?: double|null,
+     *     DpuConsumedInMillis?: int|null
      * } $args
      */
     public function __construct(array $args = [])

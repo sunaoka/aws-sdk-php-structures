@@ -11,7 +11,8 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $IdempotencyToken
  * @property 'FIPS_140_2_LEVEL_2_OR_HIGHER'|'FIPS_140_2_LEVEL_3_OR_HIGHER'|'CCPC_LEVEL_1_OR_HIGHER'|null $KeyStorageSecurityStandard
  * @property list<Shapes\Tag>|null $Tags
- * @property 'GENERAL_PURPOSE'|'SHORT_LIVED_CERTIFICATE'|null $UsageMode
+ * @property 'GENERAL_PURPOSE'|'SHORT_LIVED_CERTIFICATE'|'SERVICE_AFFILIATED'|null $UsageMode
+ * @property Shapes\ServiceAffiliation|null $ServiceAffiliation
  */
 class CreateCertificateAuthorityRequest extends Request
 {
@@ -23,7 +24,8 @@ class CreateCertificateAuthorityRequest extends Request
      *     IdempotencyToken?: string|null,
      *     KeyStorageSecurityStandard?: 'FIPS_140_2_LEVEL_2_OR_HIGHER'|'FIPS_140_2_LEVEL_3_OR_HIGHER'|'CCPC_LEVEL_1_OR_HIGHER'|null,
      *     Tags?: list<Shapes\Tag>|null,
-     *     UsageMode?: 'GENERAL_PURPOSE'|'SHORT_LIVED_CERTIFICATE'|null
+     *     UsageMode?: 'GENERAL_PURPOSE'|'SHORT_LIVED_CERTIFICATE'|'SERVICE_AFFILIATED'|null,
+     *     ServiceAffiliation?: Shapes\ServiceAffiliation|null
      * } $args
      */
     public function __construct(array $args)

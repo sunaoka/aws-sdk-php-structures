@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $failureReason
  * @property string $name
  * @property string $id
+ * @property 'QUARANTINING'|'QUARANTINED'|'UNQUARANTINING'|null $quarantineStatus
  */
 class GetAgentRuntimeEndpointResponse extends Response
 {

@@ -28,6 +28,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $webAclArn
  * @property Shapes\WafConfiguration|null $wafConfiguration
  * @property Shapes\DomainOverride|null $domainOverride
+ * @property string|null $workloadIdentityTemplateArn
  */
 class GetGatewayResponse extends Response
 {

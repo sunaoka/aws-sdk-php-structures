@@ -45,7 +45,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string $source
  * @property string $sourceFindingId
  * @property \Aws\Api\DateTimeResult $reportedAt
- * @property 'SUBMITTED'|'VALIDATING'|'CONFIRMED'|'DISCARDED' $status
+ * @property 'SUBMITTED'|'VALIDATING'|'CONFIRMED'|'DISCARDED'|'NOT_PURSUED' $status
  * @property \Aws\Api\DateTimeResult $statusUpdatedAt
  * @property \Aws\Api\DateTimeResult $createdAt
  * @property string|null $scanRunId
@@ -55,6 +55,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $duplicateOfIssueId
  * @property string|null $createdIssueId
  * @property \Aws\Api\DateTimeResult|null $completedAt
+ * @property 'FOCUS_MODE'|'ISSUE_BUDGET'|null $notPursuedReason
  */
 class GetCodeFindingResponse extends Response
 {

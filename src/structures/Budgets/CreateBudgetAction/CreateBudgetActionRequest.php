@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $AccountId
  * @property string $BudgetName
  * @property 'ACTUAL'|'FORECASTED' $NotificationType
- * @property 'APPLY_IAM_POLICY'|'APPLY_SCP_POLICY'|'RUN_SSM_DOCUMENTS' $ActionType
+ * @property 'APPLY_IAM_POLICY'|'APPLY_SCP_POLICY'|'RUN_SSM_DOCUMENTS'|'BLOCK_SERVICE' $ActionType
  * @property Shapes\ActionThreshold $ActionThreshold
  * @property Shapes\Definition $Definition
  * @property string $ExecutionRoleArn
@@ -23,7 +23,7 @@ class CreateBudgetActionRequest extends Request
      *     AccountId: string,
      *     BudgetName: string,
      *     NotificationType: 'ACTUAL'|'FORECASTED',
-     *     ActionType: 'APPLY_IAM_POLICY'|'APPLY_SCP_POLICY'|'RUN_SSM_DOCUMENTS',
+     *     ActionType: 'APPLY_IAM_POLICY'|'APPLY_SCP_POLICY'|'RUN_SSM_DOCUMENTS'|'BLOCK_SERVICE',
      *     ActionThreshold: Shapes\ActionThreshold,
      *     Definition: Shapes\Definition,
      *     ExecutionRoleArn: string,

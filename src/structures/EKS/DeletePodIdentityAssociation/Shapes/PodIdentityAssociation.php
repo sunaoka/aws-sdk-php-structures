@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $targetRoleArn
  * @property string|null $externalId
  * @property string|null $policy
+ * @property WorkloadIdentityConfigResponse|null $workloadIdentityConfig
  */
 class PodIdentityAssociation extends Shape
 {
@@ -37,7 +38,8 @@ class PodIdentityAssociation extends Shape
      *     disableSessionTags?: bool|null,
      *     targetRoleArn?: string|null,
      *     externalId?: string|null,
-     *     policy?: string|null
+     *     policy?: string|null,
+     *     workloadIdentityConfig?: WorkloadIdentityConfigResponse|null
      * } $args
      */
     public function __construct(array $args = [])

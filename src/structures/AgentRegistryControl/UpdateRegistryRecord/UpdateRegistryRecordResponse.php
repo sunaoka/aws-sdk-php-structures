@@ -23,6 +23,10 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $createdBy
  * @property Shapes\CustomMetadataDocument|null $customMetadata
  * @property 'COMPLIANT'|'NON_COMPLIANT'|null $customMetadataSchemaComplianceStatus
+ * @property 'QUARANTINING'|'QUARANTINED'|'UNQUARANTINING'|null $quarantineStatus
+ * @property string|null $quarantinedBy
+ * @property \Aws\Api\DateTimeResult|null $quarantinedAt
+ * @property string|null $quarantineReason
  * @property Shapes\AuthorizationData|null $authorizationData
  */
 class UpdateRegistryRecordResponse extends Response

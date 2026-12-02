@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $clientToken
  * @property string|null $encryptionKeyArn
  * @property array<string, string>|null $tags
+ * @property array<string, Shapes\CreatePolicyInformationProviderConfiguration>|null $policyInformationProviderConfiguration
  */
 class CreatePolicyEngineRequest extends Request
 {
@@ -19,7 +20,8 @@ class CreatePolicyEngineRequest extends Request
      *     description?: string|null,
      *     clientToken?: string|null,
      *     encryptionKeyArn?: string|null,
-     *     tags?: array<string, string>|null
+     *     tags?: array<string, string>|null,
+     *     policyInformationProviderConfiguration?: array<string, Shapes\CreatePolicyInformationProviderConfiguration>|null
      * } $args
      */
     public function __construct(array $args)

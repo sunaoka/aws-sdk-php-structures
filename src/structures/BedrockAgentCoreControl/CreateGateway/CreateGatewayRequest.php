@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property 'DEBUG'|null $exceptionLevel
  * @property array<string, string>|null $tags
  * @property Shapes\DomainOverride|null $domainOverride
+ * @property string|null $workloadIdentityTemplateArn
  */
 class CreateGatewayRequest extends Request
 {
@@ -37,7 +38,8 @@ class CreateGatewayRequest extends Request
      *     policyEngineConfiguration?: Shapes\GatewayPolicyEngineConfiguration|null,
      *     exceptionLevel?: 'DEBUG'|null,
      *     tags?: array<string, string>|null,
-     *     domainOverride?: Shapes\DomainOverride|null
+     *     domainOverride?: Shapes\DomainOverride|null,
+     *     workloadIdentityTemplateArn?: string|null
      * } $args
      */
     public function __construct(array $args)

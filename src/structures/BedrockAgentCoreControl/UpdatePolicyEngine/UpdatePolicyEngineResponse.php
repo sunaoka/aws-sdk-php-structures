@@ -14,6 +14,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $encryptionKeyArn
  * @property string|null $description
  * @property list<string> $statusReasons
+ * @property array<string, Shapes\PolicyInformationProviderConfiguration>|null $policyInformationProviderConfiguration
  */
 class UpdatePolicyEngineResponse extends Response
 {

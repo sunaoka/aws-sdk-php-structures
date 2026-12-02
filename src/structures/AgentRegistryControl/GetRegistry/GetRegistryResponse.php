@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property 'CREATING'|'READY'|'UPDATING'|'CREATE_FAILED'|'UPDATE_FAILED'|'DELETING'|'DELETE_FAILED' $status
  * @property string|null $statusReason
  * @property Shapes\AutoDetection|null $autoDetection
+ * @property Shapes\RecordVisibilityConfigurationState|null $recordVisibilityConfigurationState
  * @property \Aws\Api\DateTimeResult $createdAt
  * @property \Aws\Api\DateTimeResult $updatedAt
  */

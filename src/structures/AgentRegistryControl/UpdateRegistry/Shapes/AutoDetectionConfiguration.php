@@ -5,14 +5,14 @@ namespace Sunaoka\Aws\Structures\AgentRegistryControl\UpdateRegistry\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property 'ORGANIZATION' $scope
+ * @property 'ORGANIZATION'|'ACCOUNT' $scope
  * @property bool $enabled
  */
 class AutoDetectionConfiguration extends Shape
 {
     /**
      * @param array{
-     *     scope: 'ORGANIZATION',
+     *     scope: 'ORGANIZATION'|'ACCOUNT',
      *     enabled: bool
      * } $args
      */

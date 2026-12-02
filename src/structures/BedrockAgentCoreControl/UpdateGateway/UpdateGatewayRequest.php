@@ -20,6 +20,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property 'DEBUG'|null $exceptionLevel
  * @property Shapes\WafConfiguration|null $wafConfiguration
  * @property Shapes\DomainOverride|null $domainOverride
+ * @property string|null $workloadIdentityTemplateArn
  */
 class UpdateGatewayRequest extends Request
 {
@@ -39,7 +40,8 @@ class UpdateGatewayRequest extends Request
      *     policyEngineConfiguration?: Shapes\GatewayPolicyEngineConfiguration|null,
      *     exceptionLevel?: 'DEBUG'|null,
      *     wafConfiguration?: Shapes\WafConfiguration|null,
-     *     domainOverride?: Shapes\DomainOverride|null
+     *     domainOverride?: Shapes\DomainOverride|null,
+     *     workloadIdentityTemplateArn?: string|null
      * } $args
      */
     public function __construct(array $args)

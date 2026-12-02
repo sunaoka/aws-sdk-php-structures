@@ -23,6 +23,11 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $createdBy
  * @property Shapes\CustomMetadataDocument|null $customMetadata
  * @property 'COMPLIANT'|'NON_COMPLIANT'|null $customMetadataSchemaComplianceStatus
+ * @property 'QUARANTINING'|'QUARANTINED'|'UNQUARANTINING'|null $quarantineStatus
+ * @property string|null $quarantinedBy
+ * @property \Aws\Api\DateTimeResult|null $quarantinedAt
+ * @property string|null $quarantineReason
+ * @property Shapes\RegistryRecordPublisherAssociation|null $publisherAssociation
  * @property Shapes\RegistryRecordArtifactDownload|null $artifact
  * @property Shapes\RegistryRecordSynchronizedSource|null $synchronizedSource
  */

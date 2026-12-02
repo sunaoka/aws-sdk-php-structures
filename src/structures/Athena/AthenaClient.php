@@ -35,6 +35,7 @@ class AthenaClient extends \Aws\Athena\AthenaClient
     use GetNotebookMetadata\GetNotebookMetadataTrait;
     use GetPreparedStatement\GetPreparedStatementTrait;
     use GetQueryExecution\GetQueryExecutionTrait;
+    use GetQueryResultStream\GetQueryResultStreamTrait;
     use GetQueryResults\GetQueryResultsTrait;
     use GetQueryRuntimeStatistics\GetQueryRuntimeStatisticsTrait;
     use GetResourceDashboard\GetResourceDashboardTrait;

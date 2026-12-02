@@ -10,7 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $displayName
  * @property string|null $description
  * @property 'MCP'|'AGENT'|'CUSTOM'|'SKILL'|'GATEWAY'|'WEB_BOT' $recordType
- * @property Shapes\Descriptors $descriptors
+ * @property Shapes\Descriptors|null $descriptors
  * @property Shapes\RegistryRecordArtifactUpload|null $artifact
  * @property string|null $recordVersion
  * @property string|null $clientToken
@@ -27,7 +27,7 @@ class CreateRegistryRecordRequest extends Request
      *     displayName?: string|null,
      *     description?: string|null,
      *     recordType: 'MCP'|'AGENT'|'CUSTOM'|'SKILL'|'GATEWAY'|'WEB_BOT',
-     *     descriptors: Shapes\Descriptors,
+     *     descriptors?: Shapes\Descriptors|null,
      *     artifact?: Shapes\RegistryRecordArtifactUpload|null,
      *     recordVersion?: string|null,
      *     clientToken?: string|null,

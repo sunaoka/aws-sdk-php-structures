@@ -11,7 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $source
  * @property string $sourceFindingId
  * @property \Aws\Api\DateTimeResult $reportedAt
- * @property 'SUBMITTED'|'VALIDATING'|'CONFIRMED'|'DISCARDED' $status
+ * @property 'SUBMITTED'|'VALIDATING'|'CONFIRMED'|'DISCARDED'|'NOT_PURSUED' $status
  * @property \Aws\Api\DateTimeResult $statusUpdatedAt
  * @property \Aws\Api\DateTimeResult $createdAt
  * @property string|null $scanRunId
@@ -26,6 +26,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'UNKNOWN'|'INFORMATIONAL'|'LOW'|'MEDIUM'|'HIGH'|'CRITICAL'|'FATAL'|'OTHER' $severity
  * @property string|null $category
  * @property string|null $filePath
+ * @property 'FOCUS_MODE'|'ISSUE_BUDGET'|null $notPursuedReason
  */
 class FindingSummary extends Shape
 {
@@ -37,7 +38,7 @@ class FindingSummary extends Shape
      *     source: string,
      *     sourceFindingId: string,
      *     reportedAt: \Aws\Api\DateTimeResult,
-     *     status: 'SUBMITTED'|'VALIDATING'|'CONFIRMED'|'DISCARDED',
+     *     status: 'SUBMITTED'|'VALIDATING'|'CONFIRMED'|'DISCARDED'|'NOT_PURSUED',
      *     statusUpdatedAt: \Aws\Api\DateTimeResult,
      *     createdAt: \Aws\Api\DateTimeResult,
      *     scanRunId?: string|null,
@@ -51,7 +52,8 @@ class FindingSummary extends Shape
      *     title: string,
      *     severity: 'UNKNOWN'|'INFORMATIONAL'|'LOW'|'MEDIUM'|'HIGH'|'CRITICAL'|'FATAL'|'OTHER',
      *     category?: string|null,
-     *     filePath?: string|null
+     *     filePath?: string|null,
+     *     notPursuedReason?: 'FOCUS_MODE'|'ISSUE_BUDGET'|null
      * } $args
      */
     public function __construct(array $args)

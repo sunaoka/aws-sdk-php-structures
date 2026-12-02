@@ -19,6 +19,9 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<string>|null $ExecutionParameters
  * @property string|null $SubstatementType
  * @property QueryResultsS3AccessGrantsConfiguration|null $QueryResultsS3AccessGrantsConfiguration
+ * @property EngineConfiguration|null $EngineConfiguration
+ * @property CompatibilityResult|null $CompatibilityResult
+ * @property CompatibilityContext|null $CompatibilityContext
  */
 class QueryExecution extends Shape
 {
@@ -37,7 +40,10 @@ class QueryExecution extends Shape
      *     EngineVersion?: EngineVersion|null,
      *     ExecutionParameters?: list<string>|null,
      *     SubstatementType?: string|null,
-     *     QueryResultsS3AccessGrantsConfiguration?: QueryResultsS3AccessGrantsConfiguration|null
+     *     QueryResultsS3AccessGrantsConfiguration?: QueryResultsS3AccessGrantsConfiguration|null,
+     *     EngineConfiguration?: EngineConfiguration|null,
+     *     CompatibilityResult?: CompatibilityResult|null,
+     *     CompatibilityContext?: CompatibilityContext|null
      * } $args
      */
     public function __construct(array $args = [])

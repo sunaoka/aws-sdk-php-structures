@@ -19,6 +19,8 @@ class BudgetsClient extends \Aws\Budgets\BudgetsClient
     use DescribeBudgetActionsForBudget\DescribeBudgetActionsForBudgetTrait;
     use DescribeBudgetNotificationsForAccount\DescribeBudgetNotificationsForAccountTrait;
     use DescribeBudgetPerformanceHistory\DescribeBudgetPerformanceHistoryTrait;
+    use DescribeBudgetSpend\DescribeBudgetSpendTrait;
+    use DescribeBudgetSpendForPrincipal\DescribeBudgetSpendForPrincipalTrait;
     use DescribeBudgets\DescribeBudgetsTrait;
     use DescribeNotificationsForBudget\DescribeNotificationsForBudgetTrait;
     use DescribeSubscribersForNotification\DescribeSubscribersForNotificationTrait;

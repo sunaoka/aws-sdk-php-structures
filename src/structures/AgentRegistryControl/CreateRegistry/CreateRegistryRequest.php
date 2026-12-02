@@ -14,6 +14,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\ApprovalConfiguration|null $approvalConfiguration
  * @property Shapes\CustomMetadataSchemaConfiguration|null $customMetadataSchemaConfiguration
  * @property Shapes\AutoDetectionConfiguration|null $autoDetectionConfiguration
+ * @property string|null $recordVisibilityConfiguration
  */
 class CreateRegistryRequest extends Request
 {
@@ -27,7 +28,8 @@ class CreateRegistryRequest extends Request
      *     tags?: array<string, string>|null,
      *     approvalConfiguration?: Shapes\ApprovalConfiguration|null,
      *     customMetadataSchemaConfiguration?: Shapes\CustomMetadataSchemaConfiguration|null,
-     *     autoDetectionConfiguration?: Shapes\AutoDetectionConfiguration|null
+     *     autoDetectionConfiguration?: Shapes\AutoDetectionConfiguration|null,
+     *     recordVisibilityConfiguration?: string|null
      * } $args
      */
     public function __construct(array $args)

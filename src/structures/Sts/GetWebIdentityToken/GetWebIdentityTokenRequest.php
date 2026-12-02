@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $Scope
  * @property 'AWSIdentity'|'OriginIdentity'|null $SubjectMode
  * @property list<Shapes\Tag>|null $Tags
+ * @property 'AWSIdentity'|'JWT_SVID'|null $TokenType
  */
 class GetWebIdentityTokenRequest extends Request
 {
@@ -21,7 +22,8 @@ class GetWebIdentityTokenRequest extends Request
      *     SigningAlgorithm: string,
      *     Scope?: string|null,
      *     SubjectMode?: 'AWSIdentity'|'OriginIdentity'|null,
-     *     Tags?: list<Shapes\Tag>|null
+     *     Tags?: list<Shapes\Tag>|null,
+     *     TokenType?: 'AWSIdentity'|'JWT_SVID'|null
      * } $args
      */
     public function __construct(array $args)

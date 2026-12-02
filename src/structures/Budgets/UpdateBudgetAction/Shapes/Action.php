@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $ActionId
  * @property string $BudgetName
  * @property 'ACTUAL'|'FORECASTED' $NotificationType
- * @property 'APPLY_IAM_POLICY'|'APPLY_SCP_POLICY'|'RUN_SSM_DOCUMENTS' $ActionType
+ * @property 'APPLY_IAM_POLICY'|'APPLY_SCP_POLICY'|'RUN_SSM_DOCUMENTS'|'BLOCK_SERVICE' $ActionType
  * @property ActionThreshold $ActionThreshold
  * @property Definition $Definition
  * @property string $ExecutionRoleArn
@@ -23,7 +23,7 @@ class Action extends Shape
      *     ActionId: string,
      *     BudgetName: string,
      *     NotificationType: 'ACTUAL'|'FORECASTED',
-     *     ActionType: 'APPLY_IAM_POLICY'|'APPLY_SCP_POLICY'|'RUN_SSM_DOCUMENTS',
+     *     ActionType: 'APPLY_IAM_POLICY'|'APPLY_SCP_POLICY'|'RUN_SSM_DOCUMENTS'|'BLOCK_SERVICE',
      *     ActionThreshold: ActionThreshold,
      *     Definition: Definition,
      *     ExecutionRoleArn: string,

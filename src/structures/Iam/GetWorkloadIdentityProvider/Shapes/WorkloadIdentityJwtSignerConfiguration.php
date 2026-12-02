@@ -1,0 +1,19 @@
+<?php
+
+namespace Sunaoka\Aws\Structures\Iam\GetWorkloadIdentityProvider\Shapes;
+
+use Sunaoka\Aws\Structures\Shape;
+
+/**
+ * @property string $KeyAlgorithm
+ */
+class WorkloadIdentityJwtSignerConfiguration extends Shape
+{
+    /**
+     * @param array{KeyAlgorithm: string} $args
+     */
+    public function __construct(array $args)
+    {
+        $this->__data = $args;
+    }
+}

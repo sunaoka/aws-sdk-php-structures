@@ -19,7 +19,9 @@ use Sunaoka\Aws\Structures\Shape;
  * @property bool|null $createdByAutoDetection
  * @property string|null $createdBy
  * @property list<ProvenanceSummary>|null $provenanceSummaryList
+ * @property RegistryRecordPublisherAssociation|null $publisherAssociation
  * @property 'COMPLIANT'|'NON_COMPLIANT'|null $customMetadataSchemaComplianceStatus
+ * @property 'QUARANTINING'|'QUARANTINED'|'UNQUARANTINING'|null $quarantineStatus
  */
 class RegistryRecordSummary extends Shape
 {
@@ -39,7 +41,9 @@ class RegistryRecordSummary extends Shape
      *     createdByAutoDetection?: bool|null,
      *     createdBy?: string|null,
      *     provenanceSummaryList?: list<ProvenanceSummary>|null,
-     *     customMetadataSchemaComplianceStatus?: 'COMPLIANT'|'NON_COMPLIANT'|null
+     *     publisherAssociation?: RegistryRecordPublisherAssociation|null,
+     *     customMetadataSchemaComplianceStatus?: 'COMPLIANT'|'NON_COMPLIANT'|null,
+     *     quarantineStatus?: 'QUARANTINING'|'QUARANTINED'|'UNQUARANTINING'|null
      * } $args
      */
     public function __construct(array $args)

@@ -9,6 +9,7 @@ class RedshiftServerlessClient extends \Aws\RedshiftServerless\RedshiftServerles
     use CreateEndpointAccess\CreateEndpointAccessTrait;
     use CreateNamespace\CreateNamespaceTrait;
     use CreateReservation\CreateReservationTrait;
+    use CreateRoleAssociation\CreateRoleAssociationTrait;
     use CreateScheduledAction\CreateScheduledActionTrait;
     use CreateSnapshot\CreateSnapshotTrait;
     use CreateSnapshotCopyConfiguration\CreateSnapshotCopyConfigurationTrait;
@@ -18,6 +19,7 @@ class RedshiftServerlessClient extends \Aws\RedshiftServerless\RedshiftServerles
     use DeleteEndpointAccess\DeleteEndpointAccessTrait;
     use DeleteNamespace\DeleteNamespaceTrait;
     use DeleteResourcePolicy\DeleteResourcePolicyTrait;
+    use DeleteRoleAssociation\DeleteRoleAssociationTrait;
     use DeleteScheduledAction\DeleteScheduledActionTrait;
     use DeleteSnapshot\DeleteSnapshotTrait;
     use DeleteSnapshotCopyConfiguration\DeleteSnapshotCopyConfigurationTrait;
@@ -25,6 +27,7 @@ class RedshiftServerlessClient extends \Aws\RedshiftServerless\RedshiftServerles
     use DeleteWorkgroup\DeleteWorkgroupTrait;
     use GetCustomDomainAssociation\GetCustomDomainAssociationTrait;
     use GetEndpointAccess\GetEndpointAccessTrait;
+    use GetExpressConfiguration\GetExpressConfigurationTrait;
     use GetIdentityCenterAuthToken\GetIdentityCenterAuthTokenTrait;
     use GetNamespace\GetNamespaceTrait;
     use GetRecoveryPoint\GetRecoveryPointTrait;
@@ -44,6 +47,7 @@ class RedshiftServerlessClient extends \Aws\RedshiftServerless\RedshiftServerles
     use ListRecoveryPoints\ListRecoveryPointsTrait;
     use ListReservationOfferings\ListReservationOfferingsTrait;
     use ListReservations\ListReservationsTrait;
+    use ListRoleAssociations\ListRoleAssociationsTrait;
     use ListScheduledActions\ListScheduledActionsTrait;
     use ListSnapshotCopyConfigurations\ListSnapshotCopyConfigurationsTrait;
     use ListSnapshots\ListSnapshotsTrait;
@@ -61,6 +65,7 @@ class RedshiftServerlessClient extends \Aws\RedshiftServerless\RedshiftServerles
     use UntagResource\UntagResourceTrait;
     use UpdateCustomDomainAssociation\UpdateCustomDomainAssociationTrait;
     use UpdateEndpointAccess\UpdateEndpointAccessTrait;
+    use UpdateExpressConfiguration\UpdateExpressConfigurationTrait;
     use UpdateLakehouseConfiguration\UpdateLakehouseConfigurationTrait;
     use UpdateNamespace\UpdateNamespaceTrait;
     use UpdateScheduledAction\UpdateScheduledActionTrait;

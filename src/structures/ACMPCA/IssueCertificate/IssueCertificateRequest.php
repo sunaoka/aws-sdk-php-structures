@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\Validity $Validity
  * @property Shapes\Validity|null $ValidityNotBefore
  * @property string|null $IdempotencyToken
+ * @property 'ARN'|'CERTIFICATE'|null $ReturnValues
  */
 class IssueCertificateRequest extends Request
 {
@@ -25,7 +26,8 @@ class IssueCertificateRequest extends Request
      *     TemplateArn?: string|null,
      *     Validity: Shapes\Validity,
      *     ValidityNotBefore?: Shapes\Validity|null,
-     *     IdempotencyToken?: string|null
+     *     IdempotencyToken?: string|null,
+     *     ReturnValues?: 'ARN'|'CERTIFICATE'|null
      * } $args
      */
     public function __construct(array $args)

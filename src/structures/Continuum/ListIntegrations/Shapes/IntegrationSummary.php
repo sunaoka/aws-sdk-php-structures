@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property ProviderDetails $providerDetails
  * @property \Aws\Api\DateTimeResult $createdAt
  * @property \Aws\Api\DateTimeResult $updatedAt
+ * @property string|null $kmsKeyId
  */
 class IntegrationSummary extends Shape
 {
@@ -23,7 +24,8 @@ class IntegrationSummary extends Shape
      *     integrationType: 'GITHUB'|'GITLAB'|'S3',
      *     providerDetails: ProviderDetails,
      *     createdAt: \Aws\Api\DateTimeResult,
-     *     updatedAt: \Aws\Api\DateTimeResult
+     *     updatedAt: \Aws\Api\DateTimeResult,
+     *     kmsKeyId?: string|null
      * } $args
      */
     public function __construct(array $args)

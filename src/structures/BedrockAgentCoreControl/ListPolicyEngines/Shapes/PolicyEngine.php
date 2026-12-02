@@ -14,6 +14,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $encryptionKeyArn
  * @property string|null $description
  * @property list<string> $statusReasons
+ * @property array<string, PolicyInformationProviderConfiguration>|null $policyInformationProviderConfiguration
  */
 class PolicyEngine extends Shape
 {
@@ -27,7 +28,8 @@ class PolicyEngine extends Shape
      *     status: 'CREATING'|'ACTIVE'|'UPDATING'|'DELETING'|'CREATE_FAILED'|'UPDATE_FAILED'|'DELETE_FAILED',
      *     encryptionKeyArn?: string|null,
      *     description?: string|null,
-     *     statusReasons: list<string>
+     *     statusReasons: list<string>,
+     *     policyInformationProviderConfiguration?: array<string, PolicyInformationProviderConfiguration>|null
      * } $args
      */
     public function __construct(array $args)

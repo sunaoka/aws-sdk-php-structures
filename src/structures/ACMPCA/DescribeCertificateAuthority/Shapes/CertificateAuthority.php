@@ -19,7 +19,9 @@ use Sunaoka\Aws\Structures\Shape;
  * @property RevocationConfiguration|null $RevocationConfiguration
  * @property \Aws\Api\DateTimeResult|null $RestorableUntil
  * @property 'FIPS_140_2_LEVEL_2_OR_HIGHER'|'FIPS_140_2_LEVEL_3_OR_HIGHER'|'CCPC_LEVEL_1_OR_HIGHER'|null $KeyStorageSecurityStandard
- * @property 'GENERAL_PURPOSE'|'SHORT_LIVED_CERTIFICATE'|null $UsageMode
+ * @property 'GENERAL_PURPOSE'|'SHORT_LIVED_CERTIFICATE'|'SERVICE_AFFILIATED'|null $UsageMode
+ * @property ServiceAffiliation|null $ServiceAffiliation
+ * @property MultiRegionConfiguration|null $MultiRegionConfiguration
  */
 class CertificateAuthority extends Shape
 {
@@ -39,7 +41,9 @@ class CertificateAuthority extends Shape
      *     RevocationConfiguration?: RevocationConfiguration|null,
      *     RestorableUntil?: \Aws\Api\DateTimeResult|null,
      *     KeyStorageSecurityStandard?: 'FIPS_140_2_LEVEL_2_OR_HIGHER'|'FIPS_140_2_LEVEL_3_OR_HIGHER'|'CCPC_LEVEL_1_OR_HIGHER'|null,
-     *     UsageMode?: 'GENERAL_PURPOSE'|'SHORT_LIVED_CERTIFICATE'|null
+     *     UsageMode?: 'GENERAL_PURPOSE'|'SHORT_LIVED_CERTIFICATE'|'SERVICE_AFFILIATED'|null,
+     *     ServiceAffiliation?: ServiceAffiliation|null,
+     *     MultiRegionConfiguration?: MultiRegionConfiguration|null
      * } $args
      */
     public function __construct(array $args = [])

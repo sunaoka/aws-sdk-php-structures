@@ -24,6 +24,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<Shapes\ResourceConfiguration>|null $resourceConfigurations
  * @property string|null $clientToken
  * @property list<Shapes\CpuConfiguration>|null $cpuConfigurations
+ * @property string|null $workloadIdentityTemplateArn
  */
 class UpdateAgentRuntimeRequest extends Request
 {
@@ -47,7 +48,8 @@ class UpdateAgentRuntimeRequest extends Request
      *     allowedPorts?: list<Shapes\AllowedPort>|null,
      *     resourceConfigurations?: list<Shapes\ResourceConfiguration>|null,
      *     clientToken?: string|null,
-     *     cpuConfigurations?: list<Shapes\CpuConfiguration>|null
+     *     cpuConfigurations?: list<Shapes\CpuConfiguration>|null,
+     *     workloadIdentityTemplateArn?: string|null
      * } $args
      */
     public function __construct(array $args)
