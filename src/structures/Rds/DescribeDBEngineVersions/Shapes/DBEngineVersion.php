@@ -41,7 +41,9 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<string>|null $SupportedCACertificateIdentifiers
  * @property bool|null $SupportsLocalWriteForwarding
  * @property bool|null $SupportsIntegrations
+ * @property bool|null $SupportsDataGroups
  * @property ServerlessV2FeaturesSupport|null $ServerlessV2FeaturesSupport
+ * @property bool|null $SupportsDBClusterGroup
  */
 class DBEngineVersion extends Shape
 {
@@ -83,7 +85,9 @@ class DBEngineVersion extends Shape
      *     SupportedCACertificateIdentifiers?: list<string>|null,
      *     SupportsLocalWriteForwarding?: bool|null,
      *     SupportsIntegrations?: bool|null,
-     *     ServerlessV2FeaturesSupport?: ServerlessV2FeaturesSupport|null
+     *     SupportsDataGroups?: bool|null,
+     *     ServerlessV2FeaturesSupport?: ServerlessV2FeaturesSupport|null,
+     *     SupportsDBClusterGroup?: bool|null
      * } $args
      */
     public function __construct(array $args = [])

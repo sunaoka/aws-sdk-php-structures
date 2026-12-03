@@ -44,6 +44,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property bool|null $SupportsAdditionalStorageVolumes
  * @property bool|null $SupportsHttpEndpoint
  * @property list<AvailableAdditionalStorageVolumesOption>|null $AvailableAdditionalStorageVolumesOptions
+ * @property bool|null $SupportsDBClusterGroup
  */
 class OrderableDBInstanceOption extends Shape
 {
@@ -87,7 +88,8 @@ class OrderableDBInstanceOption extends Shape
      *     SupportsDedicatedLogVolume?: bool|null,
      *     SupportsAdditionalStorageVolumes?: bool|null,
      *     SupportsHttpEndpoint?: bool|null,
-     *     AvailableAdditionalStorageVolumesOptions?: list<AvailableAdditionalStorageVolumesOption>|null
+     *     AvailableAdditionalStorageVolumesOptions?: list<AvailableAdditionalStorageVolumesOption>|null,
+     *     SupportsDBClusterGroup?: bool|null
      * } $args
      */
     public function __construct(array $args = [])

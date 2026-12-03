@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<Shapes\Tag>|null $Tags
  * @property string|null $DataFilter
  * @property string|null $Description
+ * @property string|null $DataRules
  */
 class CreateIntegrationRequest extends Request
 {
@@ -25,7 +26,8 @@ class CreateIntegrationRequest extends Request
      *     AdditionalEncryptionContext?: array<string, string>|null,
      *     Tags?: list<Shapes\Tag>|null,
      *     DataFilter?: string|null,
-     *     Description?: string|null
+     *     Description?: string|null,
+     *     DataRules?: string|null
      * } $args
      */
     public function __construct(array $args)

@@ -93,6 +93,10 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $EngineLifecycleSupport
  * @property bool|null $VPCNetworkingEnabled
  * @property bool|null $InternetAccessGatewayEnabled
+ * @property string|null $DBClusterGroupIdentifier
+ * @property int|null $DBClusterGroupUpgradeWave
+ * @property bool|null $CustomDataGroupPresent
+ * @property string|null $DataGroupDomainIdentifier
  */
 class DBCluster extends Shape
 {
@@ -185,7 +189,11 @@ class DBCluster extends Shape
      *     CertificateDetails?: CertificateDetails|null,
      *     EngineLifecycleSupport?: string|null,
      *     VPCNetworkingEnabled?: bool|null,
-     *     InternetAccessGatewayEnabled?: bool|null
+     *     InternetAccessGatewayEnabled?: bool|null,
+     *     DBClusterGroupIdentifier?: string|null,
+     *     DBClusterGroupUpgradeWave?: int|null,
+     *     CustomDataGroupPresent?: bool|null,
+     *     DataGroupDomainIdentifier?: string|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -41,7 +41,9 @@ use Sunaoka\Aws\Structures\Response;
  * @property list<string>|null $SupportedCACertificateIdentifiers
  * @property bool|null $SupportsLocalWriteForwarding
  * @property bool|null $SupportsIntegrations
+ * @property bool|null $SupportsDataGroups
  * @property Shapes\ServerlessV2FeaturesSupport|null $ServerlessV2FeaturesSupport
+ * @property bool|null $SupportsDBClusterGroup
  */
 class CreateCustomDBEngineVersionResponse extends Response
 {

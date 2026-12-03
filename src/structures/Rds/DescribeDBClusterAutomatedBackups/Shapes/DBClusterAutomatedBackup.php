@@ -33,6 +33,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int|null $StorageThroughput
  * @property string|null $AwsBackupRecoveryPointArn
  * @property list<Tag>|null $TagList
+ * @property bool|null $CustomDataGroupPresent
  */
 class DBClusterAutomatedBackup extends Shape
 {
@@ -65,7 +66,8 @@ class DBClusterAutomatedBackup extends Shape
      *     Iops?: int|null,
      *     StorageThroughput?: int|null,
      *     AwsBackupRecoveryPointArn?: string|null,
-     *     TagList?: list<Tag>|null
+     *     TagList?: list<Tag>|null,
+     *     CustomDataGroupPresent?: bool|null
      * } $args
      */
     public function __construct(array $args = [])

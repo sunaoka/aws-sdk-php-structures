@@ -9,6 +9,7 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use AssociateContextStore\AssociateContextStoreTrait;
     use AssociateCustomerGateway\AssociateCustomerGatewayTrait;
     use AssociateLink\AssociateLinkTrait;
+    use AssociateNetworkScopePrincipal\AssociateNetworkScopePrincipalTrait;
     use AssociateTransitGatewayConnectPeer\AssociateTransitGatewayConnectPeerTrait;
     use CreateConnectAttachment\CreateConnectAttachmentTrait;
     use CreateConnectPeer\CreateConnectPeerTrait;
@@ -20,6 +21,7 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use CreateDirectConnectGatewayAttachment\CreateDirectConnectGatewayAttachmentTrait;
     use CreateGlobalNetwork\CreateGlobalNetworkTrait;
     use CreateLink\CreateLinkTrait;
+    use CreateNetworkScope\CreateNetworkScopeTrait;
     use CreateSite\CreateSiteTrait;
     use CreateSiteToSiteVpnAttachment\CreateSiteToSiteVpnAttachmentTrait;
     use CreateSseConnect\CreateSseConnectTrait;
@@ -38,6 +40,7 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use DeleteDevice\DeleteDeviceTrait;
     use DeleteGlobalNetwork\DeleteGlobalNetworkTrait;
     use DeleteLink\DeleteLinkTrait;
+    use DeleteNetworkScope\DeleteNetworkScopeTrait;
     use DeletePeering\DeletePeeringTrait;
     use DeleteResourcePolicy\DeleteResourcePolicyTrait;
     use DeleteSite\DeleteSiteTrait;
@@ -49,6 +52,7 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use DisassociateContextStore\DisassociateContextStoreTrait;
     use DisassociateCustomerGateway\DisassociateCustomerGatewayTrait;
     use DisassociateLink\DisassociateLinkTrait;
+    use DisassociateNetworkScopePrincipal\DisassociateNetworkScopePrincipalTrait;
     use DisassociateTransitGatewayConnectPeer\DisassociateTransitGatewayConnectPeerTrait;
     use ExecuteCoreNetworkChangeSet\ExecuteCoreNetworkChangeSetTrait;
     use GetConnectAttachment\GetConnectAttachmentTrait;
@@ -71,6 +75,7 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use GetNetworkResourceRelationships\GetNetworkResourceRelationshipsTrait;
     use GetNetworkResources\GetNetworkResourcesTrait;
     use GetNetworkRoutes\GetNetworkRoutesTrait;
+    use GetNetworkScope\GetNetworkScopeTrait;
     use GetNetworkTelemetry\GetNetworkTelemetryTrait;
     use GetResourcePolicy\GetResourcePolicyTrait;
     use GetRouteAnalysis\GetRouteAnalysisTrait;
@@ -93,10 +98,13 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use ListContextStoreAssociations\ListContextStoreAssociationsTrait;
     use ListContextStores\ListContextStoresTrait;
     use ListContexts\ListContextsTrait;
+    use ListCoreNetworkDryRunRoutes\ListCoreNetworkDryRunRoutesTrait;
     use ListCoreNetworkPolicyVersions\ListCoreNetworkPolicyVersionsTrait;
     use ListCoreNetworkPrefixListAssociations\ListCoreNetworkPrefixListAssociationsTrait;
     use ListCoreNetworkRoutingInformation\ListCoreNetworkRoutingInformationTrait;
     use ListCoreNetworks\ListCoreNetworksTrait;
+    use ListNetworkScopePrincipals\ListNetworkScopePrincipalsTrait;
+    use ListNetworkScopes\ListNetworkScopesTrait;
     use ListOrganizationServiceAccessStatus\ListOrganizationServiceAccessStatusTrait;
     use ListPeerings\ListPeeringsTrait;
     use ListSSERegions\ListSSERegionsTrait;
@@ -110,6 +118,7 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use RejectAttachment\RejectAttachmentTrait;
     use RemoveAttachmentRoutingPolicyLabel\RemoveAttachmentRoutingPolicyLabelTrait;
     use RestoreCoreNetworkPolicyVersion\RestoreCoreNetworkPolicyVersionTrait;
+    use StartCoreNetworkPolicyDryRun\StartCoreNetworkPolicyDryRunTrait;
     use StartOrganizationServiceAccessUpdate\StartOrganizationServiceAccessUpdateTrait;
     use StartRouteAnalysis\StartRouteAnalysisTrait;
     use TagResource\TagResourceTrait;
@@ -123,6 +132,7 @@ class NetworkManagerClient extends \Aws\NetworkManager\NetworkManagerClient
     use UpdateGlobalNetwork\UpdateGlobalNetworkTrait;
     use UpdateLink\UpdateLinkTrait;
     use UpdateNetworkResourceMetadata\UpdateNetworkResourceMetadataTrait;
+    use UpdateNetworkScope\UpdateNetworkScopeTrait;
     use UpdateSite\UpdateSiteTrait;
     use UpdateSseConnect\UpdateSseConnectTrait;
     use UpdateVpcAttachment\UpdateVpcAttachmentTrait;

@@ -12,7 +12,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<string>|null $SubnetOfMatches
  * @property list<string>|null $SupernetOfMatches
  * @property list<string>|null $PrefixListIds
- * @property list<'ACTIVE'|'BLACKHOLE'>|null $States
+ * @property list<'ACTIVE'|'BLACKHOLE'|'PENDING_DEPLOYMENT'>|null $States
  * @property list<'PROPAGATED'|'STATIC'|'SYSTEM'>|null $Types
  * @property array<string, list<string>>|null $DestinationFilters
  * @property int<1, 500>|null $MaxResults
@@ -29,7 +29,7 @@ class GetNetworkRoutesRequest extends Request
      *     SubnetOfMatches?: list<string>|null,
      *     SupernetOfMatches?: list<string>|null,
      *     PrefixListIds?: list<string>|null,
-     *     States?: list<'ACTIVE'|'BLACKHOLE'>|null,
+     *     States?: list<'ACTIVE'|'BLACKHOLE'|'PENDING_DEPLOYMENT'>|null,
      *     Types?: list<'PROPAGATED'|'STATIC'|'SYSTEM'>|null,
      *     DestinationFilters?: array<string, list<string>>|null,
      *     MaxResults?: int<1, 500>|null,

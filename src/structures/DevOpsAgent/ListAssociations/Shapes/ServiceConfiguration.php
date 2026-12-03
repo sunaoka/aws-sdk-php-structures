@@ -26,6 +26,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property RemoteAgentConfiguration|null $remoteagent
  * @property RemoteAgentSigV4Configuration|null $remoteagentsigv4
  * @property MSTeamsConfiguration|null $msteams
+ * @property AgentSpaceConfiguration|null $agentspace
  * @property ReleaseManagementConfiguration|null $releaseManagement
  */
 class ServiceConfiguration extends Shape
@@ -53,6 +54,7 @@ class ServiceConfiguration extends Shape
      *     remoteagent?: RemoteAgentConfiguration|null,
      *     remoteagentsigv4?: RemoteAgentSigV4Configuration|null,
      *     msteams?: MSTeamsConfiguration|null,
+     *     agentspace?: AgentSpaceConfiguration|null,
      *     releaseManagement?: ReleaseManagementConfiguration|null
      * } $args
      */

@@ -56,6 +56,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool|null $EnableInternetAccessGateway
  * @property bool|null $EnableVPCNetworking
  * @property string|null $DBSubnetGroupName
+ * @property int<1, 10>|null $DBClusterGroupUpgradeWave
  */
 class ModifyDBClusterRequest extends Request
 {
@@ -111,7 +112,8 @@ class ModifyDBClusterRequest extends Request
      *     EngineLifecycleSupport?: string|null,
      *     EnableInternetAccessGateway?: bool|null,
      *     EnableVPCNetworking?: bool|null,
-     *     DBSubnetGroupName?: string|null
+     *     DBSubnetGroupName?: string|null,
+     *     DBClusterGroupUpgradeWave?: int<1, 10>|null
      * } $args
      */
     public function __construct(array $args)

@@ -46,6 +46,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool|null $EnableVPCNetworking
  * @property bool|null $EnableInternetAccessGateway
  * @property list<Shapes\DBClusterAssociatedRole>|null $AssociatedRoles
+ * @property list<Shapes\DataGroupRestoreConfiguration>|null $DataGroupRestoreConfigurations
  */
 class RestoreDBClusterFromSnapshotRequest extends Request
 {
@@ -91,7 +92,8 @@ class RestoreDBClusterFromSnapshotRequest extends Request
      *     TagSpecifications?: list<Shapes\TagSpecification>|null,
      *     EnableVPCNetworking?: bool|null,
      *     EnableInternetAccessGateway?: bool|null,
-     *     AssociatedRoles?: list<Shapes\DBClusterAssociatedRole>|null
+     *     AssociatedRoles?: list<Shapes\DBClusterAssociatedRole>|null,
+     *     DataGroupRestoreConfigurations?: list<Shapes\DataGroupRestoreConfiguration>|null
      * } $args
      */
     public function __construct(array $args)

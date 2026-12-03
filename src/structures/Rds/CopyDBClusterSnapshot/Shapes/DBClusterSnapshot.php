@@ -34,6 +34,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int|null $StorageThroughput
  * @property string|null $DbClusterResourceId
  * @property string|null $DBSystemId
+ * @property bool|null $CustomDataGroupPresent
  */
 class DBClusterSnapshot extends Shape
 {
@@ -67,7 +68,8 @@ class DBClusterSnapshot extends Shape
      *     StorageType?: string|null,
      *     StorageThroughput?: int|null,
      *     DbClusterResourceId?: string|null,
-     *     DBSystemId?: string|null
+     *     DBSystemId?: string|null,
+     *     CustomDataGroupPresent?: bool|null
      * } $args
      */
     public function __construct(array $args = [])

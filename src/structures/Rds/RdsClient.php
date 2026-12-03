@@ -4,6 +4,7 @@ namespace Sunaoka\Aws\Structures\Rds;
 
 class RdsClient extends \Aws\Rds\RdsClient
 {
+    use AddDBClusterToDBClusterGroup\AddDBClusterToDBClusterGroupTrait;
     use AddRoleToDBCluster\AddRoleToDBClusterTrait;
     use AddRoleToDBInstance\AddRoleToDBInstanceTrait;
     use AddSourceIdentifierToSubscription\AddSourceIdentifierToSubscriptionTrait;
@@ -19,10 +20,13 @@ class RdsClient extends \Aws\Rds\RdsClient
     use CopyDBSnapshot\CopyDBSnapshotTrait;
     use CopyOptionGroup\CopyOptionGroupTrait;
     use CreateBlueGreenDeployment\CreateBlueGreenDeploymentTrait;
+    use CreateBranch\CreateBranchTrait;
     use CreateCustomDBEngineVersion\CreateCustomDBEngineVersionTrait;
     use CreateDBCapacityReservation\CreateDBCapacityReservationTrait;
     use CreateDBCluster\CreateDBClusterTrait;
     use CreateDBClusterEndpoint\CreateDBClusterEndpointTrait;
+    use CreateDBClusterGroup\CreateDBClusterGroupTrait;
+    use CreateDBClusterGroupSnapshot\CreateDBClusterGroupSnapshotTrait;
     use CreateDBClusterParameterGroup\CreateDBClusterParameterGroupTrait;
     use CreateDBClusterSnapshot\CreateDBClusterSnapshotTrait;
     use CreateDBInstance\CreateDBInstanceTrait;
@@ -34,16 +38,21 @@ class RdsClient extends \Aws\Rds\RdsClient
     use CreateDBShardGroup\CreateDBShardGroupTrait;
     use CreateDBSnapshot\CreateDBSnapshotTrait;
     use CreateDBSubnetGroup\CreateDBSubnetGroupTrait;
+    use CreateDataGroup\CreateDataGroupTrait;
     use CreateEventSubscription\CreateEventSubscriptionTrait;
     use CreateGlobalCluster\CreateGlobalClusterTrait;
     use CreateIntegration\CreateIntegrationTrait;
     use CreateOptionGroup\CreateOptionGroupTrait;
     use CreateTenantDatabase\CreateTenantDatabaseTrait;
     use DeleteBlueGreenDeployment\DeleteBlueGreenDeploymentTrait;
+    use DeleteBranch\DeleteBranchTrait;
     use DeleteCustomDBEngineVersion\DeleteCustomDBEngineVersionTrait;
     use DeleteDBCluster\DeleteDBClusterTrait;
     use DeleteDBClusterAutomatedBackup\DeleteDBClusterAutomatedBackupTrait;
     use DeleteDBClusterEndpoint\DeleteDBClusterEndpointTrait;
+    use DeleteDBClusterGroup\DeleteDBClusterGroupTrait;
+    use DeleteDBClusterGroupAutomatedBackup\DeleteDBClusterGroupAutomatedBackupTrait;
+    use DeleteDBClusterGroupSnapshot\DeleteDBClusterGroupSnapshotTrait;
     use DeleteDBClusterParameterGroup\DeleteDBClusterParameterGroupTrait;
     use DeleteDBClusterSnapshot\DeleteDBClusterSnapshotTrait;
     use DeleteDBInstance\DeleteDBInstanceTrait;
@@ -55,6 +64,7 @@ class RdsClient extends \Aws\Rds\RdsClient
     use DeleteDBShardGroup\DeleteDBShardGroupTrait;
     use DeleteDBSnapshot\DeleteDBSnapshotTrait;
     use DeleteDBSubnetGroup\DeleteDBSubnetGroupTrait;
+    use DeleteDataGroup\DeleteDataGroupTrait;
     use DeleteEventSubscription\DeleteEventSubscriptionTrait;
     use DeleteGlobalCluster\DeleteGlobalClusterTrait;
     use DeleteIntegration\DeleteIntegrationTrait;
@@ -63,14 +73,20 @@ class RdsClient extends \Aws\Rds\RdsClient
     use DeregisterDBProxyTargets\DeregisterDBProxyTargetsTrait;
     use DescribeAccountAttributes\DescribeAccountAttributesTrait;
     use DescribeBlueGreenDeployments\DescribeBlueGreenDeploymentsTrait;
+    use DescribeBranches\DescribeBranchesTrait;
     use DescribeCertificates\DescribeCertificatesTrait;
     use DescribeDBCapacityReservations\DescribeDBCapacityReservationsTrait;
     use DescribeDBClusterAutomatedBackups\DescribeDBClusterAutomatedBackupsTrait;
     use DescribeDBClusterBacktracks\DescribeDBClusterBacktracksTrait;
     use DescribeDBClusterEndpoints\DescribeDBClusterEndpointsTrait;
+    use DescribeDBClusterGroupAutomatedBackupMembers\DescribeDBClusterGroupAutomatedBackupMembersTrait;
+    use DescribeDBClusterGroupAutomatedBackups\DescribeDBClusterGroupAutomatedBackupsTrait;
+    use DescribeDBClusterGroupSnapshots\DescribeDBClusterGroupSnapshotsTrait;
+    use DescribeDBClusterGroups\DescribeDBClusterGroupsTrait;
     use DescribeDBClusterParameterGroups\DescribeDBClusterParameterGroupsTrait;
     use DescribeDBClusterParameters\DescribeDBClusterParametersTrait;
     use DescribeDBClusterSnapshotAttributes\DescribeDBClusterSnapshotAttributesTrait;
+    use DescribeDBClusterSnapshotDataGroups\DescribeDBClusterSnapshotDataGroupsTrait;
     use DescribeDBClusterSnapshots\DescribeDBClusterSnapshotsTrait;
     use DescribeDBClusters\DescribeDBClustersTrait;
     use DescribeDBEngineVersions\DescribeDBEngineVersionsTrait;
@@ -91,6 +107,8 @@ class RdsClient extends \Aws\Rds\RdsClient
     use DescribeDBSnapshotTenantDatabases\DescribeDBSnapshotTenantDatabasesTrait;
     use DescribeDBSnapshots\DescribeDBSnapshotsTrait;
     use DescribeDBSubnetGroups\DescribeDBSubnetGroupsTrait;
+    use DescribeDataGroupRestoreWindows\DescribeDataGroupRestoreWindowsTrait;
+    use DescribeDataGroups\DescribeDataGroupsTrait;
     use DescribeEngineDefaultClusterParameters\DescribeEngineDefaultClusterParametersTrait;
     use DescribeEngineDefaultParameters\DescribeEngineDefaultParametersTrait;
     use DescribeEventCategories\DescribeEventCategoriesTrait;
@@ -122,6 +140,7 @@ class RdsClient extends \Aws\Rds\RdsClient
     use ModifyDBCapacityReservation\ModifyDBCapacityReservationTrait;
     use ModifyDBCluster\ModifyDBClusterTrait;
     use ModifyDBClusterEndpoint\ModifyDBClusterEndpointTrait;
+    use ModifyDBClusterGroup\ModifyDBClusterGroupTrait;
     use ModifyDBClusterParameterGroup\ModifyDBClusterParameterGroupTrait;
     use ModifyDBClusterSnapshotAttribute\ModifyDBClusterSnapshotAttributeTrait;
     use ModifyDBInstance\ModifyDBInstanceTrait;
@@ -134,11 +153,13 @@ class RdsClient extends \Aws\Rds\RdsClient
     use ModifyDBSnapshot\ModifyDBSnapshotTrait;
     use ModifyDBSnapshotAttribute\ModifyDBSnapshotAttributeTrait;
     use ModifyDBSubnetGroup\ModifyDBSubnetGroupTrait;
+    use ModifyDataGroup\ModifyDataGroupTrait;
     use ModifyEventSubscription\ModifyEventSubscriptionTrait;
     use ModifyGlobalCluster\ModifyGlobalClusterTrait;
     use ModifyIntegration\ModifyIntegrationTrait;
     use ModifyOptionGroup\ModifyOptionGroupTrait;
     use ModifyTenantDatabase\ModifyTenantDatabaseTrait;
+    use MoveDataGroup\MoveDataGroupTrait;
     use PromoteReadReplica\PromoteReadReplicaTrait;
     use PromoteReadReplicaDBCluster\PromoteReadReplicaDBClusterTrait;
     use PurchaseReservedDBInstancesOffering\PurchaseReservedDBInstancesOfferingTrait;
@@ -146,6 +167,7 @@ class RdsClient extends \Aws\Rds\RdsClient
     use RebootDBInstance\RebootDBInstanceTrait;
     use RebootDBShardGroup\RebootDBShardGroupTrait;
     use RegisterDBProxyTargets\RegisterDBProxyTargetsTrait;
+    use RemoveDBClusterFromDBClusterGroup\RemoveDBClusterFromDBClusterGroupTrait;
     use RemoveFromGlobalCluster\RemoveFromGlobalClusterTrait;
     use RemoveRoleFromDBCluster\RemoveRoleFromDBClusterTrait;
     use RemoveRoleFromDBInstance\RemoveRoleFromDBInstanceTrait;
@@ -155,10 +177,13 @@ class RdsClient extends \Aws\Rds\RdsClient
     use ResetDBParameterGroup\ResetDBParameterGroupTrait;
     use RestoreDBClusterFromS3\RestoreDBClusterFromS3Trait;
     use RestoreDBClusterFromSnapshot\RestoreDBClusterFromSnapshotTrait;
+    use RestoreDBClusterGroupFromSnapshot\RestoreDBClusterGroupFromSnapshotTrait;
+    use RestoreDBClusterGroupToPointInTime\RestoreDBClusterGroupToPointInTimeTrait;
     use RestoreDBClusterToPointInTime\RestoreDBClusterToPointInTimeTrait;
     use RestoreDBInstanceFromDBSnapshot\RestoreDBInstanceFromDBSnapshotTrait;
     use RestoreDBInstanceFromS3\RestoreDBInstanceFromS3Trait;
     use RestoreDBInstanceToPointInTime\RestoreDBInstanceToPointInTimeTrait;
+    use ResyncIntegration\ResyncIntegrationTrait;
     use RevokeDBSecurityGroupIngress\RevokeDBSecurityGroupIngressTrait;
     use StartActivityStream\StartActivityStreamTrait;
     use StartDBCluster\StartDBClusterTrait;

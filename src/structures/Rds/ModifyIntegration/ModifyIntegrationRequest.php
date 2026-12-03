@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $IntegrationName
  * @property string|null $DataFilter
  * @property string|null $Description
+ * @property string|null $DataRules
  */
 class ModifyIntegrationRequest extends Request
 {
@@ -17,7 +18,8 @@ class ModifyIntegrationRequest extends Request
      *     IntegrationIdentifier: string,
      *     IntegrationName?: string|null,
      *     DataFilter?: string|null,
-     *     Description?: string|null
+     *     Description?: string|null,
+     *     DataRules?: string|null
      * } $args
      */
     public function __construct(array $args)

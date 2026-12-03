@@ -13,10 +13,14 @@ use Sunaoka\Aws\Structures\Shape;
  * @property array<string, string>|null $AdditionalEncryptionContext
  * @property 'creating'|'active'|'modifying'|'failed'|'deleting'|'syncing'|'needs_attention'|null $Status
  * @property list<Tag>|null $Tags
+ * @property string|null $ErrorMessage
+ * @property \Aws\Api\DateTimeResult|null $IntegrationCreateTime
  * @property string|null $DataFilter
  * @property string|null $Description
+ * @property string|null $DataRules
  * @property \Aws\Api\DateTimeResult|null $CreateTime
  * @property list<IntegrationError>|null $Errors
+ * @property IntegrationStatistics|null $Statistics
  */
 class Integration extends Shape
 {
@@ -30,10 +34,14 @@ class Integration extends Shape
      *     AdditionalEncryptionContext?: array<string, string>|null,
      *     Status?: 'creating'|'active'|'modifying'|'failed'|'deleting'|'syncing'|'needs_attention'|null,
      *     Tags?: list<Tag>|null,
+     *     ErrorMessage?: string|null,
+     *     IntegrationCreateTime?: \Aws\Api\DateTimeResult|null,
      *     DataFilter?: string|null,
      *     Description?: string|null,
+     *     DataRules?: string|null,
      *     CreateTime?: \Aws\Api\DateTimeResult|null,
-     *     Errors?: list<IntegrationError>|null
+     *     Errors?: list<IntegrationError>|null,
+     *     Statistics?: IntegrationStatistics|null
      * } $args
      */
     public function __construct(array $args = [])

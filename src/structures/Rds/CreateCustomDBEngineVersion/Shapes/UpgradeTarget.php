@@ -17,6 +17,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property bool|null $SupportsLimitlessDatabase
  * @property bool|null $SupportsLocalWriteForwarding
  * @property bool|null $SupportsIntegrations
+ * @property bool|null $SupportsDataGroups
  */
 class UpgradeTarget extends Shape
 {
@@ -33,7 +34,8 @@ class UpgradeTarget extends Shape
      *     SupportsBabelfish?: bool|null,
      *     SupportsLimitlessDatabase?: bool|null,
      *     SupportsLocalWriteForwarding?: bool|null,
-     *     SupportsIntegrations?: bool|null
+     *     SupportsIntegrations?: bool|null,
+     *     SupportsDataGroups?: bool|null
      * } $args
      */
     public function __construct(array $args = [])

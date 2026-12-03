@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property MCPServerSigV4ServiceDetails|null $mcpserversigv4
  * @property RemoteAgentServiceDetails|null $remoteagent
  * @property RemoteAgentSigV4ServiceDetails|null $remoteagentsigv4
+ * @property AgentSpaceServiceDetails|null $agentspace
  */
 class ServiceDetails extends Shape
 {
@@ -37,7 +38,8 @@ class ServiceDetails extends Shape
      *     azureidentity?: RegisteredAzureIdentityDetails|null,
      *     mcpserversigv4?: MCPServerSigV4ServiceDetails|null,
      *     remoteagent?: RemoteAgentServiceDetails|null,
-     *     remoteagentsigv4?: RemoteAgentSigV4ServiceDetails|null
+     *     remoteagentsigv4?: RemoteAgentSigV4ServiceDetails|null,
+     *     agentspace?: AgentSpaceServiceDetails|null
      * } $args
      */
     public function __construct(array $args = [])

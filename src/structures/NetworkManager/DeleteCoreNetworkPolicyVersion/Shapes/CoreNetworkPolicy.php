@@ -13,6 +13,9 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'PENDING_GENERATION'|'FAILED_GENERATION'|'READY_TO_EXECUTE'|'EXECUTING'|'EXECUTION_SUCCEEDED'|'OUT_OF_DATE'|null $ChangeSetState
  * @property list<CoreNetworkPolicyError>|null $PolicyErrors
  * @property string|null $PolicyDocument
+ * @property 'PENDING'|'AVAILABLE'|'STALE'|'FAILED'|null $DryRunState
+ * @property \Aws\Api\DateTimeResult|null $DryRunUpdatedAt
+ * @property string|null $DryRunFailureReason
  */
 class CoreNetworkPolicy extends Shape
 {
@@ -25,7 +28,10 @@ class CoreNetworkPolicy extends Shape
      *     CreatedAt?: \Aws\Api\DateTimeResult|null,
      *     ChangeSetState?: 'PENDING_GENERATION'|'FAILED_GENERATION'|'READY_TO_EXECUTE'|'EXECUTING'|'EXECUTION_SUCCEEDED'|'OUT_OF_DATE'|null,
      *     PolicyErrors?: list<CoreNetworkPolicyError>|null,
-     *     PolicyDocument?: string|null
+     *     PolicyDocument?: string|null,
+     *     DryRunState?: 'PENDING'|'AVAILABLE'|'STALE'|'FAILED'|null,
+     *     DryRunUpdatedAt?: \Aws\Api\DateTimeResult|null,
+     *     DryRunFailureReason?: string|null
      * } $args
      */
     public function __construct(array $args = [])
