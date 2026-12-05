@@ -13,6 +13,7 @@ class CustomerProfilesClient extends \Aws\CustomerProfiles\CustomerProfilesClien
     use CreateCalculatedAttributeDefinition\CreateCalculatedAttributeDefinitionTrait;
     use CreateDomain\CreateDomainTrait;
     use CreateDomainLayout\CreateDomainLayoutTrait;
+    use CreateDomainReplicaDefinition\CreateDomainReplicaDefinitionTrait;
     use CreateEventStream\CreateEventStreamTrait;
     use CreateEventTrigger\CreateEventTriggerTrait;
     use CreateIntegrationWorkflow\CreateIntegrationWorkflowTrait;
@@ -50,6 +51,7 @@ class CustomerProfilesClient extends \Aws\CustomerProfiles\CustomerProfilesClien
     use GetDomain\GetDomainTrait;
     use GetDomainLayout\GetDomainLayoutTrait;
     use GetDomainObjectType\GetDomainObjectTypeTrait;
+    use GetDomainReplicaDefinition\GetDomainReplicaDefinitionTrait;
     use GetEventStream\GetEventStreamTrait;
     use GetEventTrigger\GetEventTriggerTrait;
     use GetIdentityResolutionJob\GetIdentityResolutionJobTrait;
@@ -80,6 +82,7 @@ class CustomerProfilesClient extends \Aws\CustomerProfiles\CustomerProfilesClien
     use ListCalculatedAttributesForProfile\ListCalculatedAttributesForProfileTrait;
     use ListDomainLayouts\ListDomainLayoutsTrait;
     use ListDomainObjectTypes\ListDomainObjectTypesTrait;
+    use ListDomainReplicaDefinitions\ListDomainReplicaDefinitionsTrait;
     use ListDomains\ListDomainsTrait;
     use ListEventStreams\ListEventStreamsTrait;
     use ListEventTriggers\ListEventTriggersTrait;
@@ -121,6 +124,7 @@ class CustomerProfilesClient extends \Aws\CustomerProfiles\CustomerProfilesClien
     use UpdateCalculatedAttributeDefinition\UpdateCalculatedAttributeDefinitionTrait;
     use UpdateDomain\UpdateDomainTrait;
     use UpdateDomainLayout\UpdateDomainLayoutTrait;
+    use UpdateDomainReplicaDefinition\UpdateDomainReplicaDefinitionTrait;
     use UpdateEventTrigger\UpdateEventTriggerTrait;
     use UpdateProfile\UpdateProfileTrait;
     use UpdateRecommender\UpdateRecommenderTrait;

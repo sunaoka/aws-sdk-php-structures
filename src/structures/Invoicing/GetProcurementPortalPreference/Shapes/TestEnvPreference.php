@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $ProcurementPortalSharedSecret
  * @property string|null $ProcurementPortalInstanceEndpoint
  * @property string|null $PurchaseOrderRetrievalEndpoint
+ * @property string|null $EinvoiceDeliveryEmail
  */
 class TestEnvPreference extends Shape
 {
@@ -23,7 +24,8 @@ class TestEnvPreference extends Shape
      *     SupplierIdentifier: string,
      *     ProcurementPortalSharedSecret?: string|null,
      *     ProcurementPortalInstanceEndpoint?: string|null,
-     *     PurchaseOrderRetrievalEndpoint?: string|null
+     *     PurchaseOrderRetrievalEndpoint?: string|null,
+     *     EinvoiceDeliveryEmail?: string|null
      * } $args
      */
     public function __construct(array $args)

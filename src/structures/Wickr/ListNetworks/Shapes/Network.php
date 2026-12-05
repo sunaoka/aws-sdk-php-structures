@@ -14,6 +14,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $freeTrialExpiration
  * @property int|null $migrationState
  * @property string|null $encryptionKeyArn
+ * @property array<string, string>|null $tags
  */
 class Network extends Shape
 {
@@ -27,7 +28,8 @@ class Network extends Shape
      *     standing?: int|null,
      *     freeTrialExpiration?: string|null,
      *     migrationState?: int|null,
-     *     encryptionKeyArn?: string|null
+     *     encryptionKeyArn?: string|null,
+     *     tags?: array<string, string>|null
      * } $args
      */
     public function __construct(array $args)

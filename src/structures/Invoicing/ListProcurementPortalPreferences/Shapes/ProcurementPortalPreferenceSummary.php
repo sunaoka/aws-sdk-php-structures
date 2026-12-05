@@ -7,7 +7,7 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string $AwsAccountId
  * @property string $ProcurementPortalPreferenceArn
- * @property 'SAP_BUSINESS_NETWORK'|'COUPA' $ProcurementPortalName
+ * @property 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP' $ProcurementPortalName
  * @property 'NetworkID' $BuyerDomain
  * @property string $BuyerIdentifier
  * @property 'NetworkID' $SupplierDomain
@@ -30,7 +30,7 @@ class ProcurementPortalPreferenceSummary extends Shape
      * @param array{
      *     AwsAccountId: string,
      *     ProcurementPortalPreferenceArn: string,
-     *     ProcurementPortalName: 'SAP_BUSINESS_NETWORK'|'COUPA',
+     *     ProcurementPortalName: 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP',
      *     BuyerDomain: 'NetworkID',
      *     BuyerIdentifier: string,
      *     SupplierDomain: 'NetworkID',

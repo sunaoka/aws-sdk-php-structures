@@ -5,9 +5,10 @@ namespace Sunaoka\Aws\Structures\Invoicing\CreateProcurementPortalPreference;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property 'SAP_BUSINESS_NETWORK'|'COUPA' $ProcurementPortalName
+ * @property 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP' $ProcurementPortalName
  * @property 'NetworkID' $BuyerDomain
  * @property string $BuyerIdentifier
+ * @property string|null $EinvoiceDeliveryEmail
  * @property 'NetworkID' $SupplierDomain
  * @property string $SupplierIdentifier
  * @property Shapes\ProcurementPortalPreferenceSelector|null $Selector
@@ -27,9 +28,10 @@ class CreateProcurementPortalPreferenceRequest extends Request
 {
     /**
      * @param array{
-     *     ProcurementPortalName: 'SAP_BUSINESS_NETWORK'|'COUPA',
+     *     ProcurementPortalName: 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP',
      *     BuyerDomain: 'NetworkID',
      *     BuyerIdentifier: string,
+     *     EinvoiceDeliveryEmail?: string|null,
      *     SupplierDomain: 'NetworkID',
      *     SupplierIdentifier: string,
      *     Selector?: Shapes\ProcurementPortalPreferenceSelector|null,

@@ -377,6 +377,62 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'DENY'|'ALLOW'|null $CreateAndUpdateGongAction
  * @property 'DENY'|'ALLOW'|null $ShareGongAction
  * @property 'DENY'|'ALLOW'|null $UseGongAction
+ * @property 'DENY'|'ALLOW'|null $AmplitudeAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateAmplitudeAction
+ * @property 'DENY'|'ALLOW'|null $ShareAmplitudeAction
+ * @property 'DENY'|'ALLOW'|null $UseAmplitudeAction
+ * @property 'DENY'|'ALLOW'|null $AmazonSellingPartnerAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateAmazonSellingPartnerAction
+ * @property 'DENY'|'ALLOW'|null $ShareAmazonSellingPartnerAction
+ * @property 'DENY'|'ALLOW'|null $UseAmazonSellingPartnerAction
+ * @property 'DENY'|'ALLOW'|null $DocusignAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateDocusignAction
+ * @property 'DENY'|'ALLOW'|null $ShareDocusignAction
+ * @property 'DENY'|'ALLOW'|null $UseDocusignAction
+ * @property 'DENY'|'ALLOW'|null $EpiqAIAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateEpiqAIAction
+ * @property 'DENY'|'ALLOW'|null $ShareEpiqAIAction
+ * @property 'DENY'|'ALLOW'|null $UseEpiqAIAction
+ * @property 'DENY'|'ALLOW'|null $InformaticaCatalogDiscoveryAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateInformaticaCatalogDiscoveryAction
+ * @property 'DENY'|'ALLOW'|null $ShareInformaticaCatalogDiscoveryAction
+ * @property 'DENY'|'ALLOW'|null $UseInformaticaCatalogDiscoveryAction
+ * @property 'DENY'|'ALLOW'|null $InformaticaDataExplorerAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateInformaticaDataExplorerAction
+ * @property 'DENY'|'ALLOW'|null $ShareInformaticaDataExplorerAction
+ * @property 'DENY'|'ALLOW'|null $UseInformaticaDataExplorerAction
+ * @property 'DENY'|'ALLOW'|null $NetDocumentsAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateNetDocumentsAction
+ * @property 'DENY'|'ALLOW'|null $ShareNetDocumentsAction
+ * @property 'DENY'|'ALLOW'|null $UseNetDocumentsAction
+ * @property 'DENY'|'ALLOW'|null $VeriskAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateVeriskAction
+ * @property 'DENY'|'ALLOW'|null $ShareVeriskAction
+ * @property 'DENY'|'ALLOW'|null $UseVeriskAction
+ * @property 'DENY'|'ALLOW'|null $HarveyLegalAIAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateHarveyLegalAIAction
+ * @property 'DENY'|'ALLOW'|null $ShareHarveyLegalAIAction
+ * @property 'DENY'|'ALLOW'|null $UseHarveyLegalAIAction
+ * @property 'DENY'|'ALLOW'|null $AWSEventsCentralAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateAWSEventsCentralAction
+ * @property 'DENY'|'ALLOW'|null $ShareAWSEventsCentralAction
+ * @property 'DENY'|'ALLOW'|null $UseAWSEventsCentralAction
+ * @property 'DENY'|'ALLOW'|null $TableauAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateTableauAction
+ * @property 'DENY'|'ALLOW'|null $ShareTableauAction
+ * @property 'DENY'|'ALLOW'|null $UseTableauAction
+ * @property 'DENY'|'ALLOW'|null $ClioAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateClioAction
+ * @property 'DENY'|'ALLOW'|null $ShareClioAction
+ * @property 'DENY'|'ALLOW'|null $UseClioAction
+ * @property 'DENY'|'ALLOW'|null $LegoraAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateLegoraAction
+ * @property 'DENY'|'ALLOW'|null $ShareLegoraAction
+ * @property 'DENY'|'ALLOW'|null $UseLegoraAction
+ * @property 'DENY'|'ALLOW'|null $MetaAdsAction
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateMetaAdsAction
+ * @property 'DENY'|'ALLOW'|null $ShareMetaAdsAction
+ * @property 'DENY'|'ALLOW'|null $UseMetaAdsAction
  * @property 'DENY'|'ALLOW'|null $Topic
  * @property 'DENY'|'ALLOW'|null $EditVisualWithQ
  * @property 'DENY'|'ALLOW'|null $BuildCalculatedFieldWithQ
@@ -583,6 +639,31 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'DENY'|'ALLOW'|null $CreateDynamoDbDataSource
  * @property 'DENY'|'ALLOW'|null $UpdateDynamoDbDataSource
  * @property 'DENY'|'ALLOW'|null $ShareDynamoDbDataSource
+ * @property 'DENY'|'ALLOW'|null $RemoteManagedBrowserAutomation
+ * @property 'DENY'|'ALLOW'|null $BrowserAutomation
+ * @property 'DENY'|'ALLOW'|null $EngramBuilder
+ * @property 'DENY'|'ALLOW'|null $KnowledgeMemory
+ * @property 'DENY'|'ALLOW'|null $CreateAndUpdateBrandKit
+ * @property 'DENY'|'ALLOW'|null $CodeExecution
+ * @property 'DENY'|'ALLOW'|null $ShareFlows
+ * @property 'DENY'|'ALLOW'|null $ShareFlowsWithNamespace
+ * @property 'DENY'|'ALLOW'|null $ImageGeneration
+ * @property 'DENY'|'ALLOW'|null $TaskManagement
+ * @property 'DENY'|'ALLOW'|null $QuickDesktop
+ * @property 'DENY'|'ALLOW'|null $ChatNotifications
+ * @property 'DENY'|'ALLOW'|null $Skill
+ * @property 'DENY'|'ALLOW'|null $ShareSkill
+ * @property 'DENY'|'ALLOW'|null $ShareSkillWithNamespace
+ * @property 'DENY'|'ALLOW'|null $Plugin
+ * @property 'DENY'|'ALLOW'|null $SharePlugin
+ * @property 'DENY'|'ALLOW'|null $UseSmartApprovals
+ * @property 'DENY'|'ALLOW'|null $UseVoiceMode
+ * @property 'DENY'|'ALLOW'|null $ManageTriggers
+ * @property 'DENY'|'ALLOW'|null $Briefing
+ * @property 'DENY'|'ALLOW'|null $ACPAgents
+ * @property 'DENY'|'ALLOW'|null $SetSkillDefaultInstall
+ * @property 'DENY'|'ALLOW'|null $SetSkillDefaultInstallForNamespace
+ * @property 'DENY'|'ALLOW'|null $SetChatAgentDefaultInstall
  */
 class Capabilities extends Shape
 {
@@ -960,6 +1041,62 @@ class Capabilities extends Shape
      *     CreateAndUpdateGongAction?: 'DENY'|'ALLOW'|null,
      *     ShareGongAction?: 'DENY'|'ALLOW'|null,
      *     UseGongAction?: 'DENY'|'ALLOW'|null,
+     *     AmplitudeAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateAmplitudeAction?: 'DENY'|'ALLOW'|null,
+     *     ShareAmplitudeAction?: 'DENY'|'ALLOW'|null,
+     *     UseAmplitudeAction?: 'DENY'|'ALLOW'|null,
+     *     AmazonSellingPartnerAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateAmazonSellingPartnerAction?: 'DENY'|'ALLOW'|null,
+     *     ShareAmazonSellingPartnerAction?: 'DENY'|'ALLOW'|null,
+     *     UseAmazonSellingPartnerAction?: 'DENY'|'ALLOW'|null,
+     *     DocusignAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateDocusignAction?: 'DENY'|'ALLOW'|null,
+     *     ShareDocusignAction?: 'DENY'|'ALLOW'|null,
+     *     UseDocusignAction?: 'DENY'|'ALLOW'|null,
+     *     EpiqAIAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateEpiqAIAction?: 'DENY'|'ALLOW'|null,
+     *     ShareEpiqAIAction?: 'DENY'|'ALLOW'|null,
+     *     UseEpiqAIAction?: 'DENY'|'ALLOW'|null,
+     *     InformaticaCatalogDiscoveryAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateInformaticaCatalogDiscoveryAction?: 'DENY'|'ALLOW'|null,
+     *     ShareInformaticaCatalogDiscoveryAction?: 'DENY'|'ALLOW'|null,
+     *     UseInformaticaCatalogDiscoveryAction?: 'DENY'|'ALLOW'|null,
+     *     InformaticaDataExplorerAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateInformaticaDataExplorerAction?: 'DENY'|'ALLOW'|null,
+     *     ShareInformaticaDataExplorerAction?: 'DENY'|'ALLOW'|null,
+     *     UseInformaticaDataExplorerAction?: 'DENY'|'ALLOW'|null,
+     *     NetDocumentsAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateNetDocumentsAction?: 'DENY'|'ALLOW'|null,
+     *     ShareNetDocumentsAction?: 'DENY'|'ALLOW'|null,
+     *     UseNetDocumentsAction?: 'DENY'|'ALLOW'|null,
+     *     VeriskAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateVeriskAction?: 'DENY'|'ALLOW'|null,
+     *     ShareVeriskAction?: 'DENY'|'ALLOW'|null,
+     *     UseVeriskAction?: 'DENY'|'ALLOW'|null,
+     *     HarveyLegalAIAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateHarveyLegalAIAction?: 'DENY'|'ALLOW'|null,
+     *     ShareHarveyLegalAIAction?: 'DENY'|'ALLOW'|null,
+     *     UseHarveyLegalAIAction?: 'DENY'|'ALLOW'|null,
+     *     AWSEventsCentralAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateAWSEventsCentralAction?: 'DENY'|'ALLOW'|null,
+     *     ShareAWSEventsCentralAction?: 'DENY'|'ALLOW'|null,
+     *     UseAWSEventsCentralAction?: 'DENY'|'ALLOW'|null,
+     *     TableauAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateTableauAction?: 'DENY'|'ALLOW'|null,
+     *     ShareTableauAction?: 'DENY'|'ALLOW'|null,
+     *     UseTableauAction?: 'DENY'|'ALLOW'|null,
+     *     ClioAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateClioAction?: 'DENY'|'ALLOW'|null,
+     *     ShareClioAction?: 'DENY'|'ALLOW'|null,
+     *     UseClioAction?: 'DENY'|'ALLOW'|null,
+     *     LegoraAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateLegoraAction?: 'DENY'|'ALLOW'|null,
+     *     ShareLegoraAction?: 'DENY'|'ALLOW'|null,
+     *     UseLegoraAction?: 'DENY'|'ALLOW'|null,
+     *     MetaAdsAction?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateMetaAdsAction?: 'DENY'|'ALLOW'|null,
+     *     ShareMetaAdsAction?: 'DENY'|'ALLOW'|null,
+     *     UseMetaAdsAction?: 'DENY'|'ALLOW'|null,
      *     Topic?: 'DENY'|'ALLOW'|null,
      *     EditVisualWithQ?: 'DENY'|'ALLOW'|null,
      *     BuildCalculatedFieldWithQ?: 'DENY'|'ALLOW'|null,
@@ -1165,7 +1302,32 @@ class Capabilities extends Shape
      *     DynamoDbDataSource?: 'DENY'|'ALLOW'|null,
      *     CreateDynamoDbDataSource?: 'DENY'|'ALLOW'|null,
      *     UpdateDynamoDbDataSource?: 'DENY'|'ALLOW'|null,
-     *     ShareDynamoDbDataSource?: 'DENY'|'ALLOW'|null
+     *     ShareDynamoDbDataSource?: 'DENY'|'ALLOW'|null,
+     *     RemoteManagedBrowserAutomation?: 'DENY'|'ALLOW'|null,
+     *     BrowserAutomation?: 'DENY'|'ALLOW'|null,
+     *     EngramBuilder?: 'DENY'|'ALLOW'|null,
+     *     KnowledgeMemory?: 'DENY'|'ALLOW'|null,
+     *     CreateAndUpdateBrandKit?: 'DENY'|'ALLOW'|null,
+     *     CodeExecution?: 'DENY'|'ALLOW'|null,
+     *     ShareFlows?: 'DENY'|'ALLOW'|null,
+     *     ShareFlowsWithNamespace?: 'DENY'|'ALLOW'|null,
+     *     ImageGeneration?: 'DENY'|'ALLOW'|null,
+     *     TaskManagement?: 'DENY'|'ALLOW'|null,
+     *     QuickDesktop?: 'DENY'|'ALLOW'|null,
+     *     ChatNotifications?: 'DENY'|'ALLOW'|null,
+     *     Skill?: 'DENY'|'ALLOW'|null,
+     *     ShareSkill?: 'DENY'|'ALLOW'|null,
+     *     ShareSkillWithNamespace?: 'DENY'|'ALLOW'|null,
+     *     Plugin?: 'DENY'|'ALLOW'|null,
+     *     SharePlugin?: 'DENY'|'ALLOW'|null,
+     *     UseSmartApprovals?: 'DENY'|'ALLOW'|null,
+     *     UseVoiceMode?: 'DENY'|'ALLOW'|null,
+     *     ManageTriggers?: 'DENY'|'ALLOW'|null,
+     *     Briefing?: 'DENY'|'ALLOW'|null,
+     *     ACPAgents?: 'DENY'|'ALLOW'|null,
+     *     SetSkillDefaultInstall?: 'DENY'|'ALLOW'|null,
+     *     SetSkillDefaultInstallForNamespace?: 'DENY'|'ALLOW'|null,
+     *     SetChatAgentDefaultInstall?: 'DENY'|'ALLOW'|null
      * } $args
      */
     public function __construct(array $args = [])

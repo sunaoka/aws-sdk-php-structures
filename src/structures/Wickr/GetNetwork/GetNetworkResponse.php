@@ -14,6 +14,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $freeTrialExpiration
  * @property int|null $migrationState
  * @property string|null $encryptionKeyArn
+ * @property array<string, string>|null $tags
  */
 class GetNetworkResponse extends Response
 {

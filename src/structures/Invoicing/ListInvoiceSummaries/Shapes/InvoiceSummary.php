@@ -16,7 +16,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property BillingPeriod|null $BillingPeriod
  * @property 'ONE_TIME'|'RECURRING'|null $InvoiceFrequency
  * @property 'ANNIVERSARY'|'PURCHASE'|'REFUND'|null $BillType
- * @property 'INVOICE'|'CREDIT_MEMO'|'PAYMENT_RECEIPT'|null $InvoiceType
+ * @property 'INVOICE'|'CREDIT_MEMO'|'PAYMENT_RECEIPT'|'SETTLEMENT_STATEMENT'|'SETTLEMENT_STATEMENT_CREDIT'|null $InvoiceType
  * @property string|null $CommercialInvoiceId
  * @property string|null $OriginalInvoiceId
  * @property string|null $PurchaseOrderNumber
@@ -41,7 +41,7 @@ class InvoiceSummary extends Shape
      *     BillingPeriod?: BillingPeriod|null,
      *     InvoiceFrequency?: 'ONE_TIME'|'RECURRING'|null,
      *     BillType?: 'ANNIVERSARY'|'PURCHASE'|'REFUND'|null,
-     *     InvoiceType?: 'INVOICE'|'CREDIT_MEMO'|'PAYMENT_RECEIPT'|null,
+     *     InvoiceType?: 'INVOICE'|'CREDIT_MEMO'|'PAYMENT_RECEIPT'|'SETTLEMENT_STATEMENT'|'SETTLEMENT_STATEMENT_CREDIT'|null,
      *     CommercialInvoiceId?: string|null,
      *     OriginalInvoiceId?: string|null,
      *     PurchaseOrderNumber?: string|null,

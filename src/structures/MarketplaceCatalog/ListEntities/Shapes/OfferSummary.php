@@ -16,7 +16,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<'BuyerAccounts'|'ParticipatingPrograms'|'CountryCodes'|'None'>|null $Targeting
  * @property string|null $OfferSetId
  * @property string|null $TargetAgreementId
- * @property 'Renew'|null $TargetAgreementIntent
+ * @property 'Renew'|'Amend'|null $TargetAgreementIntent
  * @property 'Seller'|'AwsMarketplace'|null $CreatedBySource
  */
 class OfferSummary extends Shape
@@ -34,7 +34,7 @@ class OfferSummary extends Shape
      *     Targeting?: list<'BuyerAccounts'|'ParticipatingPrograms'|'CountryCodes'|'None'>|null,
      *     OfferSetId?: string|null,
      *     TargetAgreementId?: string|null,
-     *     TargetAgreementIntent?: 'Renew'|null,
+     *     TargetAgreementIntent?: 'Renew'|'Amend'|null,
      *     CreatedBySource?: 'Seller'|'AwsMarketplace'|null
      * } $args
      */

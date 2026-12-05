@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property Rec601Settings|null $Rec601Settings
  * @property Rec709Settings|null $Rec709Settings
  * @property Hlg2020Settings|null $Hlg2020Settings
+ * @property DolbyVision84Settings|null $DolbyVision84Settings
  */
 class H265ColorSpaceSettings extends Shape
 {
@@ -21,7 +22,8 @@ class H265ColorSpaceSettings extends Shape
      *     Hdr10Settings?: Hdr10Settings|null,
      *     Rec601Settings?: Rec601Settings|null,
      *     Rec709Settings?: Rec709Settings|null,
-     *     Hlg2020Settings?: Hlg2020Settings|null
+     *     Hlg2020Settings?: Hlg2020Settings|null,
+     *     DolbyVision84Settings?: DolbyVision84Settings|null
      * } $args
      */
     public function __construct(array $args = [])

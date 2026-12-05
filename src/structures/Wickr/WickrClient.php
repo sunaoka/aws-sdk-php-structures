@@ -28,6 +28,7 @@ class WickrClient extends \Aws\Wickr\WickrClient
     use GetOidcInfo\GetOidcInfoTrait;
     use GetOpentdfConfig\GetOpentdfConfigTrait;
     use GetSecurityGroup\GetSecurityGroupTrait;
+    use GetServerlessDataRetentionResources\GetServerlessDataRetentionResourcesTrait;
     use GetUser\GetUserTrait;
     use GetUsersCount\GetUsersCountTrait;
     use ListBlockedGuestUsers\ListBlockedGuestUsersTrait;
@@ -37,10 +38,17 @@ class WickrClient extends \Aws\Wickr\WickrClient
     use ListNetworks\ListNetworksTrait;
     use ListSecurityGroupUsers\ListSecurityGroupUsersTrait;
     use ListSecurityGroups\ListSecurityGroupsTrait;
+    use ListTagsForResource\ListTagsForResourceTrait;
     use ListUsers\ListUsersTrait;
+    use PutServerlessDataRetentionResources\PutServerlessDataRetentionResourcesTrait;
     use RegisterOidcConfig\RegisterOidcConfigTrait;
     use RegisterOidcConfigTest\RegisterOidcConfigTestTrait;
     use RegisterOpentdfConfig\RegisterOpentdfConfigTrait;
+    use RegisterServerlessDataRetentionPortfolio\RegisterServerlessDataRetentionPortfolioTrait;
+    use StartServerlessDataRetentionBotDevice\StartServerlessDataRetentionBotDeviceTrait;
+    use StopDataRetentionBotDevice\StopDataRetentionBotDeviceTrait;
+    use TagResource\TagResourceTrait;
+    use UntagResource\UntagResourceTrait;
     use UpdateBot\UpdateBotTrait;
     use UpdateDataRetention\UpdateDataRetentionTrait;
     use UpdateGuestUser\UpdateGuestUserTrait;
