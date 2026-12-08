@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property \Aws\Api\DateTimeResult $CreatedAt
  * @property string|null $WorkspaceEnforcedPolicyId
  * @property string|null $AgentEnforcedPolicyId
+ * @property 'SELF_MANAGED'|'AMAZON_MANAGED'|null $AgenticManagementMode
  */
 class AgenticPersonaConfiguration extends Shape
 {
@@ -29,7 +30,8 @@ class AgenticPersonaConfiguration extends Shape
      *     AgenticContextIds?: list<string>|null,
      *     CreatedAt: \Aws\Api\DateTimeResult,
      *     WorkspaceEnforcedPolicyId?: string|null,
-     *     AgentEnforcedPolicyId?: string|null
+     *     AgentEnforcedPolicyId?: string|null,
+     *     AgenticManagementMode?: 'SELF_MANAGED'|'AMAZON_MANAGED'|null
      * } $args
      */
     public function __construct(array $args)

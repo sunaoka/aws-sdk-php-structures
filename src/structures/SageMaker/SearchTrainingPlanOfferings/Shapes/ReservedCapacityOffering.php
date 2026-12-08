@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'ml.p4d.24xlarge'|'ml.p5.48xlarge'|'ml.p5e.48xlarge'|'ml.p5en.48xlarge'|'ml.trn1.32xlarge'|'ml.trn2.48xlarge'|'ml.p6-b200.48xlarge'|'ml.p4de.24xlarge'|'ml.p6e-gb200.36xlarge'|'ml.p5.4xlarge'|'ml.p6-b300.48xlarge' $InstanceType
  * @property int<0, 256> $InstanceCount
  * @property string|null $AvailabilityZone
+ * @property string|null $AvailabilityZoneId
  * @property int<0, 87600>|null $DurationHours
  * @property int<0, 59>|null $DurationMinutes
  * @property \Aws\Api\DateTimeResult|null $StartTime
@@ -28,6 +29,7 @@ class ReservedCapacityOffering extends Shape
      *     InstanceType: 'ml.p4d.24xlarge'|'ml.p5.48xlarge'|'ml.p5e.48xlarge'|'ml.p5en.48xlarge'|'ml.trn1.32xlarge'|'ml.trn2.48xlarge'|'ml.p6-b200.48xlarge'|'ml.p4de.24xlarge'|'ml.p6e-gb200.36xlarge'|'ml.p5.4xlarge'|'ml.p6-b300.48xlarge',
      *     InstanceCount: int<0, 256>,
      *     AvailabilityZone?: string|null,
+     *     AvailabilityZoneId?: string|null,
      *     DurationHours?: int<0, 87600>|null,
      *     DurationMinutes?: int<0, 59>|null,
      *     StartTime?: \Aws\Api\DateTimeResult|null,

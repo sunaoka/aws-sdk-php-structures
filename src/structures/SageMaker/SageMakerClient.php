@@ -452,6 +452,7 @@ class SageMakerClient extends \Aws\SageMaker\SageMakerClient
     use UpdateProject\UpdateProjectTrait;
     use UpdateSpace\UpdateSpaceTrait;
     use UpdateTrainingJob\UpdateTrainingJobTrait;
+    use UpdateTrainingPlan\UpdateTrainingPlanTrait;
     use UpdateTrial\UpdateTrialTrait;
     use UpdateTrialComponent\UpdateTrialComponentTrait;
     use UpdateUserProfile\UpdateUserProfileTrait;

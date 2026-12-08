@@ -7,6 +7,7 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string $TrainingPlanOfferingId
  * @property list<'training-job'|'hyperpod-cluster'|'endpoint'|'studio-apps'> $TargetResources
+ * @property list<'training-job'|'hyperpod-cluster'|'endpoint'|'studio-apps'>|null $EligibleResources
  * @property \Aws\Api\DateTimeResult|null $RequestedStartTimeAfter
  * @property \Aws\Api\DateTimeResult|null $RequestedEndTimeBefore
  * @property int<0, 87600>|null $DurationHours
@@ -21,6 +22,7 @@ class TrainingPlanOffering extends Shape
      * @param array{
      *     TrainingPlanOfferingId: string,
      *     TargetResources: list<'training-job'|'hyperpod-cluster'|'endpoint'|'studio-apps'>,
+     *     EligibleResources?: list<'training-job'|'hyperpod-cluster'|'endpoint'|'studio-apps'>|null,
      *     RequestedStartTimeAfter?: \Aws\Api\DateTimeResult|null,
      *     RequestedEndTimeBefore?: \Aws\Api\DateTimeResult|null,
      *     DurationHours?: int<0, 87600>|null,

@@ -1,0 +1,19 @@
+<?php
+
+namespace Sunaoka\Aws\Structures\PartnerCentralAccount\GetBusinessPlanSubmissionTask;
+
+use Sunaoka\Aws\Structures\Response;
+
+/**
+ * @property string $Id
+ * @property string $Arn
+ * @property string $Catalog
+ * @property string $TaskId
+ * @property 'IN_PROGRESS'|'SUCCEEDED'|'FAILED'|'CANCELED' $Status
+ * @property \Aws\Api\DateTimeResult $StartedAt
+ * @property \Aws\Api\DateTimeResult|null $EndedAt
+ * @property list<Shapes\BusinessPlanErrorDetail>|null $ErrorDetailList
+ */
+class GetBusinessPlanSubmissionTaskResponse extends Response
+{
+}

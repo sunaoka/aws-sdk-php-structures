@@ -96,6 +96,7 @@ class StorageGatewayClient extends \Aws\StorageGateway\StorageGatewayClient
     use UpdateNFSFileShare\UpdateNFSFileShareTrait;
     use UpdateSMBFileShare\UpdateSMBFileShareTrait;
     use UpdateSMBFileShareVisibility\UpdateSMBFileShareVisibilityTrait;
+    use UpdateSMBLdapsSettings\UpdateSMBLdapsSettingsTrait;
     use UpdateSMBLocalGroups\UpdateSMBLocalGroupsTrait;
     use UpdateSMBSecurityStrategy\UpdateSMBSecurityStrategyTrait;
     use UpdateSnapshotSchedule\UpdateSnapshotScheduleTrait;

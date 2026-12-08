@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<string>|null $AgenticContextIds
  * @property string|null $WorkspaceEnforcedPolicyId
  * @property string|null $AgentEnforcedPolicyId
+ * @property 'SELF_MANAGED'|'AMAZON_MANAGED'|null $AgenticManagementMode
  * @property list<Shapes\Tag>|null $Tags
  */
 class CreateAgenticPersonaConfigurationRequest extends Request
@@ -27,6 +28,7 @@ class CreateAgenticPersonaConfigurationRequest extends Request
      *     AgenticContextIds?: list<string>|null,
      *     WorkspaceEnforcedPolicyId?: string|null,
      *     AgentEnforcedPolicyId?: string|null,
+     *     AgenticManagementMode?: 'SELF_MANAGED'|'AMAZON_MANAGED'|null,
      *     Tags?: list<Shapes\Tag>|null
      * } $args
      */

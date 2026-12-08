@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property 'ClientSpecified'|'MandatorySigning'|'MandatoryEncryption'|'MandatoryEncryptionNoAes128'|null $SMBSecurityStrategy
  * @property bool|null $FileSharesVisible
  * @property Shapes\SMBLocalGroups|null $SMBLocalGroups
+ * @property Shapes\SMBLdapsSettings|null $SMBLdapsSettings
  */
 class DescribeSMBSettingsResponse extends Response
 {

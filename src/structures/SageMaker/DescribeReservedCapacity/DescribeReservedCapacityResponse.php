@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property 'UltraServer'|'Instance'|null $ReservedCapacityType
  * @property 'Pending'|'Active'|'Scheduled'|'Expired'|'Failed'|null $Status
  * @property string|null $AvailabilityZone
+ * @property string|null $AvailabilityZoneId
  * @property int<0, 87600>|null $DurationHours
  * @property int<0, 59>|null $DurationMinutes
  * @property \Aws\Api\DateTimeResult|null $StartTime

@@ -15,7 +15,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $PreCoPassword
  * @property string|null $SecurityGroup
  * @property string|null $SourceBackupId
- * @property 'CREATE_IN_PROGRESS'|'UNINITIALIZED'|'INITIALIZE_IN_PROGRESS'|'INITIALIZED'|'ACTIVE'|'UPDATE_IN_PROGRESS'|'MODIFY_IN_PROGRESS'|'ROLLBACK_IN_PROGRESS'|'DELETE_IN_PROGRESS'|'DELETED'|'DEGRADED'|null $State
+ * @property 'CREATE_IN_PROGRESS'|'UNINITIALIZED'|'INITIALIZE_IN_PROGRESS'|'INITIALIZED'|'ACTIVE'|'UPDATE_IN_PROGRESS'|'MODIFY_IN_PROGRESS'|'ROLLBACK_IN_PROGRESS'|'PENDING_ROLLBACK'|'DELETE_IN_PROGRESS'|'DELETED'|'DEGRADED'|null $State
  * @property string|null $StateMessage
  * @property array<string, string>|null $SubnetMapping
  * @property string|null $VpcId
@@ -38,7 +38,7 @@ class Cluster extends Shape
      *     PreCoPassword?: string|null,
      *     SecurityGroup?: string|null,
      *     SourceBackupId?: string|null,
-     *     State?: 'CREATE_IN_PROGRESS'|'UNINITIALIZED'|'INITIALIZE_IN_PROGRESS'|'INITIALIZED'|'ACTIVE'|'UPDATE_IN_PROGRESS'|'MODIFY_IN_PROGRESS'|'ROLLBACK_IN_PROGRESS'|'DELETE_IN_PROGRESS'|'DELETED'|'DEGRADED'|null,
+     *     State?: 'CREATE_IN_PROGRESS'|'UNINITIALIZED'|'INITIALIZE_IN_PROGRESS'|'INITIALIZED'|'ACTIVE'|'UPDATE_IN_PROGRESS'|'MODIFY_IN_PROGRESS'|'ROLLBACK_IN_PROGRESS'|'PENDING_ROLLBACK'|'DELETE_IN_PROGRESS'|'DELETED'|'DEGRADED'|null,
      *     StateMessage?: string|null,
      *     SubnetMapping?: array<string, string>|null,
      *     VpcId?: string|null,

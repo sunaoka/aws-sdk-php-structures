@@ -6,7 +6,7 @@ use Sunaoka\Aws\Structures\Request;
 
 /**
  * @property string $RoleArn
- * @property string $RoleSessionName
+ * @property string|null $RoleSessionName
  * @property string $WebIdentityToken
  * @property string|null $ProviderId
  * @property list<Shapes\PolicyDescriptorType>|null $PolicyArns
@@ -19,7 +19,7 @@ class AssumeRoleWithWebIdentityRequest extends Request
     /**
      * @param array{
      *     RoleArn: string,
-     *     RoleSessionName: string,
+     *     RoleSessionName?: string|null,
      *     WebIdentityToken: string,
      *     ProviderId?: string|null,
      *     PolicyArns?: list<Shapes\PolicyDescriptorType>|null,

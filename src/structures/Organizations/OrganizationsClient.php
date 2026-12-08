@@ -61,6 +61,7 @@ class OrganizationsClient extends \Aws\Organizations\OrganizationsClient
     use PutResourcePolicy\PutResourcePolicyTrait;
     use RegisterDelegatedAdministrator\RegisterDelegatedAdministratorTrait;
     use RemoveAccountFromOrganization\RemoveAccountFromOrganizationTrait;
+    use ResendOneTimePasscode\ResendOneTimePasscodeTrait;
     use TagResource\TagResourceTrait;
     use TerminateResponsibilityTransfer\TerminateResponsibilityTransferTrait;
     use UntagResource\UntagResourceTrait;

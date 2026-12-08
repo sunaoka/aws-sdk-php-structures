@@ -22,6 +22,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property int<0, max>|null $AvailableSpareInstanceCount
  * @property int<1, max>|null $TotalUltraServerCount
  * @property list<'training-job'|'hyperpod-cluster'|'endpoint'|'studio-apps'>|null $TargetResources
+ * @property list<Shapes\ResourceAssociation>|null $ResourceAssociations
  * @property list<Shapes\ReservedCapacitySummary>|null $ReservedCapacitySummaries
  */
 class DescribeTrainingPlanResponse extends Response

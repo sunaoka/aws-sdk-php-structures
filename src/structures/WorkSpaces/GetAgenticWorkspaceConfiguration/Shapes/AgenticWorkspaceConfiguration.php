@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property WorkspaceEnforcedPolicyAssociation|null $WorkspaceEnforcedPolicy
  * @property AgentEnforcedPolicyAssociation|null $AgentEnforcedPolicy
  * @property AgenticRuntimeState|null $AgenticRuntimeState
+ * @property 'SELF_MANAGED'|'AMAZON_MANAGED'|null $AgenticManagementMode
  */
 class AgenticWorkspaceConfiguration extends Shape
 {
@@ -23,7 +24,8 @@ class AgenticWorkspaceConfiguration extends Shape
      *     Contexts?: list<WorkspaceAgenticContext>|null,
      *     WorkspaceEnforcedPolicy?: WorkspaceEnforcedPolicyAssociation|null,
      *     AgentEnforcedPolicy?: AgentEnforcedPolicyAssociation|null,
-     *     AgenticRuntimeState?: AgenticRuntimeState|null
+     *     AgenticRuntimeState?: AgenticRuntimeState|null,
+     *     AgenticManagementMode?: 'SELF_MANAGED'|'AMAZON_MANAGED'|null
      * } $args
      */
     public function __construct(array $args)
