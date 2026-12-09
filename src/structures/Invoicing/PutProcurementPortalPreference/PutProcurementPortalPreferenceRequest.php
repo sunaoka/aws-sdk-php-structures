@@ -15,7 +15,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool $PurchaseOrderRetrievalEnabled
  * @property bool|null $MarketplacePunchOutEnabled
  * @property Shapes\MarketplacePunchOutPreference|null $MarketplacePunchOutPreference
- * @property list<Shapes\Contact> $Contacts
+ * @property list<Shapes\Contact>|null $Contacts
  * @property string|null $ClientToken
  */
 class PutProcurementPortalPreferenceRequest extends Request
@@ -32,7 +32,7 @@ class PutProcurementPortalPreferenceRequest extends Request
      *     PurchaseOrderRetrievalEnabled: bool,
      *     MarketplacePunchOutEnabled?: bool|null,
      *     MarketplacePunchOutPreference?: Shapes\MarketplacePunchOutPreference|null,
-     *     Contacts: list<Shapes\Contact>,
+     *     Contacts?: list<Shapes\Contact>|null,
      *     ClientToken?: string|null
      * } $args
      */

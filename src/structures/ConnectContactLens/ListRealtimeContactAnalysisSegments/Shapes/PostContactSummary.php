@@ -7,7 +7,7 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string|null $Content
  * @property 'FAILED'|'COMPLETED' $Status
- * @property 'QUOTA_EXCEEDED'|'INSUFFICIENT_CONVERSATION_CONTENT'|'FAILED_SAFETY_GUIDELINES'|'INVALID_ANALYSIS_CONFIGURATION'|'INTERNAL_ERROR'|null $FailureCode
+ * @property 'QUOTA_EXCEEDED'|'INSUFFICIENT_CONVERSATION_CONTENT'|'FAILED_SAFETY_GUIDELINES'|'INVALID_ANALYSIS_CONFIGURATION'|'INTERNAL_ERROR'|'CRIS_ONLY_FEATURE'|null $FailureCode
  */
 class PostContactSummary extends Shape
 {
@@ -15,7 +15,7 @@ class PostContactSummary extends Shape
      * @param array{
      *     Content?: string|null,
      *     Status: 'FAILED'|'COMPLETED',
-     *     FailureCode?: 'QUOTA_EXCEEDED'|'INSUFFICIENT_CONVERSATION_CONTENT'|'FAILED_SAFETY_GUIDELINES'|'INVALID_ANALYSIS_CONFIGURATION'|'INTERNAL_ERROR'|null
+     *     FailureCode?: 'QUOTA_EXCEEDED'|'INSUFFICIENT_CONVERSATION_CONTENT'|'FAILED_SAFETY_GUIDELINES'|'INVALID_ANALYSIS_CONFIGURATION'|'INTERNAL_ERROR'|'CRIS_ONLY_FEATURE'|null
      * } $args
      */
     public function __construct(array $args)

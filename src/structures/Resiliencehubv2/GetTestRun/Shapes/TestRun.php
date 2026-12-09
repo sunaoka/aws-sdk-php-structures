@@ -7,7 +7,7 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string $testRunId
  * @property string $testId
- * @property 'INITIALIZING'|'RUNNING'|'STOPPING'|'PASSED'|'FAILED'|'STOPPED'|'ERROR' $status
+ * @property 'INITIALIZING'|'RUNNING'|'STOPPING'|'PASSED'|'FAILED'|'STOPPED'|'ERROR'|'FAILED_TO_COMPLETE' $status
  * @property string|null $serviceArn
  * @property \Aws\Api\DateTimeResult $startedAt
  * @property \Aws\Api\DateTimeResult|null $endedAt
@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int|null $eventCount
  * @property array<string, list<string>>|null $parameters
  * @property string|null $errorMessage
+ * @property 'SUCCESS_CRITERIA_NOT_MET'|'PERMISSION_DENIED'|'INVALID_CONFIGURATION'|'STOP_CONDITION_NOT_OK'|'TARGET_NOT_FOUND'|'QUOTA_EXCEEDED'|'POLICY_NOT_CONFIGURED'|'POLICY_RTO_MISMATCH'|'TIMEOUT'|'INTERNAL_ERROR'|null $reasonCode
  * @property list<StopCondition>|null $stopConditions
  * @property LoggingConfiguration|null $loggingConfiguration
  * @property string|null $roleName
@@ -36,7 +37,7 @@ class TestRun extends Shape
      * @param array{
      *     testRunId: string,
      *     testId: string,
-     *     status: 'INITIALIZING'|'RUNNING'|'STOPPING'|'PASSED'|'FAILED'|'STOPPED'|'ERROR',
+     *     status: 'INITIALIZING'|'RUNNING'|'STOPPING'|'PASSED'|'FAILED'|'STOPPED'|'ERROR'|'FAILED_TO_COMPLETE',
      *     serviceArn?: string|null,
      *     startedAt: \Aws\Api\DateTimeResult,
      *     endedAt?: \Aws\Api\DateTimeResult|null,
@@ -44,6 +45,7 @@ class TestRun extends Shape
      *     eventCount?: int|null,
      *     parameters?: array<string, list<string>>|null,
      *     errorMessage?: string|null,
+     *     reasonCode?: 'SUCCESS_CRITERIA_NOT_MET'|'PERMISSION_DENIED'|'INVALID_CONFIGURATION'|'STOP_CONDITION_NOT_OK'|'TARGET_NOT_FOUND'|'QUOTA_EXCEEDED'|'POLICY_NOT_CONFIGURED'|'POLICY_RTO_MISMATCH'|'TIMEOUT'|'INTERNAL_ERROR'|null,
      *     stopConditions?: list<StopCondition>|null,
      *     loggingConfiguration?: LoggingConfiguration|null,
      *     roleName?: string|null,

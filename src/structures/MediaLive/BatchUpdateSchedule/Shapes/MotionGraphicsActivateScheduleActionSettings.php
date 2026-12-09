@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $PasswordParam
  * @property string|null $Url
  * @property string|null $Username
+ * @property list<MotionGraphicsOverlayActivateSettings>|null $Overlays
  */
 class MotionGraphicsActivateScheduleActionSettings extends Shape
 {
@@ -17,7 +18,8 @@ class MotionGraphicsActivateScheduleActionSettings extends Shape
      *     Duration?: int|null,
      *     PasswordParam?: string|null,
      *     Url?: string|null,
-     *     Username?: string|null
+     *     Username?: string|null,
+     *     Overlays?: list<MotionGraphicsOverlayActivateSettings>|null
      * } $args
      */
     public function __construct(array $args = [])

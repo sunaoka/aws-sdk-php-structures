@@ -28,6 +28,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $ouId
  * @property string|null $accountId
  * @property DevOpsAgentConfigurationView|null $devOpsAgentConfiguration
+ * @property ResilienceScore|null $resilienceScore
  * @property \Aws\Api\DateTimeResult|null $createdAt
  * @property \Aws\Api\DateTimeResult|null $updatedAt
  */
@@ -58,6 +59,7 @@ class Service extends Shape
      *     ouId?: string|null,
      *     accountId?: string|null,
      *     devOpsAgentConfiguration?: DevOpsAgentConfigurationView|null,
+     *     resilienceScore?: ResilienceScore|null,
      *     createdAt?: \Aws\Api\DateTimeResult|null,
      *     updatedAt?: \Aws\Api\DateTimeResult|null
      * } $args

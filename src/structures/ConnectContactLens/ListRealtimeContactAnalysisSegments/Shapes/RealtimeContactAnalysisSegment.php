@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property Categories|null $Categories
  * @property PostContactSummary|null $PostContactSummary
  * @property ExtractedInformation|null $ExtractedInformation
+ * @property AutomatedInteractionSummary|null $AutomatedInteractionSummary
  */
 class RealtimeContactAnalysisSegment extends Shape
 {
@@ -17,7 +18,8 @@ class RealtimeContactAnalysisSegment extends Shape
      *     Transcript?: Transcript|null,
      *     Categories?: Categories|null,
      *     PostContactSummary?: PostContactSummary|null,
-     *     ExtractedInformation?: ExtractedInformation|null
+     *     ExtractedInformation?: ExtractedInformation|null,
+     *     AutomatedInteractionSummary?: AutomatedInteractionSummary|null
      * } $args
      */
     public function __construct(array $args = [])

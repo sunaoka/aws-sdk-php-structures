@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $availabilitySlo
  * @property string|null $multiAzRtoRpo
  * @property string|null $multiRegionRtoRpo
+ * @property string|null $dataRecoveryTimeBetweenBackups
  */
 class ServiceAchievabilityUpdatedMetadata extends Shape
 {
@@ -17,7 +18,8 @@ class ServiceAchievabilityUpdatedMetadata extends Shape
      *     assessmentId?: string|null,
      *     availabilitySlo?: string|null,
      *     multiAzRtoRpo?: string|null,
-     *     multiRegionRtoRpo?: string|null
+     *     multiRegionRtoRpo?: string|null,
+     *     dataRecoveryTimeBetweenBackups?: string|null
      * } $args
      */
     public function __construct(array $args = [])

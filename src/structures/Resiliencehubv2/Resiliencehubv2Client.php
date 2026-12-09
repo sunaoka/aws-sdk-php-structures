@@ -27,6 +27,8 @@ class Resiliencehubv2Client extends \Aws\Resiliencehubv2\Resiliencehubv2Client
     use GetDependencyInsights\GetDependencyInsightsTrait;
     use GetFailureModeFinding\GetFailureModeFindingTrait;
     use GetPolicy\GetPolicyTrait;
+    use GetResilienceScore\GetResilienceScoreTrait;
+    use GetScoringConfiguration\GetScoringConfigurationTrait;
     use GetService\GetServiceTrait;
     use GetSystem\GetSystemTrait;
     use GetTest\GetTestTrait;
@@ -47,6 +49,7 @@ class Resiliencehubv2Client extends \Aws\Resiliencehubv2\Resiliencehubv2Client
     use ListResources\ListResourcesTrait;
     use ListServiceEvents\ListServiceEventsTrait;
     use ListServiceFunctions\ListServiceFunctionsTrait;
+    use ListServiceScoreEvents\ListServiceScoreEventsTrait;
     use ListServiceTopologyEdges\ListServiceTopologyEdgesTrait;
     use ListServices\ListServicesTrait;
     use ListSystemEvents\ListSystemEventsTrait;
@@ -61,6 +64,7 @@ class Resiliencehubv2Client extends \Aws\Resiliencehubv2\Resiliencehubv2Client
     use ListTestTemplates\ListTestTemplatesTrait;
     use ListTests\ListTestsTrait;
     use ListUserJourneys\ListUserJourneysTrait;
+    use PutScoringConfiguration\PutScoringConfigurationTrait;
     use PutTestSources\PutTestSourcesTrait;
     use StartDependencyInsights\StartDependencyInsightsTrait;
     use StartFailureModeAssessment\StartFailureModeAssessmentTrait;

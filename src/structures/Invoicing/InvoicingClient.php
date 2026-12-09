@@ -9,6 +9,7 @@ class InvoicingClient extends \Aws\Invoicing\InvoicingClient
     use CreateProcurementPortalPreference\CreateProcurementPortalPreferenceTrait;
     use DeleteInvoiceUnit\DeleteInvoiceUnitTrait;
     use DeleteProcurementPortalPreference\DeleteProcurementPortalPreferenceTrait;
+    use GetEinvoiceDocument\GetEinvoiceDocumentTrait;
     use GetInvoicePDF\GetInvoicePDFTrait;
     use GetInvoiceUnit\GetInvoiceUnitTrait;
     use GetProcurementPortalPreference\GetProcurementPortalPreferenceTrait;

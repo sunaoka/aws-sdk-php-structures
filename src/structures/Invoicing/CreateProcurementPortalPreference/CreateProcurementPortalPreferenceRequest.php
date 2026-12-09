@@ -5,7 +5,7 @@ namespace Sunaoka\Aws\Structures\Invoicing\CreateProcurementPortalPreference;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP' $ProcurementPortalName
+ * @property 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP'|'CUSTOM' $ProcurementPortalName
  * @property 'NetworkID' $BuyerDomain
  * @property string $BuyerIdentifier
  * @property string|null $EinvoiceDeliveryEmail
@@ -20,7 +20,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool $PurchaseOrderRetrievalEnabled
  * @property bool|null $MarketplacePunchOutEnabled
  * @property Shapes\MarketplacePunchOutPreference|null $MarketplacePunchOutPreference
- * @property list<Shapes\Contact> $Contacts
+ * @property list<Shapes\Contact>|null $Contacts
  * @property list<Shapes\ResourceTag>|null $ResourceTags
  * @property string|null $ClientToken
  */
@@ -28,7 +28,7 @@ class CreateProcurementPortalPreferenceRequest extends Request
 {
     /**
      * @param array{
-     *     ProcurementPortalName: 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP',
+     *     ProcurementPortalName: 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP'|'CUSTOM',
      *     BuyerDomain: 'NetworkID',
      *     BuyerIdentifier: string,
      *     EinvoiceDeliveryEmail?: string|null,
@@ -43,7 +43,7 @@ class CreateProcurementPortalPreferenceRequest extends Request
      *     PurchaseOrderRetrievalEnabled: bool,
      *     MarketplacePunchOutEnabled?: bool|null,
      *     MarketplacePunchOutPreference?: Shapes\MarketplacePunchOutPreference|null,
-     *     Contacts: list<Shapes\Contact>,
+     *     Contacts?: list<Shapes\Contact>|null,
      *     ResourceTags?: list<Shapes\ResourceTag>|null,
      *     ClientToken?: string|null
      * } $args

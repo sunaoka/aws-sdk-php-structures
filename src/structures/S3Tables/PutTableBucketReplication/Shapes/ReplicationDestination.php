@@ -6,11 +6,15 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property string $destinationTableBucketARN
+ * @property ReplicationMetrics|null $metrics
  */
 class ReplicationDestination extends Shape
 {
     /**
-     * @param array{destinationTableBucketARN: string} $args
+     * @param array{
+     *     destinationTableBucketARN: string,
+     *     metrics?: ReplicationMetrics|null
+     * } $args
      */
     public function __construct(array $args)
     {
