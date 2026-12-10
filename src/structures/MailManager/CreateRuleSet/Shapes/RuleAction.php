@@ -17,6 +17,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property SnsAction|null $PublishToSns
  * @property BounceAction|null $Bounce
  * @property InvokeLambdaAction|null $InvokeLambda
+ * @property ReplyAction|null $Reply
  */
 class RuleAction extends Shape
 {
@@ -33,7 +34,8 @@ class RuleAction extends Shape
      *     DeliverToQBusiness?: DeliverToQBusinessAction|null,
      *     PublishToSns?: SnsAction|null,
      *     Bounce?: BounceAction|null,
-     *     InvokeLambda?: InvokeLambdaAction|null
+     *     InvokeLambda?: InvokeLambdaAction|null,
+     *     Reply?: ReplyAction|null
      * } $args
      */
     public function __construct(array $args = [])

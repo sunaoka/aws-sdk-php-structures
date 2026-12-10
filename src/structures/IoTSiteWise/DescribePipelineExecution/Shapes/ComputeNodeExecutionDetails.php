@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $taskName
  * @property string $taskArn
  * @property string $taskVersion
+ * @property int<1, max>|null $attemptNumber
  * @property list<string> $dependsOn
  * @property ComputeNodeExecutionStatus $status
  * @property \Aws\Api\DateTimeResult|null $startTime
@@ -24,6 +25,7 @@ class ComputeNodeExecutionDetails extends Shape
      *     taskName: string,
      *     taskArn: string,
      *     taskVersion: string,
+     *     attemptNumber?: int<1, max>|null,
      *     dependsOn: list<string>,
      *     status: ComputeNodeExecutionStatus,
      *     startTime?: \Aws\Api\DateTimeResult|null,

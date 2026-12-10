@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string $pipelineArn
  * @property string $version
  * @property array<string, string>|null $environmentVariables
+ * @property Shapes\ArtifactsPersistenceConfiguration|null $artifactsPersistenceConfiguration
  * @property list<Shapes\ComputeNode> $computations
  * @property Shapes\ResourceStatus $status
  * @property \Aws\Api\DateTimeResult $createdAt

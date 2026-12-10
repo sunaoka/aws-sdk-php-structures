@@ -10,6 +10,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'PROVISIONING'|'DEPROVISIONING'|'UPDATING'|'ACTIVE'|'CLOSED'|'FAILED'|'ASSOCIATED_VPC_ENDPOINT_DOES_NOT_EXIST' $Status
  * @property 'OPEN'|'AUTH'|'MTLS' $Type
  * @property string|null $ARecord
+ * @property string|null $RuleSetId
+ * @property string|null $TrafficPolicyId
  */
 class IngressPoint extends Shape
 {
@@ -19,7 +21,9 @@ class IngressPoint extends Shape
      *     IngressPointId: string,
      *     Status: 'PROVISIONING'|'DEPROVISIONING'|'UPDATING'|'ACTIVE'|'CLOSED'|'FAILED'|'ASSOCIATED_VPC_ENDPOINT_DOES_NOT_EXIST',
      *     Type: 'OPEN'|'AUTH'|'MTLS',
-     *     ARecord?: string|null
+     *     ARecord?: string|null,
+     *     RuleSetId?: string|null,
+     *     TrafficPolicyId?: string|null
      * } $args
      */
     public function __construct(array $args)

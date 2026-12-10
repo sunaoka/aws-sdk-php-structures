@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $SourceLocationName
  * @property string|null $VodSourceName
  * @property list<string>|null $Audiences
+ * @property Scte35Markers|null $Scte35Markers
  */
 class ScheduleEntry extends Shape
 {
@@ -31,7 +32,8 @@ class ScheduleEntry extends Shape
      *     ScheduleEntryType?: 'PROGRAM'|'FILLER_SLATE'|'ALTERNATE_MEDIA'|null,
      *     SourceLocationName: string,
      *     VodSourceName?: string|null,
-     *     Audiences?: list<string>|null
+     *     Audiences?: list<string>|null,
+     *     Scte35Markers?: Scte35Markers|null
      * } $args
      */
     public function __construct(array $args)

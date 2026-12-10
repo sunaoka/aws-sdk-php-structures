@@ -7,13 +7,15 @@ use Sunaoka\Aws\Structures\Request;
 /**
  * @property string $ConfigurationSetName
  * @property Shapes\MessageSecurityOptions|null $MessageSecurityOptions
+ * @property Shapes\TrackingOptions|null $TrackingOptions
  */
 class UpdateConfigurationSetRequest extends Request
 {
     /**
      * @param array{
      *     ConfigurationSetName: string,
-     *     MessageSecurityOptions?: Shapes\MessageSecurityOptions|null
+     *     MessageSecurityOptions?: Shapes\MessageSecurityOptions|null,
+     *     TrackingOptions?: Shapes\TrackingOptions|null
      * } $args
      */
     public function __construct(array $args)

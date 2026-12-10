@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $decisionComment
  * @property string|null $existingSubscriptionId
  * @property list<Shapes\FormOutput>|null $metadataForms
+ * @property Shapes\SubscribedLocation|null $defaultSubscribedLocation
  */
 class UpdateSubscriptionRequestResponse extends Response
 {

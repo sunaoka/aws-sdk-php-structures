@@ -11,7 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'UNITS_2'|'UNITS_4'|'UNITS_8'|'UNITS_12'|'UNITS_16'|'UNITS_24'|'UNITS_32'|'UNITS_36'|'UNITS_48'|'UNITS_60'|'UNITS_64'|'UNITS_72'|'UNITS_84'|'UNITS_96' $processingUnit
  * @property EphemeralStorageConfiguration|null $ephemeralStorageConfiguration
  * @property list<string>|null $command
- * @property int<60, 86400>|null $timeoutSeconds
+ * @property int<60, max>|null $timeoutSeconds
  * @property array<string, string>|null $environmentVariables
  * @property list<Mount>|null $mounts
  */
@@ -25,7 +25,7 @@ class ContainerTaskConfiguration extends Shape
      *     processingUnit: 'UNITS_2'|'UNITS_4'|'UNITS_8'|'UNITS_12'|'UNITS_16'|'UNITS_24'|'UNITS_32'|'UNITS_36'|'UNITS_48'|'UNITS_60'|'UNITS_64'|'UNITS_72'|'UNITS_84'|'UNITS_96',
      *     ephemeralStorageConfiguration?: EphemeralStorageConfiguration|null,
      *     command?: list<string>|null,
-     *     timeoutSeconds?: int<60, 86400>|null,
+     *     timeoutSeconds?: int<60, max>|null,
      *     environmentVariables?: array<string, string>|null,
      *     mounts?: list<Mount>|null
      * } $args

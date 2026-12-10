@@ -16,6 +16,8 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\GrantedEntity $grantedEntity
  * @property 'PENDING'|'IN_PROGRESS'|'GRANT_FAILED'|'REVOKE_FAILED'|'GRANT_AND_REVOKE_FAILED'|'COMPLETED'|'INACCESSIBLE' $status
  * @property list<Shapes\SubscribedAsset>|null $assets
+ * @property Shapes\SubscribedPrincipal|null $subscribedPrincipal
+ * @property Shapes\SubscribedLocation|null $subscribedLocation
  * @property string|null $subscriptionId
  */
 class DeleteSubscriptionGrantResponse extends Response

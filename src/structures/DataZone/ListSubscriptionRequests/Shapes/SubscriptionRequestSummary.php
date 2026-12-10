@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $decisionComment
  * @property string|null $existingSubscriptionId
  * @property list<MetadataFormSummary>|null $metadataFormsSummary
+ * @property SubscribedLocation|null $defaultSubscribedLocation
  */
 class SubscriptionRequestSummary extends Shape
 {
@@ -37,7 +38,8 @@ class SubscriptionRequestSummary extends Shape
      *     reviewerId?: string|null,
      *     decisionComment?: string|null,
      *     existingSubscriptionId?: string|null,
-     *     metadataFormsSummary?: list<MetadataFormSummary>|null
+     *     metadataFormsSummary?: list<MetadataFormSummary>|null,
+     *     defaultSubscribedLocation?: SubscribedLocation|null
      * } $args
      */
     public function __construct(array $args)

@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<Shapes\FormInput>|null $metadataForms
  * @property list<Shapes\AssetPermission>|null $assetPermissions
  * @property list<Shapes\AcceptedAssetScope>|null $assetScopes
+ * @property Shapes\SubscribedLocation|null $defaultSubscribedLocation
  */
 class CreateSubscriptionRequestRequest extends Request
 {
@@ -25,7 +26,8 @@ class CreateSubscriptionRequestRequest extends Request
      *     clientToken?: string|null,
      *     metadataForms?: list<Shapes\FormInput>|null,
      *     assetPermissions?: list<Shapes\AssetPermission>|null,
-     *     assetScopes?: list<Shapes\AcceptedAssetScope>|null
+     *     assetScopes?: list<Shapes\AcceptedAssetScope>|null,
+     *     defaultSubscribedLocation?: Shapes\SubscribedLocation|null
      * } $args
      */
     public function __construct(array $args)

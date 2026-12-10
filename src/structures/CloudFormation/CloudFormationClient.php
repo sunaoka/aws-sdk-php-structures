@@ -22,6 +22,7 @@ class CloudFormationClient extends \Aws\CloudFormation\CloudFormationClient
     use DeleteStack\DeleteStackTrait;
     use DeleteStackInstances\DeleteStackInstancesTrait;
     use DeleteStackSet\DeleteStackSetTrait;
+    use DeleteTypePolicy\DeleteTypePolicyTrait;
     use DeregisterType\DeregisterTypeTrait;
     use DescribeAccountLimits\DescribeAccountLimitsTrait;
     use DescribeChangeSet\DescribeChangeSetTrait;
@@ -54,6 +55,7 @@ class CloudFormationClient extends \Aws\CloudFormation\CloudFormationClient
     use GetStackPolicy\GetStackPolicyTrait;
     use GetTemplate\GetTemplateTrait;
     use GetTemplateSummary\GetTemplateSummaryTrait;
+    use GetTypePolicy\GetTypePolicyTrait;
     use ImportStacksToStackSet\ImportStacksToStackSetTrait;
     use ListChangeSets\ListChangeSetsTrait;
     use ListExports\ListExportsTrait;
@@ -77,6 +79,7 @@ class CloudFormationClient extends \Aws\CloudFormation\CloudFormationClient
     use ListTypeVersions\ListTypeVersionsTrait;
     use ListTypes\ListTypesTrait;
     use PublishType\PublishTypeTrait;
+    use PutTypePolicy\PutTypePolicyTrait;
     use RecordHandlerProgress\RecordHandlerProgressTrait;
     use RegisterPublisher\RegisterPublisherTrait;
     use RegisterType\RegisterTypeTrait;

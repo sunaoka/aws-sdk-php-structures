@@ -46,6 +46,7 @@ class IoTSiteWiseClient extends \Aws\IoTSiteWise\IoTSiteWiseClient
     use DeleteDataset\DeleteDatasetTrait;
     use DeleteGateway\DeleteGatewayTrait;
     use DeletePipeline\DeletePipelineTrait;
+    use DeletePipelineExecutionArtifacts\DeletePipelineExecutionArtifactsTrait;
     use DeletePortal\DeletePortalTrait;
     use DeleteProject\DeleteProjectTrait;
     use DeleteTask\DeleteTaskTrait;
@@ -133,6 +134,7 @@ class IoTSiteWiseClient extends \Aws\IoTSiteWise\IoTSiteWiseClient
     use PutDefaultEncryptionConfiguration\PutDefaultEncryptionConfigurationTrait;
     use PutLoggingOptions\PutLoggingOptionsTrait;
     use PutStorageConfiguration\PutStorageConfigurationTrait;
+    use RedrivePipelineExecution\RedrivePipelineExecutionTrait;
     use StartPipelineExecution\StartPipelineExecutionTrait;
     use StartQuery\StartQueryTrait;
     use StartSearch\StartSearchTrait;

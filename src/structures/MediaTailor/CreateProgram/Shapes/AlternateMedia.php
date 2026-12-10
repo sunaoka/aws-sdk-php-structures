@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int|null $ScheduledStartTimeMillis
  * @property list<AdBreak>|null $AdBreaks
  * @property int|null $DurationMillis
+ * @property Scte35Markers|null $Scte35Markers
  */
 class AlternateMedia extends Shape
 {
@@ -23,7 +24,8 @@ class AlternateMedia extends Shape
      *     ClipRange?: ClipRange|null,
      *     ScheduledStartTimeMillis?: int|null,
      *     AdBreaks?: list<AdBreak>|null,
-     *     DurationMillis?: int|null
+     *     DurationMillis?: int|null,
+     *     Scte35Markers?: Scte35Markers|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -15,6 +15,9 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\ExecutionEnvironmentVariables $requestEnvironmentVariables
  * @property Shapes\MountOverrides|null $requestMountOverrides
  * @property int<0, 2>|null $executionPriority
+ * @property Shapes\ArtifactsPersistenceConfiguration|null $artifactsPersistenceConfiguration
+ * @property 'AVAILABLE'|'DELETING'|'DELETED'|null $artifactsPersistenceStatus
+ * @property \Aws\Api\DateTimeResult|null $artifactsPersistenceExpiresAt
  * @property list<Shapes\ComputeNodeExecutionDetails> $computeNodeExecutionDetails
  * @property string|null $nextToken
  */

@@ -19,7 +19,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\LoggingConfig|null $LoggingConfig
  * @property list<Shapes\RequiredActivatedType>|null $RequiredActivatedTypes
  * @property string|null $ExecutionRoleArn
- * @property 'PUBLIC'|'PRIVATE'|null $Visibility
+ * @property 'PUBLIC'|'PRIVATE'|'ORG'|null $Visibility
  * @property string|null $SourceUrl
  * @property string|null $DocumentationUrl
  * @property \Aws\Api\DateTimeResult|null $LastUpdated

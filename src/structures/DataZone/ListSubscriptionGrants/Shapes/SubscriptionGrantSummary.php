@@ -16,6 +16,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property GrantedEntity $grantedEntity
  * @property 'PENDING'|'IN_PROGRESS'|'GRANT_FAILED'|'REVOKE_FAILED'|'GRANT_AND_REVOKE_FAILED'|'COMPLETED'|'INACCESSIBLE' $status
  * @property list<SubscribedAsset>|null $assets
+ * @property SubscribedPrincipal|null $subscribedPrincipal
+ * @property SubscribedLocation|null $subscribedLocation
  * @property string|null $subscriptionId
  */
 class SubscriptionGrantSummary extends Shape
@@ -33,6 +35,8 @@ class SubscriptionGrantSummary extends Shape
      *     grantedEntity: GrantedEntity,
      *     status: 'PENDING'|'IN_PROGRESS'|'GRANT_FAILED'|'REVOKE_FAILED'|'GRANT_AND_REVOKE_FAILED'|'COMPLETED'|'INACCESSIBLE',
      *     assets?: list<SubscribedAsset>|null,
+     *     subscribedPrincipal?: SubscribedPrincipal|null,
+     *     subscribedLocation?: SubscribedLocation|null,
      *     subscriptionId?: string|null
      * } $args
      */

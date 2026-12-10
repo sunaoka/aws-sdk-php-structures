@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $SourceLocationName
  * @property string|null $VodSourceName
  * @property list<Shapes\AudienceMedia>|null $AudienceMedia
+ * @property Shapes\Scte35Markers|null $Scte35Markers
  * @property array<string, string>|null $Tags
  */
 class CreateProgramRequest extends Request
@@ -27,6 +28,7 @@ class CreateProgramRequest extends Request
      *     SourceLocationName: string,
      *     VodSourceName?: string|null,
      *     AudienceMedia?: list<Shapes\AudienceMedia>|null,
+     *     Scte35Markers?: Shapes\Scte35Markers|null,
      *     Tags?: array<string, string>|null
      * } $args
      */

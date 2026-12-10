@@ -13,6 +13,7 @@ class LambdaClient extends \Aws\Lambda\LambdaClient
     use CreateEventSourceMapping\CreateEventSourceMappingTrait;
     use CreateFunction\CreateFunctionTrait;
     use CreateFunctionUrlConfig\CreateFunctionUrlConfigTrait;
+    use CreateLayer\CreateLayerTrait;
     use DeleteAlias\DeleteAliasTrait;
     use DeleteCapacityProvider\DeleteCapacityProviderTrait;
     use DeleteCodeSigningConfig\DeleteCodeSigningConfigTrait;
@@ -23,6 +24,7 @@ class LambdaClient extends \Aws\Lambda\LambdaClient
     use DeleteFunctionConcurrency\DeleteFunctionConcurrencyTrait;
     use DeleteFunctionEventInvokeConfig\DeleteFunctionEventInvokeConfigTrait;
     use DeleteFunctionUrlConfig\DeleteFunctionUrlConfigTrait;
+    use DeleteLayer\DeleteLayerTrait;
     use DeleteLayerVersion\DeleteLayerVersionTrait;
     use DeleteProvisionedConcurrencyConfig\DeleteProvisionedConcurrencyConfigTrait;
     use DeleteResourcePolicy\DeleteResourcePolicyTrait;
@@ -42,6 +44,7 @@ class LambdaClient extends \Aws\Lambda\LambdaClient
     use GetFunctionRecursionConfig\GetFunctionRecursionConfigTrait;
     use GetFunctionScalingConfig\GetFunctionScalingConfigTrait;
     use GetFunctionUrlConfig\GetFunctionUrlConfigTrait;
+    use GetLayer\GetLayerTrait;
     use GetLayerVersion\GetLayerVersionTrait;
     use GetLayerVersionByArn\GetLayerVersionByArnTrait;
     use GetLayerVersionPolicy\GetLayerVersionPolicyTrait;
@@ -94,5 +97,6 @@ class LambdaClient extends \Aws\Lambda\LambdaClient
     use UpdateFunctionConfiguration\UpdateFunctionConfigurationTrait;
     use UpdateFunctionEventInvokeConfig\UpdateFunctionEventInvokeConfigTrait;
     use UpdateFunctionUrlConfig\UpdateFunctionUrlConfigTrait;
+    use UpdateLayer\UpdateLayerTrait;
     use InvokeAsynchronous\InvokeAsynchronousTrait;
 }

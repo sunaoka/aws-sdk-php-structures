@@ -16,6 +16,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property bool|null $HasAttachments
  * @property list<string>|null $ReceivedHeaders
  * @property string|null $InReplyTo
+ * @property list<string>|null $ReplyTo
+ * @property list<string>|null $References
  * @property string|null $XMailer
  * @property string|null $XOriginalMailer
  * @property string|null $XPriority
@@ -40,6 +42,8 @@ class Row extends Shape
      *     HasAttachments?: bool|null,
      *     ReceivedHeaders?: list<string>|null,
      *     InReplyTo?: string|null,
+     *     ReplyTo?: list<string>|null,
+     *     References?: list<string>|null,
      *     XMailer?: string|null,
      *     XOriginalMailer?: string|null,
      *     XPriority?: string|null,

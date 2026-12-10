@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $pipelineName
  * @property string|null $description
  * @property array<string, string>|null $environmentVariables
+ * @property Shapes\ArtifactsPersistenceConfiguration|null $artifactsPersistenceConfiguration
  * @property list<Shapes\ComputeNode>|null $computations
  */
 class UpdatePipelineRequest extends Request
@@ -19,6 +20,7 @@ class UpdatePipelineRequest extends Request
      *     pipelineName: string,
      *     description?: string|null,
      *     environmentVariables?: array<string, string>|null,
+     *     artifactsPersistenceConfiguration?: Shapes\ArtifactsPersistenceConfiguration|null,
      *     computations?: list<Shapes\ComputeNode>|null
      * } $args
      */

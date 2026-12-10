@@ -531,6 +531,8 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use DisableAllowedImagesSettings\DisableAllowedImagesSettingsTrait;
     use DisableApplicationStatusCheckSuppression\DisableApplicationStatusCheckSuppressionTrait;
     use DisableAwsNetworkPerformanceMetricSubscription\DisableAwsNetworkPerformanceMetricSubscriptionTrait;
+    use DisableAwsOrganizationsFeature\DisableAwsOrganizationsFeatureTrait;
+    use DisableAwsOrganizationsManagement\DisableAwsOrganizationsManagementTrait;
     use DisableCapacityManager\DisableCapacityManagerTrait;
     use DisableEbsEncryptionByDefault\DisableEbsEncryptionByDefaultTrait;
     use DisableFastLaunch\DisableFastLaunchTrait;
@@ -574,6 +576,8 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use EnableAllowedImagesSettings\EnableAllowedImagesSettingsTrait;
     use EnableApplicationStatusCheckSuppression\EnableApplicationStatusCheckSuppressionTrait;
     use EnableAwsNetworkPerformanceMetricSubscription\EnableAwsNetworkPerformanceMetricSubscriptionTrait;
+    use EnableAwsOrganizationsFeature\EnableAwsOrganizationsFeatureTrait;
+    use EnableAwsOrganizationsManagement\EnableAwsOrganizationsManagementTrait;
     use EnableCapacityManager\EnableCapacityManagerTrait;
     use EnableEbsEncryptionByDefault\EnableEbsEncryptionByDefaultTrait;
     use EnableFastLaunch\EnableFastLaunchTrait;
@@ -606,6 +610,7 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use GetAssociatedEnclaveCertificateIamRoles\GetAssociatedEnclaveCertificateIamRolesTrait;
     use GetAssociatedIpv6PoolCidrs\GetAssociatedIpv6PoolCidrsTrait;
     use GetAwsNetworkPerformanceData\GetAwsNetworkPerformanceDataTrait;
+    use GetAwsOrganizationsFeatureState\GetAwsOrganizationsFeatureStateTrait;
     use GetCapacityManagerAttributes\GetCapacityManagerAttributesTrait;
     use GetCapacityManagerMetricData\GetCapacityManagerMetricDataTrait;
     use GetCapacityManagerMetricDimensions\GetCapacityManagerMetricDimensionsTrait;

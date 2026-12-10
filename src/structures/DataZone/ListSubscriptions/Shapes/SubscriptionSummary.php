@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property SubscribedListing $subscribedListing
  * @property string|null $subscriptionRequestId
  * @property bool|null $retainPermissions
+ * @property SubscribedLocation|null $defaultSubscribedLocation
  */
 class SubscriptionSummary extends Shape
 {
@@ -31,7 +32,8 @@ class SubscriptionSummary extends Shape
      *     subscribedPrincipal: SubscribedPrincipal,
      *     subscribedListing: SubscribedListing,
      *     subscriptionRequestId?: string|null,
-     *     retainPermissions?: bool|null
+     *     retainPermissions?: bool|null,
+     *     defaultSubscribedLocation?: SubscribedLocation|null
      * } $args
      */
     public function __construct(array $args)

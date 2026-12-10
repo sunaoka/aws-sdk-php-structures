@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\SubscribedListing $subscribedListing
  * @property string|null $subscriptionRequestId
  * @property bool|null $retainPermissions
+ * @property Shapes\SubscribedLocation|null $defaultSubscribedLocation
  */
 class CancelSubscriptionResponse extends Response
 {

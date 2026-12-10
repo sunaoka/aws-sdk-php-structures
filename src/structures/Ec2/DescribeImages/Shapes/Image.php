@@ -34,6 +34,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<ImageWatermark>|null $ImageWatermarks
  * @property ScanResults|null $ScanResults
  * @property InstanceTypeSpecification|null $InstanceTypeSpecification
+ * @property list<OwnerOrganizationPath>|null $OwnerOrganizationPaths
  * @property string|null $ImageId
  * @property string|null $ImageLocation
  * @property 'pending'|'available'|'invalid'|'deregistered'|'transient'|'failed'|'error'|'disabled'|null $State
@@ -80,6 +81,7 @@ class Image extends Shape
      *     ImageWatermarks?: list<ImageWatermark>|null,
      *     ScanResults?: ScanResults|null,
      *     InstanceTypeSpecification?: InstanceTypeSpecification|null,
+     *     OwnerOrganizationPaths?: list<OwnerOrganizationPath>|null,
      *     ImageId?: string|null,
      *     ImageLocation?: string|null,
      *     State?: 'pending'|'available'|'invalid'|'deregistered'|'transient'|'failed'|'error'|'disabled'|null,

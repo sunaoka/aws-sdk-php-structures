@@ -14,6 +14,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $owningIamPrincipalArn
  * @property string|null $owningUserId
  * @property string|null $owningGroupId
+ * @property string|null $requesterId
  * @property 'CREATED_AT'|'UPDATED_AT'|null $sortBy
  * @property 'ASCENDING'|'DESCENDING'|null $sortOrder
  * @property int<1, 50>|null $maxResults
@@ -32,6 +33,7 @@ class ListSubscriptionGrantsRequest extends Request
      *     owningIamPrincipalArn?: string|null,
      *     owningUserId?: string|null,
      *     owningGroupId?: string|null,
+     *     requesterId?: string|null,
      *     sortBy?: 'CREATED_AT'|'UPDATED_AT'|null,
      *     sortOrder?: 'ASCENDING'|'DESCENDING'|null,
      *     maxResults?: int<1, 50>|null,

@@ -5,7 +5,7 @@ namespace Sunaoka\Aws\Structures\CloudFormation\ListTypes;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property 'PUBLIC'|'PRIVATE'|null $Visibility
+ * @property 'PUBLIC'|'PRIVATE'|'ORG'|null $Visibility
  * @property 'NON_PROVISIONABLE'|'IMMUTABLE'|'FULLY_MUTABLE'|null $ProvisioningType
  * @property 'LIVE'|'DEPRECATED'|null $DeprecatedStatus
  * @property 'RESOURCE'|'MODULE'|'HOOK'|null $Type
@@ -17,7 +17,7 @@ class ListTypesRequest extends Request
 {
     /**
      * @param array{
-     *     Visibility?: 'PUBLIC'|'PRIVATE'|null,
+     *     Visibility?: 'PUBLIC'|'PRIVATE'|'ORG'|null,
      *     ProvisioningType?: 'NON_PROVISIONABLE'|'IMMUTABLE'|'FULLY_MUTABLE'|null,
      *     DeprecatedStatus?: 'LIVE'|'DEPRECATED'|null,
      *     Type?: 'RESOURCE'|'MODULE'|'HOOK'|null,
