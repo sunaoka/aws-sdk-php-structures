@@ -5,15 +5,15 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\CreateTemplateGroupAccessControl
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property 'ALLOW'|'DENY'|null $AutoEnroll
  * @property 'ALLOW'|'DENY'|null $Enroll
+ * @property 'ALLOW'|'DENY'|null $AutoEnroll
  */
 class AccessRights extends Shape
 {
     /**
      * @param array{
-     *     AutoEnroll?: 'ALLOW'|'DENY'|null,
-     *     Enroll?: 'ALLOW'|'DENY'|null
+     *     Enroll?: 'ALLOW'|'DENY'|null,
+     *     AutoEnroll?: 'ALLOW'|'DENY'|null
      * } $args
      */
     public function __construct(array $args = [])

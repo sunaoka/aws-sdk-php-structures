@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property 'VALIDATING'|'VALIDATION_FAILED'|'PENDING_APPROVAL'|'APPROVED'|'REJECTED'|'CANCELLED'|null $status
  * @property string|null $name
  * @property string|null $description
+ * @property string|null $invoiceDescription
  * @property string|null $chargeAmount
  * @property string|null $currencyCode
  * @property \Aws\Api\DateTimeResult|null $createdAt

@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $name
  * @property string $chargeAmount
  * @property string|null $description
+ * @property string|null $invoiceDescription
  */
 class SendAgreementPaymentRequestRequest extends Request
 {
@@ -21,7 +22,8 @@ class SendAgreementPaymentRequestRequest extends Request
      *     termId: string,
      *     name: string,
      *     chargeAmount: string,
-     *     description?: string|null
+     *     description?: string|null,
+     *     invoiceDescription?: string|null
      * } $args
      */
     public function __construct(array $args)

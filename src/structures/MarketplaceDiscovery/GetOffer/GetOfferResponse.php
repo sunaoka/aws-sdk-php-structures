@@ -15,8 +15,10 @@ use Sunaoka\Aws\Structures\Response;
  * @property list<Shapes\OfferAssociatedEntity> $associatedEntities
  * @property string $agreementProposalId
  * @property string|null $replacementAgreementId
+ * @property string|null $amendmentAgreementId
  * @property Shapes\PricingModel $pricingModel
  * @property list<Shapes\PurchaseOptionBadge> $badges
+ * @property array<string, list<Shapes\SellerComplianceDocument>>|null $sellerComplianceDocuments
  */
 class GetOfferResponse extends Response
 {

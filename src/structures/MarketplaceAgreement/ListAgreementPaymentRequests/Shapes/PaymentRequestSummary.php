@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $chargeId
  * @property string|null $chargeAmount
  * @property string|null $currencyCode
+ * @property string|null $invoiceId
  * @property \Aws\Api\DateTimeResult|null $createdAt
  * @property \Aws\Api\DateTimeResult|null $updatedAt
  */
@@ -26,6 +27,7 @@ class PaymentRequestSummary extends Shape
      *     chargeId?: string|null,
      *     chargeAmount?: string|null,
      *     currencyCode?: string|null,
+     *     invoiceId?: string|null,
      *     createdAt?: \Aws\Api\DateTimeResult|null,
      *     updatedAt?: \Aws\Api\DateTimeResult|null
      * } $args

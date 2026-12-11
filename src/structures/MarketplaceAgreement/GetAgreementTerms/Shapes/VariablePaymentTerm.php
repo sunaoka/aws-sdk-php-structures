@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $currencyCode
  * @property string|null $maxTotalChargeAmount
  * @property VariablePaymentTermConfiguration|null $configuration
+ * @property list<'AUTO_APPROVE_ON_EXPIRATION'|'WAIT_FOR_APPROVAL'|'AUTO_APPROVE_ON_CREATION'>|null $paymentRequestApprovalStrategies
  */
 class VariablePaymentTerm extends Shape
 {
@@ -19,7 +20,8 @@ class VariablePaymentTerm extends Shape
      *     id?: string|null,
      *     currencyCode?: string|null,
      *     maxTotalChargeAmount?: string|null,
-     *     configuration?: VariablePaymentTermConfiguration|null
+     *     configuration?: VariablePaymentTermConfiguration|null,
+     *     paymentRequestApprovalStrategies?: list<'AUTO_APPROVE_ON_EXPIRATION'|'WAIT_FOR_APPROVAL'|'AUTO_APPROVE_ON_CREATION'>|null
      * } $args
      */
     public function __construct(array $args = [])

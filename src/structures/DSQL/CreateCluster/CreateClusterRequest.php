@@ -11,6 +11,8 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $clientToken
  * @property Shapes\MultiRegionProperties|null $multiRegionProperties
  * @property string|null $policy
+ * @property int<0, 35>|null $recoveryPeriodInDays
+ * @property Shapes\ClusterSource|null $source
  * @property list<Shapes\MetricGroupRequest>|null $metricGroups
  * @property bool|null $bypassPolicyLockoutSafetyCheck
  */
@@ -24,6 +26,8 @@ class CreateClusterRequest extends Request
      *     clientToken?: string|null,
      *     multiRegionProperties?: Shapes\MultiRegionProperties|null,
      *     policy?: string|null,
+     *     recoveryPeriodInDays?: int<0, 35>|null,
+     *     source?: Shapes\ClusterSource|null,
      *     metricGroups?: list<Shapes\MetricGroupRequest>|null,
      *     bypassPolicyLockoutSafetyCheck?: bool|null
      * } $args

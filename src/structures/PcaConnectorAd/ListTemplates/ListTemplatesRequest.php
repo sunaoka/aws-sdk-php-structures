@@ -5,17 +5,17 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\ListTemplates;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property string $ConnectorArn
  * @property int<1, 1000>|null $MaxResults
  * @property string|null $NextToken
+ * @property string $ConnectorArn
  */
 class ListTemplatesRequest extends Request
 {
     /**
      * @param array{
-     *     ConnectorArn: string,
      *     MaxResults?: int<1, 1000>|null,
-     *     NextToken?: string|null
+     *     NextToken?: string|null,
+     *     ConnectorArn: string
      * } $args
      */
     public function __construct(array $args)

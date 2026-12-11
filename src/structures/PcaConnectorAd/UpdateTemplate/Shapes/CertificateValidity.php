@@ -5,15 +5,15 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\UpdateTemplate\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property ValidityPeriod $RenewalPeriod
  * @property ValidityPeriod $ValidityPeriod
+ * @property ValidityPeriod $RenewalPeriod
  */
 class CertificateValidity extends Shape
 {
     /**
      * @param array{
-     *     RenewalPeriod: ValidityPeriod,
-     *     ValidityPeriod: ValidityPeriod
+     *     ValidityPeriod: ValidityPeriod,
+     *     RenewalPeriod: ValidityPeriod
      * } $args
      */
     public function __construct(array $args)

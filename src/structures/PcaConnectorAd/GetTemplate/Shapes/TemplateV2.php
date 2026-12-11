@@ -6,26 +6,26 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property CertificateValidity $CertificateValidity
- * @property EnrollmentFlagsV2 $EnrollmentFlags
- * @property ExtensionsV2 $Extensions
- * @property GeneralFlagsV2 $GeneralFlags
+ * @property list<string>|null $SupersededTemplates
  * @property PrivateKeyAttributesV2 $PrivateKeyAttributes
  * @property PrivateKeyFlagsV2 $PrivateKeyFlags
+ * @property EnrollmentFlagsV2 $EnrollmentFlags
  * @property SubjectNameFlagsV2 $SubjectNameFlags
- * @property list<string>|null $SupersededTemplates
+ * @property GeneralFlagsV2 $GeneralFlags
+ * @property ExtensionsV2 $Extensions
  */
 class TemplateV2 extends Shape
 {
     /**
      * @param array{
      *     CertificateValidity: CertificateValidity,
-     *     EnrollmentFlags: EnrollmentFlagsV2,
-     *     Extensions: ExtensionsV2,
-     *     GeneralFlags: GeneralFlagsV2,
+     *     SupersededTemplates?: list<string>|null,
      *     PrivateKeyAttributes: PrivateKeyAttributesV2,
      *     PrivateKeyFlags: PrivateKeyFlagsV2,
+     *     EnrollmentFlags: EnrollmentFlagsV2,
      *     SubjectNameFlags: SubjectNameFlagsV2,
-     *     SupersededTemplates?: list<string>|null
+     *     GeneralFlags: GeneralFlagsV2,
+     *     Extensions: ExtensionsV2
      * } $args
      */
     public function __construct(array $args)

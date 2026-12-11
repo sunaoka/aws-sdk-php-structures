@@ -5,19 +5,19 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\UpdateTemplateGroupAccessControl
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property Shapes\AccessRights|null $AccessRights
- * @property string|null $GroupDisplayName
- * @property string $GroupSecurityIdentifier
  * @property string $TemplateArn
+ * @property string $GroupSecurityIdentifier
+ * @property string|null $GroupDisplayName
+ * @property Shapes\AccessRights|null $AccessRights
  */
 class UpdateTemplateGroupAccessControlEntryRequest extends Request
 {
     /**
      * @param array{
-     *     AccessRights?: Shapes\AccessRights|null,
-     *     GroupDisplayName?: string|null,
+     *     TemplateArn: string,
      *     GroupSecurityIdentifier: string,
-     *     TemplateArn: string
+     *     GroupDisplayName?: string|null,
+     *     AccessRights?: Shapes\AccessRights|null
      * } $args
      */
     public function __construct(array $args)

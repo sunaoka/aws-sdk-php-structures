@@ -24,6 +24,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $ProtocolVersion
  * @property 'ipv4'|'ipv6'|null $IpAddressType
  * @property int<1, 65535>|null $TargetControlPort
+ * @property QuicCidEncryption|null $QuicCidEncryption
  */
 class TargetGroup extends Shape
 {
@@ -47,7 +48,8 @@ class TargetGroup extends Shape
      *     TargetType?: 'instance'|'ip'|'lambda'|'alb'|null,
      *     ProtocolVersion?: string|null,
      *     IpAddressType?: 'ipv4'|'ipv6'|null,
-     *     TargetControlPort?: int<1, 65535>|null
+     *     TargetControlPort?: int<1, 65535>|null,
+     *     QuicCidEncryption?: QuicCidEncryption|null
      * } $args
      */
     public function __construct(array $args = [])

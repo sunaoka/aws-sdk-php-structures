@@ -5,15 +5,15 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\ListTemplates\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property KeyUsagePropertyFlags|null $PropertyFlags
  * @property 'ALL'|null $PropertyType
+ * @property KeyUsagePropertyFlags|null $PropertyFlags
  */
 class KeyUsageProperty extends Shape
 {
     /**
      * @param array{
-     *     PropertyFlags?: KeyUsagePropertyFlags|null,
-     *     PropertyType?: 'ALL'|null
+     *     PropertyType?: 'ALL'|null,
+     *     PropertyFlags?: KeyUsagePropertyFlags|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -6,14 +6,14 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property string $displayName
- * @property 'PRIVATE_PRICING'|'FUTURE_DATED'|'REPLACEMENT_OFFER'|'AUTO_RENEW' $badgeType
+ * @property 'PRIVATE_PRICING'|'FUTURE_DATED'|'REPLACEMENT_OFFER'|'AUTO_RENEW'|'AMENDMENT' $badgeType
  */
 class PurchaseOptionBadge extends Shape
 {
     /**
      * @param array{
      *     displayName: string,
-     *     badgeType: 'PRIVATE_PRICING'|'FUTURE_DATED'|'REPLACEMENT_OFFER'|'AUTO_RENEW'
+     *     badgeType: 'PRIVATE_PRICING'|'FUTURE_DATED'|'REPLACEMENT_OFFER'|'AUTO_RENEW'|'AMENDMENT'
      * } $args
      */
     public function __construct(array $args)

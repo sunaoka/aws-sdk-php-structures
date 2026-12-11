@@ -5,15 +5,15 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\CreateTemplate\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property ApplicationPolicies|null $ApplicationPolicies
  * @property KeyUsage $KeyUsage
+ * @property ApplicationPolicies|null $ApplicationPolicies
  */
 class ExtensionsV3 extends Shape
 {
     /**
      * @param array{
-     *     ApplicationPolicies?: ApplicationPolicies|null,
-     *     KeyUsage: KeyUsage
+     *     KeyUsage: KeyUsage,
+     *     ApplicationPolicies?: ApplicationPolicies|null
      * } $args
      */
     public function __construct(array $args)

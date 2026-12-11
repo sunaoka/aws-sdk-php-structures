@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $kmsEncryptionKey
  * @property string|null $clientToken
  * @property Shapes\MultiRegionProperties|null $multiRegionProperties
+ * @property int<0, 35>|null $recoveryPeriodInDays
  * @property list<Shapes\MetricGroupRequest>|null $metricGroups
  */
 class UpdateClusterRequest extends Request
@@ -21,6 +22,7 @@ class UpdateClusterRequest extends Request
      *     kmsEncryptionKey?: string|null,
      *     clientToken?: string|null,
      *     multiRegionProperties?: Shapes\MultiRegionProperties|null,
+     *     recoveryPeriodInDays?: int<0, 35>|null,
      *     metricGroups?: list<Shapes\MetricGroupRequest>|null
      * } $args
      */

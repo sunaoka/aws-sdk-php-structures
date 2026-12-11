@@ -5,21 +5,21 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\CreateTemplateGroupAccessControl
 use Sunaoka\Aws\Structures\Request;
 
 /**
+ * @property string $TemplateArn
+ * @property string $GroupSecurityIdentifier
+ * @property string $GroupDisplayName
  * @property Shapes\AccessRights $AccessRights
  * @property string|null $ClientToken
- * @property string $GroupDisplayName
- * @property string $GroupSecurityIdentifier
- * @property string $TemplateArn
  */
 class CreateTemplateGroupAccessControlEntryRequest extends Request
 {
     /**
      * @param array{
-     *     AccessRights: Shapes\AccessRights,
-     *     ClientToken?: string|null,
-     *     GroupDisplayName: string,
+     *     TemplateArn: string,
      *     GroupSecurityIdentifier: string,
-     *     TemplateArn: string
+     *     GroupDisplayName: string,
+     *     AccessRights: Shapes\AccessRights,
+     *     ClientToken?: string|null
      * } $args
      */
     public function __construct(array $args)

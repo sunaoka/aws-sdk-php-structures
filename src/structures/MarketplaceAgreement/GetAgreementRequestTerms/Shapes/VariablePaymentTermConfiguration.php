@@ -5,14 +5,14 @@ namespace Sunaoka\Aws\Structures\MarketplaceAgreement\GetAgreementRequestTerms\S
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property 'AUTO_APPROVE_ON_EXPIRATION'|'WAIT_FOR_APPROVAL' $paymentRequestApprovalStrategy
+ * @property 'AUTO_APPROVE_ON_EXPIRATION'|'WAIT_FOR_APPROVAL'|'AUTO_APPROVE_ON_CREATION' $paymentRequestApprovalStrategy
  * @property string|null $expirationDuration
  */
 class VariablePaymentTermConfiguration extends Shape
 {
     /**
      * @param array{
-     *     paymentRequestApprovalStrategy: 'AUTO_APPROVE_ON_EXPIRATION'|'WAIT_FOR_APPROVAL',
+     *     paymentRequestApprovalStrategy: 'AUTO_APPROVE_ON_EXPIRATION'|'WAIT_FOR_APPROVAL'|'AUTO_APPROVE_ON_CREATION',
      *     expirationDuration?: string|null
      * } $args
      */

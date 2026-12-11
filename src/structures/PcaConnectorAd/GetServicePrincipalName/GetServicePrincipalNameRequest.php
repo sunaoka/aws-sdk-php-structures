@@ -5,15 +5,15 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\GetServicePrincipalName;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property string $ConnectorArn
  * @property string $DirectoryRegistrationArn
+ * @property string $ConnectorArn
  */
 class GetServicePrincipalNameRequest extends Request
 {
     /**
      * @param array{
-     *     ConnectorArn: string,
-     *     DirectoryRegistrationArn: string
+     *     DirectoryRegistrationArn: string,
+     *     ConnectorArn: string
      * } $args
      */
     public function __construct(array $args)

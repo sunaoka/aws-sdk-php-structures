@@ -11,9 +11,11 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $statusMessage
  * @property string|null $name
  * @property string|null $description
+ * @property string|null $invoiceDescription
  * @property string|null $chargeId
  * @property string|null $chargeAmount
  * @property string|null $currencyCode
+ * @property string|null $invoiceId
  * @property \Aws\Api\DateTimeResult|null $createdAt
  * @property \Aws\Api\DateTimeResult|null $updatedAt
  */

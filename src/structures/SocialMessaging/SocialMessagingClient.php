@@ -13,6 +13,7 @@ class SocialMessagingClient extends \Aws\SocialMessaging\SocialMessagingClient
     use DeleteWhatsAppFlow\DeleteWhatsAppFlowTrait;
     use DeleteWhatsAppMessageMedia\DeleteWhatsAppMessageMediaTrait;
     use DeleteWhatsAppMessageTemplate\DeleteWhatsAppMessageTemplateTrait;
+    use DeleteWhatsAppUsername\DeleteWhatsAppUsernameTrait;
     use DeprecateWhatsAppFlow\DeprecateWhatsAppFlowTrait;
     use DisassociateWhatsAppBusinessAccount\DisassociateWhatsAppBusinessAccountTrait;
     use GetLinkedWhatsAppBusinessAccount\GetLinkedWhatsAppBusinessAccountTrait;
@@ -29,6 +30,7 @@ class SocialMessagingClient extends \Aws\SocialMessaging\SocialMessagingClient
     use ListWhatsAppFlows\ListWhatsAppFlowsTrait;
     use ListWhatsAppMessageTemplates\ListWhatsAppMessageTemplatesTrait;
     use ListWhatsAppTemplateLibrary\ListWhatsAppTemplateLibraryTrait;
+    use ListWhatsAppUsernameSuggestions\ListWhatsAppUsernameSuggestionsTrait;
     use PostWhatsAppMessageMedia\PostWhatsAppMessageMediaTrait;
     use PublishWhatsAppFlow\PublishWhatsAppFlowTrait;
     use PutWhatsAppBusinessAccountEventDestinations\PutWhatsAppBusinessAccountEventDestinationsTrait;
@@ -42,4 +44,5 @@ class SocialMessagingClient extends \Aws\SocialMessaging\SocialMessagingClient
     use UpdateWhatsAppFlow\UpdateWhatsAppFlowTrait;
     use UpdateWhatsAppFlowAssets\UpdateWhatsAppFlowAssetsTrait;
     use UpdateWhatsAppMessageTemplate\UpdateWhatsAppMessageTemplateTrait;
+    use UpdateWhatsAppUsername\UpdateWhatsAppUsernameTrait;
 }

@@ -5,23 +5,23 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\ListTemplates\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property 'WINDOWS_SERVER_2012'|'WINDOWS_SERVER_2012_R2'|'WINDOWS_SERVER_2016' $ClientVersion
  * @property bool|null $ExportableKey
+ * @property bool|null $StrongKeyProtectionRequired
  * @property bool|null $RequireAlternateSignatureAlgorithm
  * @property bool|null $RequireSameKeyRenewal
- * @property bool|null $StrongKeyProtectionRequired
  * @property bool|null $UseLegacyProvider
+ * @property 'WINDOWS_SERVER_2012'|'WINDOWS_SERVER_2012_R2'|'WINDOWS_SERVER_2016' $ClientVersion
  */
 class PrivateKeyFlagsV4 extends Shape
 {
     /**
      * @param array{
-     *     ClientVersion: 'WINDOWS_SERVER_2012'|'WINDOWS_SERVER_2012_R2'|'WINDOWS_SERVER_2016',
      *     ExportableKey?: bool|null,
+     *     StrongKeyProtectionRequired?: bool|null,
      *     RequireAlternateSignatureAlgorithm?: bool|null,
      *     RequireSameKeyRenewal?: bool|null,
-     *     StrongKeyProtectionRequired?: bool|null,
-     *     UseLegacyProvider?: bool|null
+     *     UseLegacyProvider?: bool|null,
+     *     ClientVersion: 'WINDOWS_SERVER_2012'|'WINDOWS_SERVER_2012_R2'|'WINDOWS_SERVER_2016'
      * } $args
      */
     public function __construct(array $args)

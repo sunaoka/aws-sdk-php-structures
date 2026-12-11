@@ -23,6 +23,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<Shapes\Tag>|null $Tags
  * @property 'ipv4'|'ipv6'|null $IpAddressType
  * @property int<1, 65535>|null $TargetControlPort
+ * @property bool|null $QuicCidEncryptionEnabled
  */
 class CreateTargetGroupRequest extends Request
 {
@@ -45,7 +46,8 @@ class CreateTargetGroupRequest extends Request
      *     TargetType?: 'instance'|'ip'|'lambda'|'alb'|null,
      *     Tags?: list<Shapes\Tag>|null,
      *     IpAddressType?: 'ipv4'|'ipv6'|null,
-     *     TargetControlPort?: int<1, 65535>|null
+     *     TargetControlPort?: int<1, 65535>|null,
+     *     QuicCidEncryptionEnabled?: bool|null
      * } $args
      */
     public function __construct(array $args)

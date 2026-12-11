@@ -6,28 +6,28 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property CertificateValidity $CertificateValidity
- * @property EnrollmentFlagsV4 $EnrollmentFlags
- * @property ExtensionsV4 $Extensions
- * @property GeneralFlagsV4 $GeneralFlags
- * @property 'SHA256'|'SHA384'|'SHA512'|null $HashAlgorithm
+ * @property list<string>|null $SupersededTemplates
  * @property PrivateKeyAttributesV4 $PrivateKeyAttributes
  * @property PrivateKeyFlagsV4 $PrivateKeyFlags
+ * @property EnrollmentFlagsV4 $EnrollmentFlags
  * @property SubjectNameFlagsV4 $SubjectNameFlags
- * @property list<string>|null $SupersededTemplates
+ * @property GeneralFlagsV4 $GeneralFlags
+ * @property 'SHA256'|'SHA384'|'SHA512'|null $HashAlgorithm
+ * @property ExtensionsV4 $Extensions
  */
 class TemplateV4 extends Shape
 {
     /**
      * @param array{
      *     CertificateValidity: CertificateValidity,
-     *     EnrollmentFlags: EnrollmentFlagsV4,
-     *     Extensions: ExtensionsV4,
-     *     GeneralFlags: GeneralFlagsV4,
-     *     HashAlgorithm?: 'SHA256'|'SHA384'|'SHA512'|null,
+     *     SupersededTemplates?: list<string>|null,
      *     PrivateKeyAttributes: PrivateKeyAttributesV4,
      *     PrivateKeyFlags: PrivateKeyFlagsV4,
+     *     EnrollmentFlags: EnrollmentFlagsV4,
      *     SubjectNameFlags: SubjectNameFlagsV4,
-     *     SupersededTemplates?: list<string>|null
+     *     GeneralFlags: GeneralFlagsV4,
+     *     HashAlgorithm?: 'SHA256'|'SHA384'|'SHA512'|null,
+     *     Extensions: ExtensionsV4
      * } $args
      */
     public function __construct(array $args)

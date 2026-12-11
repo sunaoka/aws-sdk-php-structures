@@ -5,21 +5,21 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\CreateConnector;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property string $CertificateAuthorityArn
- * @property string|null $ClientToken
  * @property string $DirectoryId
- * @property array<string, string>|null $Tags
+ * @property string $CertificateAuthorityArn
  * @property Shapes\VpcInformation $VpcInformation
+ * @property string|null $ClientToken
+ * @property array<string, string>|null $Tags
  */
 class CreateConnectorRequest extends Request
 {
     /**
      * @param array{
-     *     CertificateAuthorityArn: string,
-     *     ClientToken?: string|null,
      *     DirectoryId: string,
-     *     Tags?: array<string, string>|null,
-     *     VpcInformation: Shapes\VpcInformation
+     *     CertificateAuthorityArn: string,
+     *     VpcInformation: Shapes\VpcInformation,
+     *     ClientToken?: string|null,
+     *     Tags?: array<string, string>|null
      * } $args
      */
     public function __construct(array $args)

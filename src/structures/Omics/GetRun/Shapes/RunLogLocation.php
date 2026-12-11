@@ -7,13 +7,15 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string|null $engineLogStream
  * @property string|null $runLogStream
+ * @property string|null $manifestLogStream
  */
 class RunLogLocation extends Shape
 {
     /**
      * @param array{
      *     engineLogStream?: string|null,
-     *     runLogStream?: string|null
+     *     runLogStream?: string|null,
+     *     manifestLogStream?: string|null
      * } $args
      */
     public function __construct(array $args = [])

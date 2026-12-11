@@ -5,17 +5,17 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\ListTemplates\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property list<string>|null $CryptoProviders
- * @property 'KEY_EXCHANGE'|'SIGNATURE' $KeySpec
  * @property int<1, max> $MinimalKeyLength
+ * @property 'KEY_EXCHANGE'|'SIGNATURE' $KeySpec
+ * @property list<string>|null $CryptoProviders
  */
 class PrivateKeyAttributesV2 extends Shape
 {
     /**
      * @param array{
-     *     CryptoProviders?: list<string>|null,
+     *     MinimalKeyLength: int<1, max>,
      *     KeySpec: 'KEY_EXCHANGE'|'SIGNATURE',
-     *     MinimalKeyLength: int<1, max>
+     *     CryptoProviders?: list<string>|null
      * } $args
      */
     public function __construct(array $args)

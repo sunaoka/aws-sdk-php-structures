@@ -5,17 +5,17 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\UpdateTemplate;
 use Sunaoka\Aws\Structures\Request;
 
 /**
+ * @property string $TemplateArn
  * @property Shapes\TemplateDefinition|null $Definition
  * @property bool|null $ReenrollAllCertificateHolders
- * @property string $TemplateArn
  */
 class UpdateTemplateRequest extends Request
 {
     /**
      * @param array{
+     *     TemplateArn: string,
      *     Definition?: Shapes\TemplateDefinition|null,
-     *     ReenrollAllCertificateHolders?: bool|null,
-     *     TemplateArn: string
+     *     ReenrollAllCertificateHolders?: bool|null
      * } $args
      */
     public function __construct(array $args)

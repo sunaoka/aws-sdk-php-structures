@@ -17,6 +17,10 @@ use Sunaoka\Aws\Structures\Shape;
  * @property SaasFulfillmentOption|null $saasFulfillmentOption
  * @property SageMakerAlgorithmFulfillmentOption|null $sageMakerAlgorithmFulfillmentOption
  * @property SageMakerModelFulfillmentOption|null $sageMakerModelFulfillmentOption
+ * @property RtbModuleFulfillmentOption|null $rtbModuleFulfillmentOption
+ * @property EcrPublicFulfillmentOption|null $ecrPublicFulfillmentOption
+ * @property DataAsAServiceFulfillmentOption|null $dataAsAServiceFulfillmentOption
+ * @property AwsVpcSseConnectFulfillmentOption|null $awsVpcSseConnectFulfillmentOption
  */
 class FulfillmentOption extends Shape
 {
@@ -33,7 +37,11 @@ class FulfillmentOption extends Shape
      *     professionalServicesFulfillmentOption?: ProfessionalServicesFulfillmentOption|null,
      *     saasFulfillmentOption?: SaasFulfillmentOption|null,
      *     sageMakerAlgorithmFulfillmentOption?: SageMakerAlgorithmFulfillmentOption|null,
-     *     sageMakerModelFulfillmentOption?: SageMakerModelFulfillmentOption|null
+     *     sageMakerModelFulfillmentOption?: SageMakerModelFulfillmentOption|null,
+     *     rtbModuleFulfillmentOption?: RtbModuleFulfillmentOption|null,
+     *     ecrPublicFulfillmentOption?: EcrPublicFulfillmentOption|null,
+     *     dataAsAServiceFulfillmentOption?: DataAsAServiceFulfillmentOption|null,
+     *     awsVpcSseConnectFulfillmentOption?: AwsVpcSseConnectFulfillmentOption|null
      * } $args
      */
     public function __construct(array $args = [])

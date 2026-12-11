@@ -13,6 +13,8 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\EncryptionDetails|null $encryptionDetails
  * @property bool $deletionProtectionEnabled
  * @property string|null $endpoint
+ * @property Shapes\RecoveryDetails|null $recoveryDetails
+ * @property Shapes\ClusterSourceDetails|null $source
  * @property list<Shapes\MetricGroupResponse>|null $metricGroups
  */
 class CreateClusterResponse extends Response

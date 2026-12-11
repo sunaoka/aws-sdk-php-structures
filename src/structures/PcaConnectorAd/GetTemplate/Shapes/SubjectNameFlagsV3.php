@@ -5,31 +5,31 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\GetTemplate\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property bool|null $RequireCommonName
- * @property bool|null $RequireDirectoryPath
+ * @property bool|null $SanRequireDomainDns
+ * @property bool|null $SanRequireSpn
+ * @property bool|null $SanRequireDirectoryGuid
+ * @property bool|null $SanRequireUpn
+ * @property bool|null $SanRequireEmail
+ * @property bool|null $SanRequireDns
  * @property bool|null $RequireDnsAsCn
  * @property bool|null $RequireEmail
- * @property bool|null $SanRequireDirectoryGuid
- * @property bool|null $SanRequireDns
- * @property bool|null $SanRequireDomainDns
- * @property bool|null $SanRequireEmail
- * @property bool|null $SanRequireSpn
- * @property bool|null $SanRequireUpn
+ * @property bool|null $RequireCommonName
+ * @property bool|null $RequireDirectoryPath
  */
 class SubjectNameFlagsV3 extends Shape
 {
     /**
      * @param array{
-     *     RequireCommonName?: bool|null,
-     *     RequireDirectoryPath?: bool|null,
+     *     SanRequireDomainDns?: bool|null,
+     *     SanRequireSpn?: bool|null,
+     *     SanRequireDirectoryGuid?: bool|null,
+     *     SanRequireUpn?: bool|null,
+     *     SanRequireEmail?: bool|null,
+     *     SanRequireDns?: bool|null,
      *     RequireDnsAsCn?: bool|null,
      *     RequireEmail?: bool|null,
-     *     SanRequireDirectoryGuid?: bool|null,
-     *     SanRequireDns?: bool|null,
-     *     SanRequireDomainDns?: bool|null,
-     *     SanRequireEmail?: bool|null,
-     *     SanRequireSpn?: bool|null,
-     *     SanRequireUpn?: bool|null
+     *     RequireCommonName?: bool|null,
+     *     RequireDirectoryPath?: bool|null
      * } $args
      */
     public function __construct(array $args = [])

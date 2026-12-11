@@ -13,6 +13,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $displayPhoneNumber
  * @property string $qualityRating
  * @property string|null $dataLocalizationRegion
+ * @property string|null $username
+ * @property string|null $usernameStatus
  */
 class WhatsAppPhoneNumberDetail extends Shape
 {
@@ -25,7 +27,9 @@ class WhatsAppPhoneNumberDetail extends Shape
      *     displayPhoneNumberName: string,
      *     displayPhoneNumber: string,
      *     qualityRating: string,
-     *     dataLocalizationRegion?: string|null
+     *     dataLocalizationRegion?: string|null,
+     *     username?: string|null,
+     *     usernameStatus?: string|null
      * } $args
      */
     public function __construct(array $args)

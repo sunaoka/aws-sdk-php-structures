@@ -5,20 +5,20 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\CreateTemplate;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property string|null $ClientToken
  * @property string $ConnectorArn
- * @property Shapes\TemplateDefinition $Definition
  * @property string $Name
+ * @property Shapes\TemplateDefinition $Definition
+ * @property string|null $ClientToken
  * @property array<string, string>|null $Tags
  */
 class CreateTemplateRequest extends Request
 {
     /**
      * @param array{
-     *     ClientToken?: string|null,
      *     ConnectorArn: string,
-     *     Definition: Shapes\TemplateDefinition,
      *     Name: string,
+     *     Definition: Shapes\TemplateDefinition,
+     *     ClientToken?: string|null,
      *     Tags?: array<string, string>|null
      * } $args
      */

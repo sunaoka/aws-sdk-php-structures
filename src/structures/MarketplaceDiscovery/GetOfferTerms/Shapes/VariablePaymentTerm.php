@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'ByolPricingTerm'|'ConfigurableUpfrontPricingTerm'|'FixedUpfrontPricingTerm'|'UsageBasedPricingTerm'|'FreeTrialPricingTerm'|'LegalTerm'|'PaymentScheduleTerm'|'RecurringPaymentTerm'|'RenewalTerm'|'SupportTerm'|'ValidityTerm'|'VariablePaymentTerm'|'NetPaymentTerm' $type
  * @property string $currencyCode
  * @property string $maxTotalChargeAmount
+ * @property list<'AUTO_APPROVE_ON_CREATION'|'AUTO_APPROVE_ON_EXPIRATION'|'WAIT_FOR_APPROVAL'> $paymentRequestApprovalStrategies
  */
 class VariablePaymentTerm extends Shape
 {
@@ -17,7 +18,8 @@ class VariablePaymentTerm extends Shape
      *     id: string,
      *     type: 'ByolPricingTerm'|'ConfigurableUpfrontPricingTerm'|'FixedUpfrontPricingTerm'|'UsageBasedPricingTerm'|'FreeTrialPricingTerm'|'LegalTerm'|'PaymentScheduleTerm'|'RecurringPaymentTerm'|'RenewalTerm'|'SupportTerm'|'ValidityTerm'|'VariablePaymentTerm'|'NetPaymentTerm',
      *     currencyCode: string,
-     *     maxTotalChargeAmount: string
+     *     maxTotalChargeAmount: string,
+     *     paymentRequestApprovalStrategies: list<'AUTO_APPROVE_ON_CREATION'|'AUTO_APPROVE_ON_EXPIRATION'|'WAIT_FOR_APPROVAL'>
      * } $args
      */
     public function __construct(array $args)

@@ -5,21 +5,21 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\ListTemplates\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property 'RSA'|'ECDH_P256'|'ECDH_P384'|'ECDH_P521' $Algorithm
- * @property list<string>|null $CryptoProviders
- * @property 'KEY_EXCHANGE'|'SIGNATURE' $KeySpec
- * @property KeyUsageProperty $KeyUsageProperty
  * @property int<1, max> $MinimalKeyLength
+ * @property 'KEY_EXCHANGE'|'SIGNATURE' $KeySpec
+ * @property list<string>|null $CryptoProviders
+ * @property KeyUsageProperty $KeyUsageProperty
+ * @property 'RSA'|'ECDH_P256'|'ECDH_P384'|'ECDH_P521' $Algorithm
  */
 class PrivateKeyAttributesV3 extends Shape
 {
     /**
      * @param array{
-     *     Algorithm: 'RSA'|'ECDH_P256'|'ECDH_P384'|'ECDH_P521',
-     *     CryptoProviders?: list<string>|null,
+     *     MinimalKeyLength: int<1, max>,
      *     KeySpec: 'KEY_EXCHANGE'|'SIGNATURE',
+     *     CryptoProviders?: list<string>|null,
      *     KeyUsageProperty: KeyUsageProperty,
-     *     MinimalKeyLength: int<1, max>
+     *     Algorithm: 'RSA'|'ECDH_P256'|'ECDH_P384'|'ECDH_P521'
      * } $args
      */
     public function __construct(array $args)

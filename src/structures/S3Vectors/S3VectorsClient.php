@@ -12,6 +12,7 @@ class S3VectorsClient extends \Aws\S3Vectors\S3VectorsClient
     use DeleteVectors\DeleteVectorsTrait;
     use GetIndex\GetIndexTrait;
     use GetVectorBucket\GetVectorBucketTrait;
+    use GetVectorBucketLogging\GetVectorBucketLoggingTrait;
     use GetVectorBucketPolicy\GetVectorBucketPolicyTrait;
     use GetVectors\GetVectorsTrait;
     use ListIndexes\ListIndexesTrait;
@@ -19,6 +20,7 @@ class S3VectorsClient extends \Aws\S3Vectors\S3VectorsClient
     use ListVectorBuckets\ListVectorBucketsTrait;
     use ListVectors\ListVectorsTrait;
     use PutVectorBucketDefaultIndexMode\PutVectorBucketDefaultIndexModeTrait;
+    use PutVectorBucketLogging\PutVectorBucketLoggingTrait;
     use PutVectorBucketPolicy\PutVectorBucketPolicyTrait;
     use PutVectors\PutVectorsTrait;
     use QueryVectors\QueryVectorsTrait;

@@ -5,22 +5,22 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\GetTemplateGroupAccessControlEnt
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property AccessRights|null $AccessRights
- * @property \Aws\Api\DateTimeResult|null $CreatedAt
  * @property string|null $GroupDisplayName
  * @property string|null $GroupSecurityIdentifier
+ * @property AccessRights|null $AccessRights
  * @property string|null $TemplateArn
+ * @property \Aws\Api\DateTimeResult|null $CreatedAt
  * @property \Aws\Api\DateTimeResult|null $UpdatedAt
  */
 class AccessControlEntry extends Shape
 {
     /**
      * @param array{
-     *     AccessRights?: AccessRights|null,
-     *     CreatedAt?: \Aws\Api\DateTimeResult|null,
      *     GroupDisplayName?: string|null,
      *     GroupSecurityIdentifier?: string|null,
+     *     AccessRights?: AccessRights|null,
      *     TemplateArn?: string|null,
+     *     CreatedAt?: \Aws\Api\DateTimeResult|null,
      *     UpdatedAt?: \Aws\Api\DateTimeResult|null
      * } $args
      */

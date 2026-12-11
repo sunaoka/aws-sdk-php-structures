@@ -17,6 +17,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'sse-ebs'|'sse-kms'|'none'|null $SseType
  * @property OperatorResponse|null $Operator
  * @property int|null $VolumeInitializationRate
+ * @property VolumePlacementResponse|null $VolumePlacement
  * @property string|null $VolumeArn
  * @property string|null $OwnerId
  * @property MultiAvailabilityZoneVolumeConfiguration|null $MultiAvailabilityZoneConfiguration
@@ -47,6 +48,7 @@ class Volume extends Shape
      *     SseType?: 'sse-ebs'|'sse-kms'|'none'|null,
      *     Operator?: OperatorResponse|null,
      *     VolumeInitializationRate?: int|null,
+     *     VolumePlacement?: VolumePlacementResponse|null,
      *     VolumeArn?: string|null,
      *     OwnerId?: string|null,
      *     MultiAvailabilityZoneConfiguration?: MultiAvailabilityZoneVolumeConfiguration|null,

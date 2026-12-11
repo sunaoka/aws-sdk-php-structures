@@ -19,6 +19,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int|null $VolumeInitializationRate
  * @property string|null $AvailabilityZoneId
  * @property int|null $EbsCardIndex
+ * @property VolumePlacement|null $VolumePlacement
  */
 class EbsBlockDevice extends Shape
 {
@@ -37,7 +38,8 @@ class EbsBlockDevice extends Shape
      *     Encrypted?: bool|null,
      *     VolumeInitializationRate?: int|null,
      *     AvailabilityZoneId?: string|null,
-     *     EbsCardIndex?: int|null
+     *     EbsCardIndex?: int|null,
+     *     VolumePlacement?: VolumePlacement|null
      * } $args
      */
     public function __construct(array $args = [])

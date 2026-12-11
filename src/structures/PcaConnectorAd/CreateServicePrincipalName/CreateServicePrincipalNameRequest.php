@@ -5,17 +5,17 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\CreateServicePrincipalName;
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property string|null $ClientToken
- * @property string $ConnectorArn
  * @property string $DirectoryRegistrationArn
+ * @property string $ConnectorArn
+ * @property string|null $ClientToken
  */
 class CreateServicePrincipalNameRequest extends Request
 {
     /**
      * @param array{
-     *     ClientToken?: string|null,
+     *     DirectoryRegistrationArn: string,
      *     ConnectorArn: string,
-     *     DirectoryRegistrationArn: string
+     *     ClientToken?: string|null
      * } $args
      */
     public function __construct(array $args)

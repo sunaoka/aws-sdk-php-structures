@@ -14,11 +14,14 @@ class OpenSearchServiceClient extends \Aws\OpenSearchService\OpenSearchServiceCl
     use AttachDataSource\AttachDataSourceTrait;
     use AuthorizeVpcEndpointAccess\AuthorizeVpcEndpointAccessTrait;
     use CancelDomainConfigChange\CancelDomainConfigChangeTrait;
+    use CancelIngestionJob\CancelIngestionJobTrait;
     use CancelServiceSoftwareUpdate\CancelServiceSoftwareUpdateTrait;
     use CompareDomainConfiguration\CompareDomainConfigurationTrait;
     use CreateApplication\CreateApplicationTrait;
     use CreateDomain\CreateDomainTrait;
     use CreateIndex\CreateIndexTrait;
+    use CreateIngestionJob\CreateIngestionJobTrait;
+    use CreateIngestionStream\CreateIngestionStreamTrait;
     use CreateOutboundConnection\CreateOutboundConnectionTrait;
     use CreatePackage\CreatePackageTrait;
     use CreateVpcEndpoint\CreateVpcEndpointTrait;
@@ -28,6 +31,7 @@ class OpenSearchServiceClient extends \Aws\OpenSearchService\OpenSearchServiceCl
     use DeleteDomain\DeleteDomainTrait;
     use DeleteInboundConnection\DeleteInboundConnectionTrait;
     use DeleteIndex\DeleteIndexTrait;
+    use DeleteIngestionStream\DeleteIngestionStreamTrait;
     use DeleteOutboundConnection\DeleteOutboundConnectionTrait;
     use DeletePackage\DeletePackageTrait;
     use DeleteVpcEndpoint\DeleteVpcEndpointTrait;
@@ -62,6 +66,8 @@ class OpenSearchServiceClient extends \Aws\OpenSearchService\OpenSearchServiceCl
     use GetDirectQueryDataSource\GetDirectQueryDataSourceTrait;
     use GetDomainMaintenanceStatus\GetDomainMaintenanceStatusTrait;
     use GetIndex\GetIndexTrait;
+    use GetIngestionJob\GetIngestionJobTrait;
+    use GetIngestionStream\GetIngestionStreamTrait;
     use GetMigration\GetMigrationTrait;
     use GetPackageVersionHistory\GetPackageVersionHistoryTrait;
     use GetUpgradeHistory\GetUpgradeHistoryTrait;
@@ -74,6 +80,8 @@ class OpenSearchServiceClient extends \Aws\OpenSearchService\OpenSearchServiceCl
     use ListDomainMaintenances\ListDomainMaintenancesTrait;
     use ListDomainNames\ListDomainNamesTrait;
     use ListDomainsForPackage\ListDomainsForPackageTrait;
+    use ListIngestionJobs\ListIngestionJobsTrait;
+    use ListIngestionStreams\ListIngestionStreamsTrait;
     use ListInsights\ListInsightsTrait;
     use ListInstanceTypeDetails\ListInstanceTypeDetailsTrait;
     use ListMigrations\ListMigrationsTrait;

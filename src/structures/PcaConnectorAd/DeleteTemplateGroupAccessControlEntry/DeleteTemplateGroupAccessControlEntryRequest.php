@@ -5,15 +5,15 @@ namespace Sunaoka\Aws\Structures\PcaConnectorAd\DeleteTemplateGroupAccessControl
 use Sunaoka\Aws\Structures\Request;
 
 /**
- * @property string $GroupSecurityIdentifier
  * @property string $TemplateArn
+ * @property string $GroupSecurityIdentifier
  */
 class DeleteTemplateGroupAccessControlEntryRequest extends Request
 {
     /**
      * @param array{
-     *     GroupSecurityIdentifier: string,
-     *     TemplateArn: string
+     *     TemplateArn: string,
+     *     GroupSecurityIdentifier: string
      * } $args
      */
     public function __construct(array $args)

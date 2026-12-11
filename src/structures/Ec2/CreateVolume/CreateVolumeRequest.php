@@ -18,6 +18,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property bool|null $MultiAttachEnabled
  * @property int|null $Throughput
  * @property string|null $ClientToken
+ * @property Shapes\VolumePlacement|null $VolumePlacement
  * @property int|null $VolumeInitializationRate
  * @property Shapes\OperatorRequest|null $Operator
  * @property Shapes\MultiAvailabilityZoneVolumeConfigurationRequest|null $MultiAvailabilityZoneConfiguration
@@ -41,6 +42,7 @@ class CreateVolumeRequest extends Request
      *     MultiAttachEnabled?: bool|null,
      *     Throughput?: int|null,
      *     ClientToken?: string|null,
+     *     VolumePlacement?: Shapes\VolumePlacement|null,
      *     VolumeInitializationRate?: int|null,
      *     Operator?: Shapes\OperatorRequest|null,
      *     MultiAvailabilityZoneConfiguration?: Shapes\MultiAvailabilityZoneVolumeConfigurationRequest|null,

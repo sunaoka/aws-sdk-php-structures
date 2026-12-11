@@ -17,6 +17,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property 'sse-ebs'|'sse-kms'|'none'|null $SseType
  * @property Shapes\OperatorResponse|null $Operator
  * @property int|null $VolumeInitializationRate
+ * @property Shapes\VolumePlacementResponse|null $VolumePlacement
  * @property string|null $VolumeArn
  * @property string|null $OwnerId
  * @property Shapes\MultiAvailabilityZoneVolumeConfiguration|null $MultiAvailabilityZoneConfiguration
