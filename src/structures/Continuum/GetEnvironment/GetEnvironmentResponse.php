@@ -14,6 +14,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property \Aws\Api\DateTimeResult $createdAt
  * @property \Aws\Api\DateTimeResult $updatedAt
  * @property Shapes\EnvironmentConfigurationDetails $configuration
+ * @property array<string, string>|null $tags
  */
 class GetEnvironmentResponse extends Response
 {

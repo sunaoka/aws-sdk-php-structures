@@ -33,6 +33,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\ServerlessJobConfig|null $ServerlessJobConfig
  * @property Shapes\MlflowConfig|null $MlflowConfig
  * @property Shapes\ModelPackageConfig|null $ModelPackageConfig
+ * @property Shapes\DetailedObservabilityConfig|null $DetailedObservabilityConfig
  */
 class CreateTrainingJobRequest extends Request
 {
@@ -65,7 +66,8 @@ class CreateTrainingJobRequest extends Request
      *     SessionChainingConfig?: Shapes\SessionChainingConfig|null,
      *     ServerlessJobConfig?: Shapes\ServerlessJobConfig|null,
      *     MlflowConfig?: Shapes\MlflowConfig|null,
-     *     ModelPackageConfig?: Shapes\ModelPackageConfig|null
+     *     ModelPackageConfig?: Shapes\ModelPackageConfig|null,
+     *     DetailedObservabilityConfig?: Shapes\DetailedObservabilityConfig|null
      * } $args
      */
     public function __construct(array $args)

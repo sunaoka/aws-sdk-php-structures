@@ -13,6 +13,8 @@ class Resiliencehubv2Client extends \Aws\Resiliencehubv2\Resiliencehubv2Client
     use CreateServiceFunctionResources\CreateServiceFunctionResourcesTrait;
     use CreateSystem\CreateSystemTrait;
     use CreateTest\CreateTestTrait;
+    use CreateTestTemplate\CreateTestTemplateTrait;
+    use CreateTestTemplateVersion\CreateTestTemplateVersionTrait;
     use CreateUserJourney\CreateUserJourneyTrait;
     use DeleteAssertion\DeleteAssertionTrait;
     use DeleteInputSource\DeleteInputSourceTrait;
@@ -23,6 +25,7 @@ class Resiliencehubv2Client extends \Aws\Resiliencehubv2\Resiliencehubv2Client
     use DeleteSystem\DeleteSystemTrait;
     use DeleteTest\DeleteTestTrait;
     use DeleteTestSources\DeleteTestSourcesTrait;
+    use DeleteTestTemplate\DeleteTestTemplateTrait;
     use DeleteUserJourney\DeleteUserJourneyTrait;
     use GetDependencyInsights\GetDependencyInsightsTrait;
     use GetFailureModeFinding\GetFailureModeFindingTrait;
@@ -61,6 +64,7 @@ class Resiliencehubv2Client extends \Aws\Resiliencehubv2\Resiliencehubv2Client
     use ListTestRunSources\ListTestRunSourcesTrait;
     use ListTestRuns\ListTestRunsTrait;
     use ListTestSources\ListTestSourcesTrait;
+    use ListTestTemplateVersions\ListTestTemplateVersionsTrait;
     use ListTestTemplates\ListTestTemplatesTrait;
     use ListTests\ListTestsTrait;
     use ListUserJourneys\ListUserJourneysTrait;
@@ -80,5 +84,6 @@ class Resiliencehubv2Client extends \Aws\Resiliencehubv2\Resiliencehubv2Client
     use UpdateServiceFunction\UpdateServiceFunctionTrait;
     use UpdateSystem\UpdateSystemTrait;
     use UpdateTest\UpdateTestTrait;
+    use UpdateTestTemplate\UpdateTestTemplateTrait;
     use UpdateUserJourney\UpdateUserJourneyTrait;
 }

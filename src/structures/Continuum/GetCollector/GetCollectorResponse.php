@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $kubernetesClusterRoleArn
  * @property \Aws\Api\DateTimeResult $createdAt
  * @property \Aws\Api\DateTimeResult $updatedAt
+ * @property array<string, string>|null $tags
  */
 class GetCollectorResponse extends Response
 {

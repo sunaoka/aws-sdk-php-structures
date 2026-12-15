@@ -22,6 +22,8 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $failureReason
  * @property Shapes\ImageDetails|null $imageDetails
  * @property string|null $uuid
+ * @property 'RESTRICTED'|'VPC'|null $networkingMode
+ * @property Shapes\ConfigurationDetails|null $configuration
  */
 class GetRunTaskResponse extends Response
 {

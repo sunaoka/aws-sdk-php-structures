@@ -6,11 +6,15 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property UpdateCodeConfiguration|null $codeConfiguration
+ * @property PentestConfigurationInput|null $pentestConfiguration
  */
 class UpdateEnvironmentConfiguration extends Shape
 {
     /**
-     * @param array{codeConfiguration?: UpdateCodeConfiguration|null} $args
+     * @param array{
+     *     codeConfiguration?: UpdateCodeConfiguration|null,
+     *     pentestConfiguration?: PentestConfigurationInput|null
+     * } $args
      */
     public function __construct(array $args = [])
     {

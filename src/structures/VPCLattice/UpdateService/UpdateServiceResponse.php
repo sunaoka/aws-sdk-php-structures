@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $certificateArn
  * @property 'NONE'|'AWS_IAM'|null $authType
  * @property int<60, 600>|null $idleTimeoutSeconds
+ * @property int<60, 1800>|null $maxRequestDurationSeconds
  */
 class UpdateServiceResponse extends Response
 {

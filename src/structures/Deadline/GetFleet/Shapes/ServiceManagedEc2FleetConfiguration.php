@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $storageProfileId
  * @property PersistentVolumeConfiguration|null $persistentVolumeConfiguration
  * @property ServiceManagedEc2AutoScalingConfiguration|null $autoScalingConfiguration
+ * @property MultiRegionConfiguration|null $multiRegionConfiguration
  */
 class ServiceManagedEc2FleetConfiguration extends Shape
 {
@@ -21,7 +22,8 @@ class ServiceManagedEc2FleetConfiguration extends Shape
      *     vpcConfiguration?: VpcConfiguration|null,
      *     storageProfileId?: string|null,
      *     persistentVolumeConfiguration?: PersistentVolumeConfiguration|null,
-     *     autoScalingConfiguration?: ServiceManagedEc2AutoScalingConfiguration|null
+     *     autoScalingConfiguration?: ServiceManagedEc2AutoScalingConfiguration|null,
+     *     multiRegionConfiguration?: MultiRegionConfiguration|null
      * } $args
      */
     public function __construct(array $args)

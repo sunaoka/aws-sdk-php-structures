@@ -55,6 +55,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\MlflowDetails|null $MlflowDetails
  * @property Shapes\TrainingProgressInfo|null $ProgressInfo
  * @property string|null $OutputModelPackageArn
+ * @property Shapes\DetailedObservabilityConfig|null $DetailedObservabilityConfig
  */
 class DescribeTrainingJobResponse extends Response
 {

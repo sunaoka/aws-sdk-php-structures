@@ -7,6 +7,7 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string $testId
  * @property string $testTemplateArn
+ * @property string|null $testTemplateVersion
  * @property string $serviceArn
  * @property int $totalTestRuns
  * @property int $successfulTestRuns
@@ -18,6 +19,7 @@ class TestSummary extends Shape
      * @param array{
      *     testId: string,
      *     testTemplateArn: string,
+     *     testTemplateVersion?: string|null,
      *     serviceArn: string,
      *     totalTestRuns: int,
      *     successfulTestRuns: int,

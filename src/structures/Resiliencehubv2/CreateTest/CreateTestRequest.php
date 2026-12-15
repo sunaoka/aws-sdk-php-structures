@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<Shapes\StopCondition>|null $stopConditions
  * @property string|null $roleName
  * @property array<string, list<string>>|null $parameters
+ * @property string|null $testTemplateVersion
  */
 class CreateTestRequest extends Request
 {
@@ -21,7 +22,8 @@ class CreateTestRequest extends Request
      *     loggingConfiguration?: Shapes\LoggingConfiguration|null,
      *     stopConditions?: list<Shapes\StopCondition>|null,
      *     roleName?: string|null,
-     *     parameters?: array<string, list<string>>|null
+     *     parameters?: array<string, list<string>>|null,
+     *     testTemplateVersion?: string|null
      * } $args
      */
     public function __construct(array $args)

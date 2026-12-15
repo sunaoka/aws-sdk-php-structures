@@ -18,6 +18,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property Stats $runtimeInSeconds
  * @property \Aws\Api\DateTimeResult|null $aggregationStartTime
  * @property \Aws\Api\DateTimeResult|null $aggregationEndTime
+ * @property string|null $region
  */
 class Statistics extends Shape
 {
@@ -35,7 +36,8 @@ class Statistics extends Shape
      *     costInUsd: Stats,
      *     runtimeInSeconds: Stats,
      *     aggregationStartTime?: \Aws\Api\DateTimeResult|null,
-     *     aggregationEndTime?: \Aws\Api\DateTimeResult|null
+     *     aggregationEndTime?: \Aws\Api\DateTimeResult|null,
+     *     region?: string|null
      * } $args
      */
     public function __construct(array $args)

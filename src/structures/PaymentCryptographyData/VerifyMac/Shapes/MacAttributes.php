@@ -10,6 +10,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property MacAlgorithmDukpt|null $DukptIso9797Algorithm1
  * @property MacAlgorithmDukpt|null $DukptIso9797Algorithm3
  * @property MacAlgorithmDukpt|null $DukptCmac
+ * @property MacAlgorithmZkaGenerate|null $ZkaGenerate
+ * @property MacAlgorithmZkaVerify|null $ZkaVerify
  */
 class MacAttributes extends Shape
 {
@@ -19,7 +21,9 @@ class MacAttributes extends Shape
      *     EmvMac?: MacAlgorithmEmv|null,
      *     DukptIso9797Algorithm1?: MacAlgorithmDukpt|null,
      *     DukptIso9797Algorithm3?: MacAlgorithmDukpt|null,
-     *     DukptCmac?: MacAlgorithmDukpt|null
+     *     DukptCmac?: MacAlgorithmDukpt|null,
+     *     ZkaGenerate?: MacAlgorithmZkaGenerate|null,
+     *     ZkaVerify?: MacAlgorithmZkaVerify|null
      * } $args
      */
     public function __construct(array $args = [])

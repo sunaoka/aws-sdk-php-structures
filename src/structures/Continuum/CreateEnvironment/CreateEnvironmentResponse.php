@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string $environmentArn
  * @property 'ACTIVE' $status
  * @property \Aws\Api\DateTimeResult $createdAt
+ * @property array<string, string>|null $tags
  */
 class CreateEnvironmentResponse extends Response
 {

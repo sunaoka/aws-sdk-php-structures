@@ -14,12 +14,14 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<ExperimentDetails>|null $experiments
  * @property int|null $eventCount
  * @property array<string, list<string>>|null $parameters
+ * @property int|null $maxDurationInMinutes
  * @property string|null $errorMessage
  * @property 'SUCCESS_CRITERIA_NOT_MET'|'PERMISSION_DENIED'|'INVALID_CONFIGURATION'|'STOP_CONDITION_NOT_OK'|'TARGET_NOT_FOUND'|'QUOTA_EXCEEDED'|'POLICY_NOT_CONFIGURED'|'POLICY_RTO_MISMATCH'|'TIMEOUT'|'INTERNAL_ERROR'|null $reasonCode
  * @property list<StopCondition>|null $stopConditions
  * @property LoggingConfiguration|null $loggingConfiguration
  * @property string|null $roleName
  * @property string $testTemplateArn
+ * @property string|null $testTemplateVersion
  * @property TestRunReportConfiguration|null $reportConfiguration
  * @property TestRunPolicySnapshot|null $policy
  * @property TestRunEffectivePolicyValues|null $effectivePolicyValues
@@ -44,12 +46,14 @@ class TestRun extends Shape
      *     experiments?: list<ExperimentDetails>|null,
      *     eventCount?: int|null,
      *     parameters?: array<string, list<string>>|null,
+     *     maxDurationInMinutes?: int|null,
      *     errorMessage?: string|null,
      *     reasonCode?: 'SUCCESS_CRITERIA_NOT_MET'|'PERMISSION_DENIED'|'INVALID_CONFIGURATION'|'STOP_CONDITION_NOT_OK'|'TARGET_NOT_FOUND'|'QUOTA_EXCEEDED'|'POLICY_NOT_CONFIGURED'|'POLICY_RTO_MISMATCH'|'TIMEOUT'|'INTERNAL_ERROR'|null,
      *     stopConditions?: list<StopCondition>|null,
      *     loggingConfiguration?: LoggingConfiguration|null,
      *     roleName?: string|null,
      *     testTemplateArn: string,
+     *     testTemplateVersion?: string|null,
      *     reportConfiguration?: TestRunReportConfiguration|null,
      *     policy?: TestRunPolicySnapshot|null,
      *     effectivePolicyValues?: TestRunEffectivePolicyValues|null,

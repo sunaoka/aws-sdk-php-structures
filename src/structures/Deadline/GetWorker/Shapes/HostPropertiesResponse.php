@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $hostName
  * @property string|null $ec2InstanceArn
  * @property string|null $ec2InstanceType
+ * @property string|null $region
  */
 class HostPropertiesResponse extends Shape
 {
@@ -17,7 +18,8 @@ class HostPropertiesResponse extends Shape
      *     ipAddresses?: IpAddresses|null,
      *     hostName?: string|null,
      *     ec2InstanceArn?: string|null,
-     *     ec2InstanceType?: string|null
+     *     ec2InstanceType?: string|null,
+     *     region?: string|null
      * } $args
      */
     public function __construct(array $args = [])
