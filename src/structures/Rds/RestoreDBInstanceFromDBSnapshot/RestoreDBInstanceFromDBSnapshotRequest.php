@@ -52,6 +52,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $EngineLifecycleSupport
  * @property list<Shapes\AdditionalStorageVolume>|null $AdditionalStorageVolumes
  * @property list<Shapes\TagSpecification>|null $TagSpecifications
+ * @property string|null $KmsKeyId
  * @property bool|null $ManageMasterUserPassword
  * @property string|null $MasterUserSecretKmsKeyId
  */
@@ -106,6 +107,7 @@ class RestoreDBInstanceFromDBSnapshotRequest extends Request
      *     EngineLifecycleSupport?: string|null,
      *     AdditionalStorageVolumes?: list<Shapes\AdditionalStorageVolume>|null,
      *     TagSpecifications?: list<Shapes\TagSpecification>|null,
+     *     KmsKeyId?: string|null,
      *     ManageMasterUserPassword?: bool|null,
      *     MasterUserSecretKmsKeyId?: string|null
      * } $args

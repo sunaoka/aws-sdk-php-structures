@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property array<string, string>|null $customParameters
  * @property 'CLIENT_CREDENTIALS'|'AUTHORIZATION_CODE'|'TOKEN_EXCHANGE'|null $grantType
  * @property string|null $defaultReturnUrl
+ * @property bool|null $enableScopeDiscovery
  */
 class OAuthCredentialProvider extends Shape
 {
@@ -19,7 +20,8 @@ class OAuthCredentialProvider extends Shape
      *     scopes: list<string>,
      *     customParameters?: array<string, string>|null,
      *     grantType?: 'CLIENT_CREDENTIALS'|'AUTHORIZATION_CODE'|'TOKEN_EXCHANGE'|null,
-     *     defaultReturnUrl?: string|null
+     *     defaultReturnUrl?: string|null,
+     *     enableScopeDiscovery?: bool|null
      * } $args
      */
     public function __construct(array $args)

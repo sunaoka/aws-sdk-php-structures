@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $serviceId
  * @property ServiceConfiguration $configuration
  * @property array<'RELEASE_READINESS_REVIEW'|'RELEASE_READINESS_REVIEW_AUTOMATED_TESTING'|'CODE_CHANGE_RISK_ANALYSIS'|'CODE_CHANGE_RISK_ANALYSIS_AUTOMATED_TESTING', CapabilityConfiguration>|null $capabilities
+ * @property NotificationPolicy|null $notificationPolicy
  */
 class Association extends Shape
 {
@@ -25,7 +26,8 @@ class Association extends Shape
      *     associationId: string,
      *     serviceId: string,
      *     configuration: ServiceConfiguration,
-     *     capabilities?: array<'RELEASE_READINESS_REVIEW'|'RELEASE_READINESS_REVIEW_AUTOMATED_TESTING'|'CODE_CHANGE_RISK_ANALYSIS'|'CODE_CHANGE_RISK_ANALYSIS_AUTOMATED_TESTING', CapabilityConfiguration>|null
+     *     capabilities?: array<'RELEASE_READINESS_REVIEW'|'RELEASE_READINESS_REVIEW_AUTOMATED_TESTING'|'CODE_CHANGE_RISK_ANALYSIS'|'CODE_CHANGE_RISK_ANALYSIS_AUTOMATED_TESTING', CapabilityConfiguration>|null,
+     *     notificationPolicy?: NotificationPolicy|null
      * } $args
      */
     public function __construct(array $args)

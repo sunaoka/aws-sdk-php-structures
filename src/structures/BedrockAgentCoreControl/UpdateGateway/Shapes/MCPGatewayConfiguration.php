@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property SessionConfiguration|null $sessionConfiguration
  * @property StreamingConfiguration|null $streamingConfiguration
  * @property bool|null $disableMcpListToolsPagination
+ * @property 'FAIL_FAST'|'SKIP_FAILED'|null $listingFailureMode
  */
 class MCPGatewayConfiguration extends Shape
 {
@@ -21,7 +22,8 @@ class MCPGatewayConfiguration extends Shape
      *     searchType?: 'SEMANTIC'|null,
      *     sessionConfiguration?: SessionConfiguration|null,
      *     streamingConfiguration?: StreamingConfiguration|null,
-     *     disableMcpListToolsPagination?: bool|null
+     *     disableMcpListToolsPagination?: bool|null,
+     *     listingFailureMode?: 'FAIL_FAST'|'SKIP_FAILED'|null
      * } $args
      */
     public function __construct(array $args = [])

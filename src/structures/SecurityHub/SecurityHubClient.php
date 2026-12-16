@@ -129,5 +129,6 @@ class SecurityHubClient extends \Aws\SecurityHub\SecurityHubClient
     use UpdateOrganizationConfiguration\UpdateOrganizationConfigurationTrait;
     use UpdateSecurityControl\UpdateSecurityControlTrait;
     use UpdateSecurityHubConfiguration\UpdateSecurityHubConfigurationTrait;
+    use UpdateSecurityHubV2\UpdateSecurityHubV2Trait;
     use UpdateStandardsControl\UpdateStandardsControlTrait;
 }

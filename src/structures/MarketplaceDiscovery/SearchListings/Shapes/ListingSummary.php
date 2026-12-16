@@ -22,6 +22,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property CaseStudiesSummary|null $caseStudiesSummary
  * @property UseCaseSummary|null $useCaseSummary
  * @property list<SellerEngagement>|null $sellerEngagements
+ * @property list<PaymentProtocol>|null $paymentProtocols
  */
 class ListingSummary extends Shape
 {
@@ -43,7 +44,8 @@ class ListingSummary extends Shape
      *     trustCenterSummary?: TrustCenterSummary|null,
      *     caseStudiesSummary?: CaseStudiesSummary|null,
      *     useCaseSummary?: UseCaseSummary|null,
-     *     sellerEngagements?: list<SellerEngagement>|null
+     *     sellerEngagements?: list<SellerEngagement>|null,
+     *     paymentProtocols?: list<PaymentProtocol>|null
      * } $args
      */
     public function __construct(array $args)

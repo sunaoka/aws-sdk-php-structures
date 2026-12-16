@@ -24,8 +24,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $AppstreamAgentVersion
  * @property list<AccessEndpoint>|null $AccessEndpoints
  * @property VolumeConfig|null $RootVolumeConfig
- * @property 'TRUE'|'FALSE'|null $LatestAppstreamAgentVersion
  * @property bool|null $DisableIMDSV1
+ * @property 'TRUE'|'FALSE'|null $LatestAppstreamAgentVersion
  * @property ImageBuilderAgentAccessConfig|null $AgentAccessConfig
  */
 class ImageBuilder extends Shape
@@ -51,8 +51,8 @@ class ImageBuilder extends Shape
      *     AppstreamAgentVersion?: string|null,
      *     AccessEndpoints?: list<AccessEndpoint>|null,
      *     RootVolumeConfig?: VolumeConfig|null,
-     *     LatestAppstreamAgentVersion?: 'TRUE'|'FALSE'|null,
      *     DisableIMDSV1?: bool|null,
+     *     LatestAppstreamAgentVersion?: 'TRUE'|'FALSE'|null,
      *     AgentAccessConfig?: ImageBuilderAgentAccessConfig|null
      * } $args
      */

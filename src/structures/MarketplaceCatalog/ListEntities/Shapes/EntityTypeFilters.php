@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property SaaSProductFilters|null $SaaSProductFilters
  * @property AmiProductFilters|null $AmiProductFilters
  * @property OfferFilters|null $OfferFilters
+ * @property PrincipalOfferFilters|null $PrincipalOfferFilters
  * @property ContainerProductFilters|null $ContainerProductFilters
  * @property ResaleAuthorizationFilters|null $ResaleAuthorizationFilters
  * @property MachineLearningProductFilters|null $MachineLearningProductFilters
@@ -24,6 +25,7 @@ class EntityTypeFilters extends Shape
      *     SaaSProductFilters?: SaaSProductFilters|null,
      *     AmiProductFilters?: AmiProductFilters|null,
      *     OfferFilters?: OfferFilters|null,
+     *     PrincipalOfferFilters?: PrincipalOfferFilters|null,
      *     ContainerProductFilters?: ContainerProductFilters|null,
      *     ResaleAuthorizationFilters?: ResaleAuthorizationFilters|null,
      *     MachineLearningProductFilters?: MachineLearningProductFilters|null,

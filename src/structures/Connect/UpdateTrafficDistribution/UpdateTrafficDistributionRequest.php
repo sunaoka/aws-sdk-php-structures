@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\TelephonyConfig|null $TelephonyConfig
  * @property Shapes\SignInConfig|null $SignInConfig
  * @property Shapes\AgentConfig|null $AgentConfig
+ * @property Shapes\ChannelsConfig|null $ChannelsConfig
  */
 class UpdateTrafficDistributionRequest extends Request
 {
@@ -17,7 +18,8 @@ class UpdateTrafficDistributionRequest extends Request
      *     Id: string,
      *     TelephonyConfig?: Shapes\TelephonyConfig|null,
      *     SignInConfig?: Shapes\SignInConfig|null,
-     *     AgentConfig?: Shapes\AgentConfig|null
+     *     AgentConfig?: Shapes\AgentConfig|null,
+     *     ChannelsConfig?: Shapes\ChannelsConfig|null
      * } $args
      */
     public function __construct(array $args)

@@ -23,6 +23,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property WebAuthnRedirection|null $WebAuthnRedirection
  * @property AgentAccessConfig|null $AgentAccessConfig
  * @property 'FORCE_REAUTHENTICATION'|'REUSE_CREDENTIALS'|null $StorageConnectorAuthentication
+ * @property NetworkOptimizerConfiguration|null $NetworkOptimizerConfiguration
  */
 class Stack extends Shape
 {
@@ -45,7 +46,8 @@ class Stack extends Shape
      *     ContentRedirection?: ContentRedirection|null,
      *     WebAuthnRedirection?: WebAuthnRedirection|null,
      *     AgentAccessConfig?: AgentAccessConfig|null,
-     *     StorageConnectorAuthentication?: 'FORCE_REAUTHENTICATION'|'REUSE_CREDENTIALS'|null
+     *     StorageConnectorAuthentication?: 'FORCE_REAUTHENTICATION'|'REUSE_CREDENTIALS'|null,
+     *     NetworkOptimizerConfiguration?: NetworkOptimizerConfiguration|null
      * } $args
      */
     public function __construct(array $args)

@@ -21,14 +21,15 @@ use Sunaoka\Aws\Structures\Shape;
  * @property \Aws\Api\DateTimeResult|null $PublicBaseImageReleasedDate
  * @property string|null $AppstreamAgentVersion
  * @property ImagePermissions|null $ImagePermissions
+ * @property VolumeConfig|null $RootVolumeConfig
  * @property list<ResourceError>|null $ImageErrors
  * @property 'TRUE'|'FALSE'|null $LatestAppstreamAgentVersion
  * @property list<string>|null $SupportedInstanceFamilies
  * @property 'ENABLED'|'DISABLED'|null $DynamicAppProvidersEnabled
  * @property 'TRUE'|'FALSE'|null $ImageSharedWithOthers
- * @property bool|null $ManagedSoftwareIncluded
  * @property 'CUSTOM'|'NATIVE'|'BYOL'|null $ImageType
  * @property ImageSoftwareMetadata|null $ImageSoftwareMetadata
+ * @property bool|null $ManagedSoftwareIncluded
  */
 class Image extends Shape
 {
@@ -50,14 +51,15 @@ class Image extends Shape
      *     PublicBaseImageReleasedDate?: \Aws\Api\DateTimeResult|null,
      *     AppstreamAgentVersion?: string|null,
      *     ImagePermissions?: ImagePermissions|null,
+     *     RootVolumeConfig?: VolumeConfig|null,
      *     ImageErrors?: list<ResourceError>|null,
      *     LatestAppstreamAgentVersion?: 'TRUE'|'FALSE'|null,
      *     SupportedInstanceFamilies?: list<string>|null,
      *     DynamicAppProvidersEnabled?: 'ENABLED'|'DISABLED'|null,
      *     ImageSharedWithOthers?: 'TRUE'|'FALSE'|null,
-     *     ManagedSoftwareIncluded?: bool|null,
      *     ImageType?: 'CUSTOM'|'NATIVE'|'BYOL'|null,
-     *     ImageSoftwareMetadata?: ImageSoftwareMetadata|null
+     *     ImageSoftwareMetadata?: ImageSoftwareMetadata|null,
+     *     ManagedSoftwareIncluded?: bool|null
      * } $args
      */
     public function __construct(array $args)

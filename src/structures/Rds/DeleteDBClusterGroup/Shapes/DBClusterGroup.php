@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $DBClusterGroupIdentifier
  * @property string|null $DBClusterGroupResourceId
  * @property string|null $DBClusterGroupArn
- * @property 'creating'|'available'|'deleting'|'modifying'|'incompatible-restore'|null $Status
+ * @property 'creating'|'available'|'deleting'|'modifying'|'incompatible-restore'|'upgrading'|null $Status
  * @property string|null $Engine
  * @property string|null $MinEngineVersion
  * @property string|null $MaxEngineVersion
@@ -34,7 +34,7 @@ class DBClusterGroup extends Shape
      *     DBClusterGroupIdentifier?: string|null,
      *     DBClusterGroupResourceId?: string|null,
      *     DBClusterGroupArn?: string|null,
-     *     Status?: 'creating'|'available'|'deleting'|'modifying'|'incompatible-restore'|null,
+     *     Status?: 'creating'|'available'|'deleting'|'modifying'|'incompatible-restore'|'upgrading'|null,
      *     Engine?: string|null,
      *     MinEngineVersion?: string|null,
      *     MaxEngineVersion?: string|null,

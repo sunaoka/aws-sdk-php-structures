@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property SaaSProductSort|null $SaaSProductSort
  * @property AmiProductSort|null $AmiProductSort
  * @property OfferSort|null $OfferSort
+ * @property PrincipalOfferSort|null $PrincipalOfferSort
  * @property ContainerProductSort|null $ContainerProductSort
  * @property ResaleAuthorizationSort|null $ResaleAuthorizationSort
  * @property MachineLearningProductSort|null $MachineLearningProductSort
@@ -24,6 +25,7 @@ class EntityTypeSort extends Shape
      *     SaaSProductSort?: SaaSProductSort|null,
      *     AmiProductSort?: AmiProductSort|null,
      *     OfferSort?: OfferSort|null,
+     *     PrincipalOfferSort?: PrincipalOfferSort|null,
      *     ContainerProductSort?: ContainerProductSort|null,
      *     ResaleAuthorizationSort?: ResaleAuthorizationSort|null,
      *     MachineLearningProductSort?: MachineLearningProductSort|null,

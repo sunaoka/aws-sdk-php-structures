@@ -18,6 +18,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property ValidityTerm|null $validityTerm
  * @property VariablePaymentTerm|null $variablePaymentTerm
  * @property NetPaymentTerm|null $netPaymentTerm
+ * @property CommitmentTerm|null $commitmentTerm
  */
 class OfferTerm extends Shape
 {
@@ -35,7 +36,8 @@ class OfferTerm extends Shape
      *     usageBasedPricingTerm?: UsageBasedPricingTerm|null,
      *     validityTerm?: ValidityTerm|null,
      *     variablePaymentTerm?: VariablePaymentTerm|null,
-     *     netPaymentTerm?: NetPaymentTerm|null
+     *     netPaymentTerm?: NetPaymentTerm|null,
+     *     commitmentTerm?: CommitmentTerm|null
      * } $args
      */
     public function __construct(array $args = [])

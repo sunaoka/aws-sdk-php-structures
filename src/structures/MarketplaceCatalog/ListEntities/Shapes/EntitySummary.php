@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property DataProductSummary|null $DataProductSummary
  * @property SaaSProductSummary|null $SaaSProductSummary
  * @property OfferSummary|null $OfferSummary
+ * @property PrincipalOfferSummary|null $PrincipalOfferSummary
  * @property ResaleAuthorizationSummary|null $ResaleAuthorizationSummary
  * @property MachineLearningProductSummary|null $MachineLearningProductSummary
  * @property OfferSetSummary|null $OfferSetSummary
@@ -37,6 +38,7 @@ class EntitySummary extends Shape
      *     DataProductSummary?: DataProductSummary|null,
      *     SaaSProductSummary?: SaaSProductSummary|null,
      *     OfferSummary?: OfferSummary|null,
+     *     PrincipalOfferSummary?: PrincipalOfferSummary|null,
      *     ResaleAuthorizationSummary?: ResaleAuthorizationSummary|null,
      *     MachineLearningProductSummary?: MachineLearningProductSummary|null,
      *     OfferSetSummary?: OfferSetSummary|null,

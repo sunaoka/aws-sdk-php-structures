@@ -21,6 +21,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\WebAuthnRedirection|null $WebAuthnRedirection
  * @property Shapes\AgentAccessConfig|null $AgentAccessConfig
  * @property 'FORCE_REAUTHENTICATION'|'REUSE_CREDENTIALS'|null $StorageConnectorAuthentication
+ * @property Shapes\NetworkOptimizerConfiguration|null $NetworkOptimizerConfiguration
  */
 class CreateStackRequest extends Request
 {
@@ -41,7 +42,8 @@ class CreateStackRequest extends Request
      *     ContentRedirection?: Shapes\ContentRedirection|null,
      *     WebAuthnRedirection?: Shapes\WebAuthnRedirection|null,
      *     AgentAccessConfig?: Shapes\AgentAccessConfig|null,
-     *     StorageConnectorAuthentication?: 'FORCE_REAUTHENTICATION'|'REUSE_CREDENTIALS'|null
+     *     StorageConnectorAuthentication?: 'FORCE_REAUTHENTICATION'|'REUSE_CREDENTIALS'|null,
+     *     NetworkOptimizerConfiguration?: Shapes\NetworkOptimizerConfiguration|null
      * } $args
      */
     public function __construct(array $args)
