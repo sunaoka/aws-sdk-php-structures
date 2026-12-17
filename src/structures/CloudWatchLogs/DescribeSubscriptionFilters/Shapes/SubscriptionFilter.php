@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int<0, max>|null $creationTime
  * @property string|null $fieldSelectionCriteria
  * @property list<string>|null $emitSystemFields
+ * @property OtlpDestinationConfiguration|null $otlpDestination
  */
 class SubscriptionFilter extends Shape
 {
@@ -29,7 +30,8 @@ class SubscriptionFilter extends Shape
      *     applyOnTransformedLogs?: bool|null,
      *     creationTime?: int<0, max>|null,
      *     fieldSelectionCriteria?: string|null,
-     *     emitSystemFields?: list<string>|null
+     *     emitSystemFields?: list<string>|null,
+     *     otlpDestination?: OtlpDestinationConfiguration|null
      * } $args
      */
     public function __construct(array $args = [])

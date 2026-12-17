@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<Shapes\TopicPreference>|null $TopicPreferences
  * @property bool|null $UnsubscribeAll
  * @property string|null $AttributesData
+ * @property 'INHERIT'|'OPT_OUT'|null $DefaultSubscriptionStatus
  */
 class UpdateContactRequest extends Request
 {
@@ -19,7 +20,8 @@ class UpdateContactRequest extends Request
      *     EmailAddress: string,
      *     TopicPreferences?: list<Shapes\TopicPreference>|null,
      *     UnsubscribeAll?: bool|null,
-     *     AttributesData?: string|null
+     *     AttributesData?: string|null,
+     *     DefaultSubscriptionStatus?: 'INHERIT'|'OPT_OUT'|null
      * } $args
      */
     public function __construct(array $args)

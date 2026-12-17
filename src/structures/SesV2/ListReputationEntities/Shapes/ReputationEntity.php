@@ -11,7 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property StatusRecord|null $CustomerManagedStatus
  * @property StatusRecord|null $AwsSesManagedStatus
  * @property 'ENABLED'|'REINSTATED'|'DISABLED'|null $SendingStatusAggregate
- * @property 'LOW'|'HIGH'|null $ReputationImpact
+ * @property 'LOW'|'HIGH'|'NONE'|'MEDIUM'|'CRITICAL'|null $ReputationImpact
  */
 class ReputationEntity extends Shape
 {
@@ -23,7 +23,7 @@ class ReputationEntity extends Shape
      *     CustomerManagedStatus?: StatusRecord|null,
      *     AwsSesManagedStatus?: StatusRecord|null,
      *     SendingStatusAggregate?: 'ENABLED'|'REINSTATED'|'DISABLED'|null,
-     *     ReputationImpact?: 'LOW'|'HIGH'|null
+     *     ReputationImpact?: 'LOW'|'HIGH'|'NONE'|'MEDIUM'|'CRITICAL'|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -7,13 +7,15 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property 'OPT_IN'|'OPT_OUT'|null $FilteredStatus
  * @property TopicFilter|null $TopicFilter
+ * @property ContactAttributeFilter|null $AttributeFilter
  */
 class ListContactsFilter extends Shape
 {
     /**
      * @param array{
      *     FilteredStatus?: 'OPT_IN'|'OPT_OUT'|null,
-     *     TopicFilter?: TopicFilter|null
+     *     TopicFilter?: TopicFilter|null,
+     *     AttributeFilter?: ContactAttributeFilter|null
      * } $args
      */
     public function __construct(array $args = [])

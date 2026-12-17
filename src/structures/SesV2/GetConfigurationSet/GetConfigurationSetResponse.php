@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\VdmOptions|null $VdmOptions
  * @property Shapes\ArchivingOptions|null $ArchivingOptions
  * @property Shapes\MessageSecurityOptions|null $MessageSecurityOptions
+ * @property Shapes\ContactListOptions|null $ContactListOptions
  */
 class GetConfigurationSetResponse extends Response
 {

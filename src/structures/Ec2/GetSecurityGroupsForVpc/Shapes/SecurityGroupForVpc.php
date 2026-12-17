@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $GroupId
  * @property list<Tag>|null $Tags
  * @property string|null $PrimaryVpcId
+ * @property int|null $MaxRules
  */
 class SecurityGroupForVpc extends Shape
 {
@@ -21,7 +22,8 @@ class SecurityGroupForVpc extends Shape
      *     OwnerId?: string|null,
      *     GroupId?: string|null,
      *     Tags?: list<Tag>|null,
-     *     PrimaryVpcId?: string|null
+     *     PrimaryVpcId?: string|null,
+     *     MaxRules?: int|null
      * } $args
      */
     public function __construct(array $args = [])

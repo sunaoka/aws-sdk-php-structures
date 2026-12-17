@@ -10,6 +10,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<Tag>|null $Tags
  * @property string|null $VpcId
  * @property string|null $SecurityGroupArn
+ * @property int|null $MaxRules
+ * @property MaxRulesUpdate|null $MaxRulesUpdate
  * @property string|null $OwnerId
  * @property string|null $GroupName
  * @property string|null $Description
@@ -24,6 +26,8 @@ class SecurityGroup extends Shape
      *     Tags?: list<Tag>|null,
      *     VpcId?: string|null,
      *     SecurityGroupArn?: string|null,
+     *     MaxRules?: int|null,
+     *     MaxRulesUpdate?: MaxRulesUpdate|null,
      *     OwnerId?: string|null,
      *     GroupName?: string|null,
      *     Description?: string|null,

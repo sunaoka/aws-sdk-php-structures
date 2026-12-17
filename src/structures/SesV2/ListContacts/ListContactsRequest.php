@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\ListContactsFilter|null $Filter
  * @property int|null $PageSize
  * @property string|null $NextToken
+ * @property list<string>|null $AttributesToGet
  */
 class ListContactsRequest extends Request
 {
@@ -17,7 +18,8 @@ class ListContactsRequest extends Request
      *     ContactListName: string,
      *     Filter?: Shapes\ListContactsFilter|null,
      *     PageSize?: int|null,
-     *     NextToken?: string|null
+     *     NextToken?: string|null,
+     *     AttributesToGet?: list<string>|null
      * } $args
      */
     public function __construct(array $args)

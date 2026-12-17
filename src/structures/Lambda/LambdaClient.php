@@ -6,6 +6,7 @@ class LambdaClient extends \Aws\Lambda\LambdaClient
 {
     use AddLayerVersionPermission\AddLayerVersionPermissionTrait;
     use AddPermission\AddPermissionTrait;
+    use CancelDurableExecutionJob\CancelDurableExecutionJobTrait;
     use CheckpointDurableExecution\CheckpointDurableExecutionTrait;
     use CreateAlias\CreateAliasTrait;
     use CreateCapacityProvider\CreateCapacityProviderTrait;
@@ -34,6 +35,7 @@ class LambdaClient extends \Aws\Lambda\LambdaClient
     use GetCodeSigningConfig\GetCodeSigningConfigTrait;
     use GetDurableExecution\GetDurableExecutionTrait;
     use GetDurableExecutionHistory\GetDurableExecutionHistoryTrait;
+    use GetDurableExecutionJob\GetDurableExecutionJobTrait;
     use GetDurableExecutionState\GetDurableExecutionStateTrait;
     use GetEventSourceMapping\GetEventSourceMappingTrait;
     use GetFunction\GetFunctionTrait;
@@ -57,6 +59,7 @@ class LambdaClient extends \Aws\Lambda\LambdaClient
     use ListAliases\ListAliasesTrait;
     use ListCapacityProviders\ListCapacityProvidersTrait;
     use ListCodeSigningConfigs\ListCodeSigningConfigsTrait;
+    use ListDurableExecutionJobs\ListDurableExecutionJobsTrait;
     use ListDurableExecutionsByFunction\ListDurableExecutionsByFunctionTrait;
     use ListEventSourceMappings\ListEventSourceMappingsTrait;
     use ListFunctionEventInvokeConfigs\ListFunctionEventInvokeConfigsTrait;
@@ -87,6 +90,7 @@ class LambdaClient extends \Aws\Lambda\LambdaClient
     use SendDurableExecutionCallbackHeartbeat\SendDurableExecutionCallbackHeartbeatTrait;
     use SendDurableExecutionCallbackSuccess\SendDurableExecutionCallbackSuccessTrait;
     use StopDurableExecution\StopDurableExecutionTrait;
+    use StopDurableExecutionsByFunction\StopDurableExecutionsByFunctionTrait;
     use TagResource\TagResourceTrait;
     use UntagResource\UntagResourceTrait;
     use UpdateAlias\UpdateAliasTrait;

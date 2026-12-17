@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property list<Shapes\Topic>|null $Topics
  * @property string|null $Description
  * @property list<Shapes\Tag>|null $Tags
+ * @property array<string, 'STRING'|'NUMBER'|'BOOLEAN'|'DATE'>|null $AttributesSchema
  */
 class CreateContactListRequest extends Request
 {
@@ -17,7 +18,8 @@ class CreateContactListRequest extends Request
      *     ContactListName: string,
      *     Topics?: list<Shapes\Topic>|null,
      *     Description?: string|null,
-     *     Tags?: list<Shapes\Tag>|null
+     *     Tags?: list<Shapes\Tag>|null,
+     *     AttributesSchema?: array<string, 'STRING'|'NUMBER'|'BOOLEAN'|'DATE'>|null
      * } $args
      */
     public function __construct(array $args)

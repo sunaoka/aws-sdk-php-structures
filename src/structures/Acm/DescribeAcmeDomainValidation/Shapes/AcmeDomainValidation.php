@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $AcmeDomainValidationArn
  * @property string|null $AcmeEndpointArn
  * @property string|null $DomainName
- * @property 'DNS_PREVALIDATION'|null $PrevalidationType
+ * @property 'DNS_PREVALIDATION'|'DNS'|null $PrevalidationType
  * @property PrevalidationDetails|null $PrevalidationDetails
  * @property 'VALIDATING'|'VALID'|'INVALID'|'DELETING'|null $Status
  * @property FailureDetails|null $FailureDetails
@@ -22,7 +22,7 @@ class AcmeDomainValidation extends Shape
      *     AcmeDomainValidationArn?: string|null,
      *     AcmeEndpointArn?: string|null,
      *     DomainName?: string|null,
-     *     PrevalidationType?: 'DNS_PREVALIDATION'|null,
+     *     PrevalidationType?: 'DNS_PREVALIDATION'|'DNS'|null,
      *     PrevalidationDetails?: PrevalidationDetails|null,
      *     Status?: 'VALIDATING'|'VALID'|'INVALID'|'DELETING'|null,
      *     FailureDetails?: FailureDetails|null,

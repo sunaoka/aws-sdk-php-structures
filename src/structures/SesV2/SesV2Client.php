@@ -14,6 +14,7 @@ class SesV2Client extends \Aws\SesV2\SesV2Client
     use CreateCustomVerificationEmailTemplate\CreateCustomVerificationEmailTemplateTrait;
     use CreateDedicatedIpPool\CreateDedicatedIpPoolTrait;
     use CreateDeliverabilityTestReport\CreateDeliverabilityTestReportTrait;
+    use CreateDnsSetupUrl\CreateDnsSetupUrlTrait;
     use CreateEmailIdentity\CreateEmailIdentityTrait;
     use CreateEmailIdentityPolicy\CreateEmailIdentityPolicyTrait;
     use CreateEmailTemplate\CreateEmailTemplateTrait;
@@ -55,9 +56,11 @@ class SesV2Client extends \Aws\SesV2\SesV2Client
     use GetEmailIdentityPolicies\GetEmailIdentityPoliciesTrait;
     use GetEmailTemplate\GetEmailTemplateTrait;
     use GetExportJob\GetExportJobTrait;
+    use GetHealth\GetHealthTrait;
     use GetImportJob\GetImportJobTrait;
     use GetMessageInsights\GetMessageInsightsTrait;
     use GetMultiRegionEndpoint\GetMultiRegionEndpointTrait;
+    use GetRecommendation\GetRecommendationTrait;
     use GetReputationEntity\GetReputationEntityTrait;
     use GetSuppressedDestination\GetSuppressedDestinationTrait;
     use GetTenant\GetTenantTrait;
@@ -74,6 +77,7 @@ class SesV2Client extends \Aws\SesV2\SesV2Client
     use ListExportJobs\ListExportJobsTrait;
     use ListImportJobs\ListImportJobsTrait;
     use ListMultiRegionEndpoints\ListMultiRegionEndpointsTrait;
+    use ListRecommendationEvents\ListRecommendationEventsTrait;
     use ListRecommendations\ListRecommendationsTrait;
     use ListReputationEntities\ListReputationEntitiesTrait;
     use ListResourceTenants\ListResourceTenantsTrait;
@@ -119,6 +123,7 @@ class SesV2Client extends \Aws\SesV2\SesV2Client
     use UpdateCustomVerificationEmailTemplate\UpdateCustomVerificationEmailTemplateTrait;
     use UpdateEmailIdentityPolicy\UpdateEmailIdentityPolicyTrait;
     use UpdateEmailTemplate\UpdateEmailTemplateTrait;
+    use UpdateRecommendation\UpdateRecommendationTrait;
     use UpdateReputationEntityCustomerManagedStatus\UpdateReputationEntityCustomerManagedStatusTrait;
     use UpdateReputationEntityPolicy\UpdateReputationEntityPolicyTrait;
 }

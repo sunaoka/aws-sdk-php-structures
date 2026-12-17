@@ -7,13 +7,15 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string $ContactListName
  * @property 'DELETE'|'PUT' $ContactListImportAction
+ * @property EmailAddressValidation|null $EmailAddressValidation
  */
 class ContactListDestination extends Shape
 {
     /**
      * @param array{
      *     ContactListName: string,
-     *     ContactListImportAction: 'DELETE'|'PUT'
+     *     ContactListImportAction: 'DELETE'|'PUT',
+     *     EmailAddressValidation?: EmailAddressValidation|null
      * } $args
      */
     public function __construct(array $args)

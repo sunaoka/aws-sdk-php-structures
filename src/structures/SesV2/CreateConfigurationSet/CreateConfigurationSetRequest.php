@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\VdmOptions|null $VdmOptions
  * @property Shapes\ArchivingOptions|null $ArchivingOptions
  * @property Shapes\MessageSecurityOptions|null $MessageSecurityOptions
+ * @property Shapes\ContactListOptions|null $ContactListOptions
  */
 class CreateConfigurationSetRequest extends Request
 {
@@ -29,7 +30,8 @@ class CreateConfigurationSetRequest extends Request
      *     SuppressionOptions?: Shapes\SuppressionOptions|null,
      *     VdmOptions?: Shapes\VdmOptions|null,
      *     ArchivingOptions?: Shapes\ArchivingOptions|null,
-     *     MessageSecurityOptions?: Shapes\MessageSecurityOptions|null
+     *     MessageSecurityOptions?: Shapes\MessageSecurityOptions|null,
+     *     ContactListOptions?: Shapes\ContactListOptions|null
      * } $args
      */
     public function __construct(array $args)

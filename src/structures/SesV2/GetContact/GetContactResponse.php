@@ -13,6 +13,8 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $AttributesData
  * @property \Aws\Api\DateTimeResult|null $CreatedTimestamp
  * @property \Aws\Api\DateTimeResult|null $LastUpdatedTimestamp
+ * @property \Aws\Api\DateTimeResult|null $ContactExpiryTime
+ * @property 'INHERIT'|'OPT_OUT'|null $DefaultSubscriptionStatus
  */
 class GetContactResponse extends Response
 {

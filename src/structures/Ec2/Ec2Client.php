@@ -747,6 +747,7 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use ModifyPublicIpDnsNameOptions\ModifyPublicIpDnsNameOptionsTrait;
     use ModifyReservedInstances\ModifyReservedInstancesTrait;
     use ModifyRouteServer\ModifyRouteServerTrait;
+    use ModifySecurityGroupAttribute\ModifySecurityGroupAttributeTrait;
     use ModifySecurityGroupRules\ModifySecurityGroupRulesTrait;
     use ModifySnapshotAttribute\ModifySnapshotAttributeTrait;
     use ModifySnapshotTier\ModifySnapshotTierTrait;
@@ -835,6 +836,7 @@ class Ec2Client extends \Aws\Ec2\Ec2Client
     use ResetImageAttribute\ResetImageAttributeTrait;
     use ResetInstanceAttribute\ResetInstanceAttributeTrait;
     use ResetNetworkInterfaceAttribute\ResetNetworkInterfaceAttributeTrait;
+    use ResetSecurityGroupAttribute\ResetSecurityGroupAttributeTrait;
     use ResetSnapshotAttribute\ResetSnapshotAttributeTrait;
     use RestoreAddressToClassic\RestoreAddressToClassicTrait;
     use RestoreImageFromRecycleBin\RestoreImageFromRecycleBinTrait;

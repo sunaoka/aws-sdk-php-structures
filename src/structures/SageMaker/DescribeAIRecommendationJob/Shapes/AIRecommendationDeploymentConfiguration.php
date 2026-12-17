@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int|null $CopyCountPerInstance
  * @property array<string, string>|null $EnvironmentVariables
  * @property int<1, max>|null $MinCpuMemoryRequiredInMb
+ * @property AIRecommendationRoutingConfig|null $RoutingConfig
  */
 class AIRecommendationDeploymentConfiguration extends Shape
 {
@@ -23,7 +24,8 @@ class AIRecommendationDeploymentConfiguration extends Shape
      *     InstanceCount?: int|null,
      *     CopyCountPerInstance?: int|null,
      *     EnvironmentVariables?: array<string, string>|null,
-     *     MinCpuMemoryRequiredInMb?: int<1, max>|null
+     *     MinCpuMemoryRequiredInMb?: int<1, max>|null,
+     *     RoutingConfig?: AIRecommendationRoutingConfig|null
      * } $args
      */
     public function __construct(array $args = [])
