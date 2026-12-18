@@ -8,6 +8,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $name
  * @property 'CaseField' $type
  * @property string|null $fieldId
+ * @property string|null $fieldName
  * @property list<FieldValueUnion>|null $targetFieldValues
  * @property int<1, 1051200> $targetSlaMinutes
  */
@@ -18,6 +19,7 @@ class SlaInputConfiguration extends Shape
      *     name: string,
      *     type: 'CaseField',
      *     fieldId?: string|null,
+     *     fieldName?: string|null,
      *     targetFieldValues?: list<FieldValueUnion>|null,
      *     targetSlaMinutes: int<1, 1051200>
      * } $args

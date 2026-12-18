@@ -28,6 +28,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property 'Server'|'Lambda'|'ECS'|null $computePlatform
  * @property list<ECSService>|null $ecsServices
  * @property EC2DeploymentOptions|null $ec2DeploymentOptions
+ * @property DeploymentQueue|null $deploymentQueue
  * @property bool|null $terminationHookEnabled
  */
 class DeploymentGroupInfo extends Shape
@@ -57,6 +58,7 @@ class DeploymentGroupInfo extends Shape
      *     computePlatform?: 'Server'|'Lambda'|'ECS'|null,
      *     ecsServices?: list<ECSService>|null,
      *     ec2DeploymentOptions?: EC2DeploymentOptions|null,
+     *     deploymentQueue?: DeploymentQueue|null,
      *     terminationHookEnabled?: bool|null
      * } $args
      */

@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $name
  * @property string|null $description
  * @property Shapes\FieldAttributes|null $attributes
+ * @property 'ID'|'NAME'|null $identifierType
  */
 class UpdateFieldRequest extends Request
 {
@@ -19,7 +20,8 @@ class UpdateFieldRequest extends Request
      *     fieldId: string,
      *     name?: string|null,
      *     description?: string|null,
-     *     attributes?: Shapes\FieldAttributes|null
+     *     attributes?: Shapes\FieldAttributes|null,
+     *     identifierType?: 'ID'|'NAME'|null
      * } $args
      */
     public function __construct(array $args)

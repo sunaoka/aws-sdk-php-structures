@@ -18,6 +18,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\EncryptionConfigurationDetails|null $EncryptionConfigurationDetails
  * @property Shapes\NetworkConfigurationInfo|null $NetworkConfigurationDetails
  * @property bool|null $PermissionSetsEnabled
+ * @property list<string>|null $DelegatedAdministrators
  */
 class DescribeInstanceResponse extends Response
 {

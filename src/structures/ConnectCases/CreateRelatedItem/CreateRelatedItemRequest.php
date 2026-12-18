@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property 'Contact'|'Comment'|'File'|'Sla'|'ConnectCase'|'Custom' $type
  * @property Shapes\RelatedItemInputContent $content
  * @property Shapes\UserUnion|null $performedBy
+ * @property 'ID'|'NAME'|null $identifierType
  */
 class CreateRelatedItemRequest extends Request
 {
@@ -19,7 +20,8 @@ class CreateRelatedItemRequest extends Request
      *     caseId: string,
      *     type: 'Contact'|'Comment'|'File'|'Sla'|'ConnectCase'|'Custom',
      *     content: Shapes\RelatedItemInputContent,
-     *     performedBy?: Shapes\UserUnion|null
+     *     performedBy?: Shapes\UserUnion|null,
+     *     identifierType?: 'ID'|'NAME'|null
      * } $args
      */
     public function __construct(array $args)

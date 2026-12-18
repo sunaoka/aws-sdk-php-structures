@@ -37,6 +37,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property RelatedDeployments|null $relatedDeployments
  * @property AlarmConfiguration|null $overrideAlarmConfiguration
  * @property EC2DeploymentOptions|null $ec2DeploymentOptions
+ * @property DeploymentWaitInfo|null $waitInfo
+ * @property 'NORMAL'|'EXPEDITED'|null $priority
  */
 class DeploymentInfo extends Shape
 {
@@ -73,7 +75,9 @@ class DeploymentInfo extends Shape
      *     externalId?: string|null,
      *     relatedDeployments?: RelatedDeployments|null,
      *     overrideAlarmConfiguration?: AlarmConfiguration|null,
-     *     ec2DeploymentOptions?: EC2DeploymentOptions|null
+     *     ec2DeploymentOptions?: EC2DeploymentOptions|null,
+     *     waitInfo?: DeploymentWaitInfo|null,
+     *     priority?: 'NORMAL'|'EXPEDITED'|null
      * } $args
      */
     public function __construct(array $args = [])

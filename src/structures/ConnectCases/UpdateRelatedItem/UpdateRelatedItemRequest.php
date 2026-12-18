@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $relatedItemId
  * @property Shapes\RelatedItemUpdateContent $content
  * @property Shapes\UserUnion|null $performedBy
+ * @property 'ID'|'NAME'|null $identifierType
  */
 class UpdateRelatedItemRequest extends Request
 {
@@ -19,7 +20,8 @@ class UpdateRelatedItemRequest extends Request
      *     caseId: string,
      *     relatedItemId: string,
      *     content: Shapes\RelatedItemUpdateContent,
-     *     performedBy?: Shapes\UserUnion|null
+     *     performedBy?: Shapes\UserUnion|null,
+     *     identifierType?: 'ID'|'NAME'|null
      * } $args
      */
     public function __construct(array $args)

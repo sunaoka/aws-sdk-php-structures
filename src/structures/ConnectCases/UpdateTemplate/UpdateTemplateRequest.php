@@ -14,6 +14,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property 'Active'|'Inactive'|null $status
  * @property list<Shapes\TemplateRule>|null $rules
  * @property list<Shapes\TagPropagationConfiguration>|null $tagPropagationConfigurations
+ * @property 'ID'|'NAME'|null $identifierType
  */
 class UpdateTemplateRequest extends Request
 {
@@ -27,7 +28,8 @@ class UpdateTemplateRequest extends Request
      *     requiredFields?: list<Shapes\RequiredField>|null,
      *     status?: 'Active'|'Inactive'|null,
      *     rules?: list<Shapes\TemplateRule>|null,
-     *     tagPropagationConfigurations?: list<Shapes\TagPropagationConfiguration>|null
+     *     tagPropagationConfigurations?: list<Shapes\TagPropagationConfiguration>|null,
+     *     identifierType?: 'ID'|'NAME'|null
      * } $args
      */
     public function __construct(array $args)

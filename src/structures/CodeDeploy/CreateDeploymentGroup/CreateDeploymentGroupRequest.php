@@ -24,6 +24,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\OnPremisesTagSet|null $onPremisesTagSet
  * @property list<Shapes\Tag>|null $tags
  * @property Shapes\EC2DeploymentOptions|null $ec2DeploymentOptions
+ * @property Shapes\DeploymentQueue|null $deploymentQueue
  * @property bool|null $terminationHookEnabled
  */
 class CreateDeploymentGroupRequest extends Request
@@ -49,6 +50,7 @@ class CreateDeploymentGroupRequest extends Request
      *     onPremisesTagSet?: Shapes\OnPremisesTagSet|null,
      *     tags?: list<Shapes\Tag>|null,
      *     ec2DeploymentOptions?: Shapes\EC2DeploymentOptions|null,
+     *     deploymentQueue?: Shapes\DeploymentQueue|null,
      *     terminationHookEnabled?: bool|null
      * } $args
      */

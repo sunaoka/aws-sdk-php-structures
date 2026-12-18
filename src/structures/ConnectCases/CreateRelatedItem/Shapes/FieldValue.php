@@ -5,15 +5,17 @@ namespace Sunaoka\Aws\Structures\ConnectCases\CreateRelatedItem\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
- * @property string $id
+ * @property string|null $id
  * @property FieldValueUnion $value
+ * @property string|null $name
  */
 class FieldValue extends Shape
 {
     /**
      * @param array{
-     *     id: string,
-     *     value: FieldValueUnion
+     *     id?: string|null,
+     *     value: FieldValueUnion,
+     *     name?: string|null
      * } $args
      */
     public function __construct(array $args)

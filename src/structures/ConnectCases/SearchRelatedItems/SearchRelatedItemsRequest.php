@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property int<1, 25>|null $maxResults
  * @property string|null $nextToken
  * @property list<Shapes\RelatedItemTypeFilter>|null $filters
+ * @property 'ID'|'NAME'|null $identifierType
  */
 class SearchRelatedItemsRequest extends Request
 {
@@ -19,7 +20,8 @@ class SearchRelatedItemsRequest extends Request
      *     caseId: string,
      *     maxResults?: int<1, 25>|null,
      *     nextToken?: string|null,
-     *     filters?: list<Shapes\RelatedItemTypeFilter>|null
+     *     filters?: list<Shapes\RelatedItemTypeFilter>|null,
+     *     identifierType?: 'ID'|'NAME'|null
      * } $args
      */
     public function __construct(array $args)

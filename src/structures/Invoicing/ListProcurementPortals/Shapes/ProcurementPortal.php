@@ -6,7 +6,7 @@ use Sunaoka\Aws\Structures\Shape;
 
 /**
  * @property string $PortalIdentifier
- * @property 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP'|'CUSTOM' $PortalName
+ * @property 'SAP_BUSINESS_NETWORK'|'COUPA'|'JAGGAER'|'ZIP'|'CUSTOM' $PortalName
  * @property string|null $PortalDisplayName
  * @property FeatureConfigurations|null $DefaultFeatureConfigurations
  */
@@ -15,7 +15,7 @@ class ProcurementPortal extends Shape
     /**
      * @param array{
      *     PortalIdentifier: string,
-     *     PortalName: 'SAP_BUSINESS_NETWORK'|'COUPA'|'ZIP'|'CUSTOM',
+     *     PortalName: 'SAP_BUSINESS_NETWORK'|'COUPA'|'JAGGAER'|'ZIP'|'CUSTOM',
      *     PortalDisplayName?: string|null,
      *     DefaultFeatureConfigurations?: FeatureConfigurations|null
      * } $args
