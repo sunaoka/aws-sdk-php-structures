@@ -17,6 +17,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $RootId
  * @property StackDriftInformationSummary|null $DriftInformation
  * @property list<OperationEntry>|null $LastOperations
+ * @property string|null $AliasName
  */
 class StackSummary extends Shape
 {
@@ -33,7 +34,8 @@ class StackSummary extends Shape
      *     ParentId?: string|null,
      *     RootId?: string|null,
      *     DriftInformation?: StackDriftInformationSummary|null,
-     *     LastOperations?: list<OperationEntry>|null
+     *     LastOperations?: list<OperationEntry>|null,
+     *     AliasName?: string|null
      * } $args
      */
     public function __construct(array $args)

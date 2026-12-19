@@ -9,8 +9,6 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $PackageArn
  * @property string $TargetAccountId
  * @property 'REQUESTED'|'REJECTED'|'CANCELLED'|'ACCEPTED'|'REQUEST_EXPIRED'|'EXPIRED'|'REVOKED'|'SUSPENDED' $Status
- * @property string|null $StatusReason
- * @property string|null $Description
  * @property \Aws\Api\DateTimeResult $ExpiresAt
  * @property \Aws\Api\DateTimeResult|null $AcceptedAt
  * @property \Aws\Api\DateTimeResult|null $RevokedAt
@@ -20,8 +18,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property \Aws\Api\DateTimeResult|null $ProposedExpiresAt
  * @property string|null $DefaultAccessGroupArn
  * @property DelegationTarget $Target
+ * @property string|null $Description
  * @property string|null $TargetName
- * @property string|null $Message
  * @property array<string, string>|null $Tags
  * @property array<string, string>|null $RoleTags
  * @property list<'POLICY_AND_SCOPE_REVIEWED'>|null $AcceptanceAcknowledgments
@@ -34,8 +32,6 @@ class DelegationDetail extends Shape
      *     PackageArn: string,
      *     TargetAccountId: string,
      *     Status: 'REQUESTED'|'REJECTED'|'CANCELLED'|'ACCEPTED'|'REQUEST_EXPIRED'|'EXPIRED'|'REVOKED'|'SUSPENDED',
-     *     StatusReason?: string|null,
-     *     Description?: string|null,
      *     ExpiresAt: \Aws\Api\DateTimeResult,
      *     AcceptedAt?: \Aws\Api\DateTimeResult|null,
      *     RevokedAt?: \Aws\Api\DateTimeResult|null,
@@ -45,8 +41,8 @@ class DelegationDetail extends Shape
      *     ProposedExpiresAt?: \Aws\Api\DateTimeResult|null,
      *     DefaultAccessGroupArn?: string|null,
      *     Target: DelegationTarget,
+     *     Description?: string|null,
      *     TargetName?: string|null,
-     *     Message?: string|null,
      *     Tags?: array<string, string>|null,
      *     RoleTags?: array<string, string>|null,
      *     AcceptanceAcknowledgments?: list<'POLICY_AND_SCOPE_REVIEWED'>|null

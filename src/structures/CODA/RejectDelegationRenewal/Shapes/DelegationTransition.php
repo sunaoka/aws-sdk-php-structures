@@ -9,8 +9,6 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $PackageArn
  * @property string $TargetAccountId
  * @property 'REQUESTED'|'REJECTED'|'CANCELLED'|'ACCEPTED'|'REQUEST_EXPIRED'|'EXPIRED'|'REVOKED'|'SUSPENDED' $Status
- * @property string|null $StatusReason
- * @property string|null $Description
  * @property \Aws\Api\DateTimeResult $ExpiresAt
  * @property \Aws\Api\DateTimeResult|null $AcceptedAt
  * @property \Aws\Api\DateTimeResult|null $RevokedAt
@@ -28,8 +26,6 @@ class DelegationTransition extends Shape
      *     PackageArn: string,
      *     TargetAccountId: string,
      *     Status: 'REQUESTED'|'REJECTED'|'CANCELLED'|'ACCEPTED'|'REQUEST_EXPIRED'|'EXPIRED'|'REVOKED'|'SUSPENDED',
-     *     StatusReason?: string|null,
-     *     Description?: string|null,
      *     ExpiresAt: \Aws\Api\DateTimeResult,
      *     AcceptedAt?: \Aws\Api\DateTimeResult|null,
      *     RevokedAt?: \Aws\Api\DateTimeResult|null,

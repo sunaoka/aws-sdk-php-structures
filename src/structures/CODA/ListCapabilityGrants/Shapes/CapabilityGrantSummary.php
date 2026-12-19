@@ -11,7 +11,6 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string $LinkedAccountArn
  * @property 'DELEGATION_AND_ACCESS'|'DELEGATION_ONLY' $Type
  * @property 'ACTIVE'|'FAILED'|'INACTIVE'|'REVOKED'|'SUSPENDED' $Status
- * @property \Aws\Api\DateTimeResult $ExpiresAt
  * @property \Aws\Api\DateTimeResult $CreatedAt
  * @property \Aws\Api\DateTimeResult $UpdatedAt
  */
@@ -25,7 +24,6 @@ class CapabilityGrantSummary extends Shape
      *     LinkedAccountArn: string,
      *     Type: 'DELEGATION_AND_ACCESS'|'DELEGATION_ONLY',
      *     Status: 'ACTIVE'|'FAILED'|'INACTIVE'|'REVOKED'|'SUSPENDED',
-     *     ExpiresAt: \Aws\Api\DateTimeResult,
      *     CreatedAt: \Aws\Api\DateTimeResult,
      *     UpdatedAt: \Aws\Api\DateTimeResult
      * } $args

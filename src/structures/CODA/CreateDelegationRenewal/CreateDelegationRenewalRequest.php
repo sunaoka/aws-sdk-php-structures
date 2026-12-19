@@ -8,7 +8,6 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $ClientToken
  * @property string $DelegationArn
  * @property \Aws\Api\DateTimeResult $ProposedExpiresAt
- * @property string|null $Message
  */
 class CreateDelegationRenewalRequest extends Request
 {
@@ -16,8 +15,7 @@ class CreateDelegationRenewalRequest extends Request
      * @param array{
      *     ClientToken?: string|null,
      *     DelegationArn: string,
-     *     ProposedExpiresAt: \Aws\Api\DateTimeResult,
-     *     Message?: string|null
+     *     ProposedExpiresAt: \Aws\Api\DateTimeResult
      * } $args
      */
     public function __construct(array $args)

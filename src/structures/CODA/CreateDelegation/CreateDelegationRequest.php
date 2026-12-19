@@ -11,7 +11,6 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\DelegationTarget $Target
  * @property string|null $TargetName
  * @property \Aws\Api\DateTimeResult $ExpiresAt
- * @property string|null $Message
  * @property string|null $Description
  * @property list<Shapes\DelegationCapabilityParameter>|null $CapabilityParameters
  * @property array<string, string>|null $RoleTags
@@ -27,7 +26,6 @@ class CreateDelegationRequest extends Request
      *     Target: Shapes\DelegationTarget,
      *     TargetName?: string|null,
      *     ExpiresAt: \Aws\Api\DateTimeResult,
-     *     Message?: string|null,
      *     Description?: string|null,
      *     CapabilityParameters?: list<Shapes\DelegationCapabilityParameter>|null,
      *     RoleTags?: array<string, string>|null,
