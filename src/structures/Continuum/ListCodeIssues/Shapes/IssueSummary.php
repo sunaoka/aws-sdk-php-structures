@@ -5,6 +5,7 @@ namespace Sunaoka\Aws\Structures\Continuum\ListCodeIssues\Shapes;
 use Sunaoka\Aws\Structures\Shape;
 
 /**
+ * @property CodeSourceRepository|null $sourceRepository
  * @property string $issueId
  * @property string $issueArn
  * @property string $name
@@ -22,6 +23,7 @@ class IssueSummary extends Shape
 {
     /**
      * @param array{
+     *     sourceRepository?: CodeSourceRepository|null,
      *     issueId: string,
      *     issueArn: string,
      *     name: string,

@@ -29,6 +29,8 @@ class SecurityHubClient extends \Aws\SecurityHub\SecurityHubClient
     use CreateFindingAggregator\CreateFindingAggregatorTrait;
     use CreateInsight\CreateInsightTrait;
     use CreateMembers\CreateMembersTrait;
+    use CreateProviderDeployment\CreateProviderDeploymentTrait;
+    use CreateProviderTenant\CreateProviderTenantTrait;
     use CreateTicketV2\CreateTicketV2Trait;
     use DeclineInvitations\DeclineInvitationsTrait;
     use DeleteActionTarget\DeleteActionTargetTrait;
@@ -41,6 +43,8 @@ class SecurityHubClient extends \Aws\SecurityHub\SecurityHubClient
     use DeleteInsight\DeleteInsightTrait;
     use DeleteInvitations\DeleteInvitationsTrait;
     use DeleteMembers\DeleteMembersTrait;
+    use DeleteProviderDeployment\DeleteProviderDeploymentTrait;
+    use DeleteProviderTenant\DeleteProviderTenantTrait;
     use DescribeActionTargets\DescribeActionTargetsTrait;
     use DescribeHub\DescribeHubTrait;
     use DescribeOrganizationConfiguration\DescribeOrganizationConfigurationTrait;
@@ -83,6 +87,8 @@ class SecurityHubClient extends \Aws\SecurityHub\SecurityHubClient
     use GetInvitationsCount\GetInvitationsCountTrait;
     use GetMasterAccount\GetMasterAccountTrait;
     use GetMembers\GetMembersTrait;
+    use GetProviderDeployment\GetProviderDeploymentTrait;
+    use GetProviderTenant\GetProviderTenantTrait;
     use GetRecommendedPolicyV2\GetRecommendedPolicyV2Trait;
     use GetRemediationsV2\GetRemediationsV2Trait;
     use GetResourcesStatisticsV2\GetResourcesStatisticsV2Trait;
@@ -108,13 +114,17 @@ class SecurityHubClient extends \Aws\SecurityHub\SecurityHubClient
     use ListInvitations\ListInvitationsTrait;
     use ListMembers\ListMembersTrait;
     use ListOrganizationAdminAccounts\ListOrganizationAdminAccountsTrait;
+    use ListProviderDeployments\ListProviderDeploymentsTrait;
+    use ListProviderTenants\ListProviderTenantsTrait;
     use ListSecurityControlDefinitions\ListSecurityControlDefinitionsTrait;
     use ListStandardsControlAssociations\ListStandardsControlAssociationsTrait;
     use ListTagsForResource\ListTagsForResourceTrait;
+    use PutProviderParameters\PutProviderParametersTrait;
     use RegisterConnectorV2\RegisterConnectorV2Trait;
     use StartConfigurationPolicyAssociation\StartConfigurationPolicyAssociationTrait;
     use StartConfigurationPolicyDisassociation\StartConfigurationPolicyDisassociationTrait;
     use StartExportJobV2\StartExportJobV2Trait;
+    use StartProviderDeployment\StartProviderDeploymentTrait;
     use TagResource\TagResourceTrait;
     use UntagResource\UntagResourceTrait;
     use UpdateActionTarget\UpdateActionTargetTrait;
@@ -127,6 +137,8 @@ class SecurityHubClient extends \Aws\SecurityHub\SecurityHubClient
     use UpdateFindings\UpdateFindingsTrait;
     use UpdateInsight\UpdateInsightTrait;
     use UpdateOrganizationConfiguration\UpdateOrganizationConfigurationTrait;
+    use UpdateProviderDeployment\UpdateProviderDeploymentTrait;
+    use UpdateProviderTenant\UpdateProviderTenantTrait;
     use UpdateSecurityControl\UpdateSecurityControlTrait;
     use UpdateSecurityHubConfiguration\UpdateSecurityHubConfigurationTrait;
     use UpdateSecurityHubV2\UpdateSecurityHubV2Trait;

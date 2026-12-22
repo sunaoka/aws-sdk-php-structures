@@ -5,6 +5,7 @@ namespace Sunaoka\Aws\Structures\Continuum\GetCodeIssue;
 use Sunaoka\Aws\Structures\Response;
 
 /**
+ * @property Shapes\CodeSourceRepository|null $sourceRepository
  * @property string $issueId
  * @property string $issueArn
  * @property string $name

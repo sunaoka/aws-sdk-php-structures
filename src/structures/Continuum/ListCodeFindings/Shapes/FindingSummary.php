@@ -21,6 +21,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $duplicateOfIssueId
  * @property string|null $createdIssueId
  * @property \Aws\Api\DateTimeResult|null $completedAt
+ * @property CodeSourceRepository|null $sourceRepository
  * @property 'CONTINUUM_CODE_VULN'|'CUSTOMER_CODE_VULN' $type
  * @property string $title
  * @property 'UNKNOWN'|'INFORMATIONAL'|'LOW'|'MEDIUM'|'HIGH'|'CRITICAL'|'FATAL'|'OTHER' $severity
@@ -48,6 +49,7 @@ class FindingSummary extends Shape
      *     duplicateOfIssueId?: string|null,
      *     createdIssueId?: string|null,
      *     completedAt?: \Aws\Api\DateTimeResult|null,
+     *     sourceRepository?: CodeSourceRepository|null,
      *     type: 'CONTINUUM_CODE_VULN'|'CUSTOMER_CODE_VULN',
      *     title: string,
      *     severity: 'UNKNOWN'|'INFORMATIONAL'|'LOW'|'MEDIUM'|'HIGH'|'CRITICAL'|'FATAL'|'OTHER',

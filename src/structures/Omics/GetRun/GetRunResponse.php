@@ -51,6 +51,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property 'SERVICE_DEFINED'|'NONE_WITH_OVERWRITE'|null $outputUriPrefixMode
  * @property bool|null $requesterPaysEnabled
  * @property string|null $parametersUri
+ * @property string|null $resourceDigestsUri
  */
 class GetRunResponse extends Response
 {

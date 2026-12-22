@@ -55,6 +55,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $duplicateOfIssueId
  * @property string|null $createdIssueId
  * @property \Aws\Api\DateTimeResult|null $completedAt
+ * @property Shapes\CodeSourceRepository|null $sourceRepository
  * @property 'FOCUS_MODE'|'ISSUE_BUDGET'|null $notPursuedReason
  */
 class GetCodeFindingResponse extends Response

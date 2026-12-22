@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $outputBucketOwnerId
  * @property array<string, string>|null $runTags
  * @property EngineSettings|null $engineSettings
+ * @property string|null $parametersUri
  */
 class InlineSetting extends Shape
 {
@@ -25,7 +26,8 @@ class InlineSetting extends Shape
      *     parameters?: RunParameters|null,
      *     outputBucketOwnerId?: string|null,
      *     runTags?: array<string, string>|null,
-     *     engineSettings?: EngineSettings|null
+     *     engineSettings?: EngineSettings|null,
+     *     parametersUri?: string|null
      * } $args
      */
     public function __construct(array $args)
