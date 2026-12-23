@@ -20,6 +20,9 @@ use Sunaoka\Aws\Structures\Response;
  * @property int<0, 100>|null $creationProgressPercent
  * @property Shapes\ClusterStatusReason|null $statusReason
  * @property list<Shapes\MetricGroupResponse>|null $metricGroups
+ * @property list<Shapes\VersionEntryResponse>|null $versions
+ * @property Shapes\EphemeralDetails|null $ephemeral
+ * @property list<string>|null $earlyAccess
  */
 class GetClusterResponse extends Response
 {

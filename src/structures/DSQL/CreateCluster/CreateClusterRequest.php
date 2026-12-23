@@ -15,6 +15,9 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\ClusterSource|null $source
  * @property list<Shapes\MetricGroupRequest>|null $metricGroups
  * @property bool|null $bypassPolicyLockoutSafetyCheck
+ * @property string|null $ephemeral
+ * @property list<string>|null $earlyAccess
+ * @property list<Shapes\CreateClusterVersionEntry>|null $versions
  */
 class CreateClusterRequest extends Request
 {
@@ -29,7 +32,10 @@ class CreateClusterRequest extends Request
      *     recoveryPeriodInDays?: int<0, 35>|null,
      *     source?: Shapes\ClusterSource|null,
      *     metricGroups?: list<Shapes\MetricGroupRequest>|null,
-     *     bypassPolicyLockoutSafetyCheck?: bool|null
+     *     bypassPolicyLockoutSafetyCheck?: bool|null,
+     *     ephemeral?: string|null,
+     *     earlyAccess?: list<string>|null,
+     *     versions?: list<Shapes\CreateClusterVersionEntry>|null
      * } $args
      */
     public function __construct(array $args = [])

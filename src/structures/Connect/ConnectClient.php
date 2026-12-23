@@ -37,6 +37,8 @@ class ConnectClient extends \Aws\Connect\ConnectClient
     use ClaimPhoneNumber\ClaimPhoneNumberTrait;
     use CompleteAttachedFileUpload\CompleteAttachedFileUploadTrait;
     use CreateAgentStatus\CreateAgentStatusTrait;
+    use CreateAnalyticsDashboard\CreateAnalyticsDashboardTrait;
+    use CreateAnalyticsWidget\CreateAnalyticsWidgetTrait;
     use CreateAttachedFile\CreateAttachedFileTrait;
     use CreateAuthCode\CreateAuthCodeTrait;
     use CreateContact\CreateContactTrait;
@@ -80,6 +82,8 @@ class ConnectClient extends \Aws\Connect\ConnectClient
     use CreateWorkspacePage\CreateWorkspacePageTrait;
     use DeactivateEvaluationForm\DeactivateEvaluationFormTrait;
     use DeleteAllEntitySessions\DeleteAllEntitySessionsTrait;
+    use DeleteAnalyticsDashboard\DeleteAnalyticsDashboardTrait;
+    use DeleteAnalyticsWidget\DeleteAnalyticsWidgetTrait;
     use DeleteAttachedFile\DeleteAttachedFileTrait;
     use DeleteContactData\DeleteContactDataTrait;
     use DeleteContactEvaluation\DeleteContactEvaluationTrait;
@@ -122,6 +126,8 @@ class ConnectClient extends \Aws\Connect\ConnectClient
     use DeleteWorkspaceMedia\DeleteWorkspaceMediaTrait;
     use DeleteWorkspacePage\DeleteWorkspacePageTrait;
     use DescribeAgentStatus\DescribeAgentStatusTrait;
+    use DescribeAnalyticsDashboard\DescribeAnalyticsDashboardTrait;
+    use DescribeAnalyticsWidget\DescribeAnalyticsWidgetTrait;
     use DescribeAttachedFilesConfiguration\DescribeAttachedFilesConfigurationTrait;
     use DescribeAuthenticationProfile\DescribeAuthenticationProfileTrait;
     use DescribeContact\DescribeContactTrait;
@@ -197,8 +203,10 @@ class ConnectClient extends \Aws\Connect\ConnectClient
     use ImportPhoneNumber\ImportPhoneNumberTrait;
     use ImportWorkspaceMedia\ImportWorkspaceMediaTrait;
     use ListAgentStatuses\ListAgentStatusesTrait;
+    use ListAnalyticsDashboards\ListAnalyticsDashboardsTrait;
     use ListAnalyticsDataAssociations\ListAnalyticsDataAssociationsTrait;
     use ListAnalyticsDataLakeDataSets\ListAnalyticsDataLakeDataSetsTrait;
+    use ListAnalyticsWidgets\ListAnalyticsWidgetsTrait;
     use ListApprovedOrigins\ListApprovedOriginsTrait;
     use ListAssociatedContacts\ListAssociatedContactsTrait;
     use ListAttachedFilesConfigurations\ListAttachedFilesConfigurationsTrait;
@@ -279,6 +287,8 @@ class ConnectClient extends \Aws\Connect\ConnectClient
     use ResumeContact\ResumeContactTrait;
     use ResumeContactRecording\ResumeContactRecordingTrait;
     use SearchAgentStatuses\SearchAgentStatusesTrait;
+    use SearchAnalyticsDashboards\SearchAnalyticsDashboardsTrait;
+    use SearchAnalyticsWidgets\SearchAnalyticsWidgetsTrait;
     use SearchAvailablePhoneNumbers\SearchAvailablePhoneNumbersTrait;
     use SearchContactEvaluations\SearchContactEvaluationsTrait;
     use SearchContactFlowModules\SearchContactFlowModulesTrait;
@@ -339,6 +349,10 @@ class ConnectClient extends \Aws\Connect\ConnectClient
     use UntagContact\UntagContactTrait;
     use UntagResource\UntagResourceTrait;
     use UpdateAgentStatus\UpdateAgentStatusTrait;
+    use UpdateAnalyticsDashboardContent\UpdateAnalyticsDashboardContentTrait;
+    use UpdateAnalyticsDashboardMetadata\UpdateAnalyticsDashboardMetadataTrait;
+    use UpdateAnalyticsWidgetContent\UpdateAnalyticsWidgetContentTrait;
+    use UpdateAnalyticsWidgetMetadata\UpdateAnalyticsWidgetMetadataTrait;
     use UpdateAttachedFilesConfiguration\UpdateAttachedFilesConfigurationTrait;
     use UpdateAuthenticationProfile\UpdateAuthenticationProfileTrait;
     use UpdateContact\UpdateContactTrait;

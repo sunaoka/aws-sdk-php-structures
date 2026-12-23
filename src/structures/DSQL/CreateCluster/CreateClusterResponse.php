@@ -16,6 +16,9 @@ use Sunaoka\Aws\Structures\Response;
  * @property Shapes\RecoveryDetails|null $recoveryDetails
  * @property Shapes\ClusterSourceDetails|null $source
  * @property list<Shapes\MetricGroupResponse>|null $metricGroups
+ * @property list<Shapes\VersionEntryResponse>|null $versions
+ * @property Shapes\EphemeralDetails|null $ephemeral
+ * @property list<string>|null $earlyAccess
  */
 class CreateClusterResponse extends Response
 {
