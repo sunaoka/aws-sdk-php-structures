@@ -21,6 +21,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $fromBundleId
  * @property bool|null $isFromAutoSnapshot
  * @property int|null $sizeInGb
+ * @property int|null $fullSnapshotSizeInBytes
  */
 class InstanceSnapshot extends Shape
 {
@@ -41,7 +42,8 @@ class InstanceSnapshot extends Shape
      *     fromBlueprintId?: string|null,
      *     fromBundleId?: string|null,
      *     isFromAutoSnapshot?: bool|null,
-     *     sizeInGb?: int|null
+     *     sizeInGb?: int|null,
+     *     fullSnapshotSizeInBytes?: int|null
      * } $args
      */
     public function __construct(array $args = [])

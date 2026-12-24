@@ -7,7 +7,7 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string $TermsId
  * @property string $UserPoolId
- * @property string $ClientId
+ * @property string|null $ClientId
  * @property string $TermsName
  * @property 'LINK' $TermsSource
  * @property 'NONE' $Enforcement
@@ -21,7 +21,7 @@ class TermsType extends Shape
      * @param array{
      *     TermsId: string,
      *     UserPoolId: string,
-     *     ClientId: string,
+     *     ClientId?: string|null,
      *     TermsName: string,
      *     TermsSource: 'LINK',
      *     Enforcement: 'NONE',

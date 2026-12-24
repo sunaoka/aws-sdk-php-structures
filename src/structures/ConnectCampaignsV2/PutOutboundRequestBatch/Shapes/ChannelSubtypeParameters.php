@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property SmsChannelSubtypeParameters|null $sms
  * @property EmailChannelSubtypeParameters|null $email
  * @property WhatsAppChannelSubtypeParameters|null $whatsApp
+ * @property TaskChannelSubtypeParameters|null $task
  */
 class ChannelSubtypeParameters extends Shape
 {
@@ -17,7 +18,8 @@ class ChannelSubtypeParameters extends Shape
      *     telephony?: TelephonyChannelSubtypeParameters|null,
      *     sms?: SmsChannelSubtypeParameters|null,
      *     email?: EmailChannelSubtypeParameters|null,
-     *     whatsApp?: WhatsAppChannelSubtypeParameters|null
+     *     whatsApp?: WhatsAppChannelSubtypeParameters|null,
+     *     task?: TaskChannelSubtypeParameters|null
      * } $args
      */
     public function __construct(array $args = [])

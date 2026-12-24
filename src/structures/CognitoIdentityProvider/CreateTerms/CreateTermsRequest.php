@@ -6,7 +6,7 @@ use Sunaoka\Aws\Structures\Request;
 
 /**
  * @property string $UserPoolId
- * @property string $ClientId
+ * @property string|null $ClientId
  * @property string $TermsName
  * @property 'LINK' $TermsSource
  * @property 'NONE' $Enforcement
@@ -17,7 +17,7 @@ class CreateTermsRequest extends Request
     /**
      * @param array{
      *     UserPoolId: string,
-     *     ClientId: string,
+     *     ClientId?: string|null,
      *     TermsName: string,
      *     TermsSource: 'LINK',
      *     Enforcement: 'NONE',

@@ -20,6 +20,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $fromInstanceName
  * @property string|null $fromInstanceArn
  * @property bool|null $isFromAutoSnapshot
+ * @property int|null $fullSnapshotSizeInBytes
  */
 class DiskSnapshot extends Shape
 {
@@ -39,7 +40,8 @@ class DiskSnapshot extends Shape
      *     fromDiskArn?: string|null,
      *     fromInstanceName?: string|null,
      *     fromInstanceArn?: string|null,
-     *     isFromAutoSnapshot?: bool|null
+     *     isFromAutoSnapshot?: bool|null,
+     *     fullSnapshotSizeInBytes?: int|null
      * } $args
      */
     public function __construct(array $args = [])

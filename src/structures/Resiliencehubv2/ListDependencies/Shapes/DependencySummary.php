@@ -16,6 +16,8 @@ use Sunaoka\Aws\Structures\Shape;
  * @property QueryRange $queryRange
  * @property 'HARD'|'SOFT'|'UNKNOWN' $criticality
  * @property string|null $comment
+ * @property list<AttributedResource>|null $topAttributedResources
+ * @property int|null $attributedResourceCount
  */
 class DependencySummary extends Shape
 {
@@ -31,7 +33,9 @@ class DependencySummary extends Shape
      *     provider?: string|null,
      *     queryRange: QueryRange,
      *     criticality: 'HARD'|'SOFT'|'UNKNOWN',
-     *     comment?: string|null
+     *     comment?: string|null,
+     *     topAttributedResources?: list<AttributedResource>|null,
+     *     attributedResourceCount?: int|null
      * } $args
      */
     public function __construct(array $args)

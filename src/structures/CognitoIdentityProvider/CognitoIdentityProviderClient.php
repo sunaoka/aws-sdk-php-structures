@@ -36,7 +36,9 @@ class CognitoIdentityProviderClient extends \Aws\CognitoIdentityProvider\Cognito
     use AdminUpdateDeviceStatus\AdminUpdateDeviceStatusTrait;
     use AdminUpdateUserAttributes\AdminUpdateUserAttributesTrait;
     use AdminUserGlobalSignOut\AdminUserGlobalSignOutTrait;
+    use AssociateManagedLoginBranding\AssociateManagedLoginBrandingTrait;
     use AssociateSoftwareToken\AssociateSoftwareTokenTrait;
+    use AssociateTerms\AssociateTermsTrait;
     use CancelPointInTimeRecovery\CancelPointInTimeRecoveryTrait;
     use ChangePassword\ChangePasswordTrait;
     use CompleteWebAuthnRegistration\CompleteWebAuthnRegistrationTrait;
@@ -81,6 +83,8 @@ class CognitoIdentityProviderClient extends \Aws\CognitoIdentityProvider\Cognito
     use DescribeUserPool\DescribeUserPoolTrait;
     use DescribeUserPoolClient\DescribeUserPoolClientTrait;
     use DescribeUserPoolDomain\DescribeUserPoolDomainTrait;
+    use DisassociateManagedLoginBranding\DisassociateManagedLoginBrandingTrait;
+    use DisassociateTerms\DisassociateTermsTrait;
     use ForgetDevice\ForgetDeviceTrait;
     use ForgotPassword\ForgotPasswordTrait;
     use GetCSVHeader\GetCSVHeaderTrait;
@@ -108,10 +112,13 @@ class CognitoIdentityProviderClient extends \Aws\CognitoIdentityProvider\Cognito
     use ListDevices\ListDevicesTrait;
     use ListGroups\ListGroupsTrait;
     use ListIdentityProviders\ListIdentityProvidersTrait;
+    use ListManagedLoginBrandingAssociations\ListManagedLoginBrandingAssociationsTrait;
+    use ListManagedLoginBrandings\ListManagedLoginBrandingsTrait;
     use ListPointInTimeRecoveries\ListPointInTimeRecoveriesTrait;
     use ListResourceServers\ListResourceServersTrait;
     use ListTagsForResource\ListTagsForResourceTrait;
     use ListTerms\ListTermsTrait;
+    use ListTermsAssociations\ListTermsAssociationsTrait;
     use ListUserImportJobs\ListUserImportJobsTrait;
     use ListUserPoolClientSecrets\ListUserPoolClientSecretsTrait;
     use ListUserPoolClients\ListUserPoolClientsTrait;
