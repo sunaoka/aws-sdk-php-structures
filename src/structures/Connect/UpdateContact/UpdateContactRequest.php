@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\Endpoint|null $CustomerEndpoint
  * @property Shapes\Endpoint|null $SystemEndpoint
  * @property Shapes\NullableAdditionalRecipients|null $AdditionalRecipients
+ * @property Shapes\AgentContactHandlingConfig|null $AgentContactHandlingConfig
  */
 class UpdateContactRequest extends Request
 {
@@ -31,7 +32,8 @@ class UpdateContactRequest extends Request
      *     UserInfo?: Shapes\UserInfo|null,
      *     CustomerEndpoint?: Shapes\Endpoint|null,
      *     SystemEndpoint?: Shapes\Endpoint|null,
-     *     AdditionalRecipients?: Shapes\NullableAdditionalRecipients|null
+     *     AdditionalRecipients?: Shapes\NullableAdditionalRecipients|null,
+     *     AgentContactHandlingConfig?: Shapes\AgentContactHandlingConfig|null
      * } $args
      */
     public function __construct(array $args)

@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property Mp2Settings|null $Mp2Settings
  * @property PassThroughSettings|null $PassThroughSettings
  * @property WavSettings|null $WavSettings
+ * @property Ac4Settings|null $Ac4Settings
  */
 class AudioCodecSettings extends Shape
 {
@@ -23,7 +24,8 @@ class AudioCodecSettings extends Shape
      *     Eac3Settings?: Eac3Settings|null,
      *     Mp2Settings?: Mp2Settings|null,
      *     PassThroughSettings?: PassThroughSettings|null,
-     *     WavSettings?: WavSettings|null
+     *     WavSettings?: WavSettings|null,
+     *     Ac4Settings?: Ac4Settings|null
      * } $args
      */
     public function __construct(array $args = [])

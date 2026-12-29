@@ -20,6 +20,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property bool|null $UserVolumeEncryptionEnabled
  * @property bool|null $RootVolumeEncryptionEnabled
  * @property string|null $WorkspaceName
+ * @property IamProperties|null $IamProperties
  * @property WorkspaceProperties|null $WorkspaceProperties
  * @property list<ModificationState>|null $ModificationStates
  * @property list<RelatedWorkspaceProperties>|null $RelatedWorkspaces
@@ -46,6 +47,7 @@ class Workspace extends Shape
      *     UserVolumeEncryptionEnabled?: bool|null,
      *     RootVolumeEncryptionEnabled?: bool|null,
      *     WorkspaceName?: string|null,
+     *     IamProperties?: IamProperties|null,
      *     WorkspaceProperties?: WorkspaceProperties|null,
      *     ModificationStates?: list<ModificationState>|null,
      *     RelatedWorkspaces?: list<RelatedWorkspaceProperties>|null,

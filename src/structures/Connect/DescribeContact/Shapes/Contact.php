@@ -56,6 +56,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property GlobalResiliencyMetadata|null $GlobalResiliencyMetadata
  * @property ContactLens|null $ContactLens
  * @property VoicemailInfo|null $VoicemailInfo
+ * @property AgentContactHandlingConfig|null $AgentContactHandlingConfig
  */
 class Contact extends Shape
 {
@@ -111,7 +112,8 @@ class Contact extends Shape
      *     NextContacts?: list<NextContactEntry>|null,
      *     GlobalResiliencyMetadata?: GlobalResiliencyMetadata|null,
      *     ContactLens?: ContactLens|null,
-     *     VoicemailInfo?: VoicemailInfo|null
+     *     VoicemailInfo?: VoicemailInfo|null,
+     *     AgentContactHandlingConfig?: AgentContactHandlingConfig|null
      * } $args
      */
     public function __construct(array $args = [])

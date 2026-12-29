@@ -109,6 +109,7 @@ class WorkSpacesClient extends \Aws\WorkSpaces\WorkSpacesClient
     use ModifyStreamingProperties\ModifyStreamingPropertiesTrait;
     use ModifyWorkspaceAccessProperties\ModifyWorkspaceAccessPropertiesTrait;
     use ModifyWorkspaceCreationProperties\ModifyWorkspaceCreationPropertiesTrait;
+    use ModifyWorkspaceIamProperties\ModifyWorkspaceIamPropertiesTrait;
     use ModifyWorkspaceProperties\ModifyWorkspacePropertiesTrait;
     use ModifyWorkspaceState\ModifyWorkspaceStateTrait;
     use RebootWorkspaces\RebootWorkspacesTrait;

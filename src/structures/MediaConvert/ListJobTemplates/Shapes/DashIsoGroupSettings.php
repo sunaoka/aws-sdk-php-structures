@@ -14,6 +14,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $Destination
  * @property DestinationSettings|null $DestinationSettings
  * @property DashIsoEncryptionSettings|null $Encryption
+ * @property 'DISABLED'|'BLACK'|'LAST_FRAME'|null $FinalSegmentFill
  * @property int<1, 2147483647>|null $FragmentLength
  * @property 'HBBTV_1_5'|'NONE'|null $HbbtvCompliance
  * @property 'NONE'|'THUMBNAIL'|'THUMBNAIL_AND_FULLFRAME'|'ADVANCED'|'VARIANTS'|null $ImageBasedTrickPlay
@@ -43,6 +44,7 @@ class DashIsoGroupSettings extends Shape
      *     Destination?: string|null,
      *     DestinationSettings?: DestinationSettings|null,
      *     Encryption?: DashIsoEncryptionSettings|null,
+     *     FinalSegmentFill?: 'DISABLED'|'BLACK'|'LAST_FRAME'|null,
      *     FragmentLength?: int<1, 2147483647>|null,
      *     HbbtvCompliance?: 'HBBTV_1_5'|'NONE'|null,
      *     ImageBasedTrickPlay?: 'NONE'|'THUMBNAIL'|'THUMBNAIL_AND_FULLFRAME'|'ADVANCED'|'VARIANTS'|null,

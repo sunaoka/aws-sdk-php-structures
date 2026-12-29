@@ -15,6 +15,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $Destination
  * @property DestinationSettings|null $DestinationSettings
  * @property CmafEncryptionSettings|null $Encryption
+ * @property 'DISABLED'|'BLACK'|'LAST_FRAME'|null $FinalSegmentFill
  * @property int<1, 2147483647>|null $FragmentLength
  * @property 'NONE'|'THUMBNAIL'|'THUMBNAIL_AND_FULLFRAME'|'ADVANCED'|'VARIANTS'|null $ImageBasedTrickPlay
  * @property CmafImageBasedTrickPlaySettings|null $ImageBasedTrickPlaySettings
@@ -50,6 +51,7 @@ class CmafGroupSettings extends Shape
      *     Destination?: string|null,
      *     DestinationSettings?: DestinationSettings|null,
      *     Encryption?: CmafEncryptionSettings|null,
+     *     FinalSegmentFill?: 'DISABLED'|'BLACK'|'LAST_FRAME'|null,
      *     FragmentLength?: int<1, 2147483647>|null,
      *     ImageBasedTrickPlay?: 'NONE'|'THUMBNAIL'|'THUMBNAIL_AND_FULLFRAME'|'ADVANCED'|'VARIANTS'|null,
      *     ImageBasedTrickPlaySettings?: CmafImageBasedTrickPlaySettings|null,

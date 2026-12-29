@@ -18,6 +18,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property DestinationSettings|null $DestinationSettings
  * @property 'SINGLE_DIRECTORY'|'SUBDIRECTORY_PER_STREAM'|null $DirectoryStructure
  * @property HlsEncryptionSettings|null $Encryption
+ * @property 'DISABLED'|'BLACK'|'LAST_FRAME'|null $FinalSegmentFill
  * @property 'NONE'|'THUMBNAIL'|'THUMBNAIL_AND_FULLFRAME'|'ADVANCED'|'VARIANTS'|null $ImageBasedTrickPlay
  * @property HlsImageBasedTrickPlaySettings|null $ImageBasedTrickPlaySettings
  * @property list<HlsImageBasedTrickPlayVariant>|null $ImageBasedTrickPlayVariants
@@ -56,6 +57,7 @@ class HlsGroupSettings extends Shape
      *     DestinationSettings?: DestinationSettings|null,
      *     DirectoryStructure?: 'SINGLE_DIRECTORY'|'SUBDIRECTORY_PER_STREAM'|null,
      *     Encryption?: HlsEncryptionSettings|null,
+     *     FinalSegmentFill?: 'DISABLED'|'BLACK'|'LAST_FRAME'|null,
      *     ImageBasedTrickPlay?: 'NONE'|'THUMBNAIL'|'THUMBNAIL_AND_FULLFRAME'|'ADVANCED'|'VARIANTS'|null,
      *     ImageBasedTrickPlaySettings?: HlsImageBasedTrickPlaySettings|null,
      *     ImageBasedTrickPlayVariants?: list<HlsImageBasedTrickPlayVariant>|null,

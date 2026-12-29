@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property string|null $WorkspaceName
  * @property string|null $Ipv6Address
  * @property string|null $AgenticPersonaConfigurationId
+ * @property IamProperties|null $IamProperties
  */
 class WorkspaceRequest extends Shape
 {
@@ -31,7 +32,8 @@ class WorkspaceRequest extends Shape
      *     Tags?: list<Tag>|null,
      *     WorkspaceName?: string|null,
      *     Ipv6Address?: string|null,
-     *     AgenticPersonaConfigurationId?: string|null
+     *     AgenticPersonaConfigurationId?: string|null,
+     *     IamProperties?: IamProperties|null
      * } $args
      */
     public function __construct(array $args)
