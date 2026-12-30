@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property array<string, string>|null $properties
  * @property array<string, Document>|null $enrichedProperties
  * @property OperationConfigurationUnion|null $configuration
+ * @property ResourceConfiguration|null $resourceConfiguration
  */
 class NetworkMigrationMapperSegmentConstruct extends Shape
 {
@@ -31,7 +32,8 @@ class NetworkMigrationMapperSegmentConstruct extends Shape
      *     updatedAt?: \Aws\Api\DateTimeResult|null,
      *     properties?: array<string, string>|null,
      *     enrichedProperties?: array<string, Document>|null,
-     *     configuration?: OperationConfigurationUnion|null
+     *     configuration?: OperationConfigurationUnion|null,
+     *     resourceConfiguration?: ResourceConfiguration|null
      * } $args
      */
     public function __construct(array $args = [])

@@ -8,7 +8,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string $snapshotIdentifier
  * @property string $graphName
  * @property int<1, 24576>|null $provisionedMemory
- * @property Shapes\ComputeConfiguration|null $computeConfiguration
+ * @property Shapes\ComputeConfiguration $computeConfiguration
  * @property bool|null $deletionProtection
  * @property array<string, string>|null $tags
  * @property int<0, 2>|null $replicaCount
@@ -21,7 +21,7 @@ class RestoreGraphFromSnapshotRequest extends Request
      *     snapshotIdentifier: string,
      *     graphName: string,
      *     provisionedMemory?: int<1, 24576>|null,
-     *     computeConfiguration?: Shapes\ComputeConfiguration|null,
+     *     computeConfiguration: Shapes\ComputeConfiguration,
      *     deletionProtection?: bool|null,
      *     tags?: array<string, string>|null,
      *     replicaCount?: int<0, 2>|null,

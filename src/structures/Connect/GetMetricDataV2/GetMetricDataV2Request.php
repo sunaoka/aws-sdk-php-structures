@@ -6,8 +6,9 @@ use Sunaoka\Aws\Structures\Request;
 
 /**
  * @property string $ResourceArn
- * @property \Aws\Api\DateTimeResult $StartTime
- * @property \Aws\Api\DateTimeResult $EndTime
+ * @property \Aws\Api\DateTimeResult|null $StartTime
+ * @property \Aws\Api\DateTimeResult|null $EndTime
+ * @property list<\Aws\Api\DateTimeResult>|null $SnapshotTimes
  * @property Shapes\IntervalDetails|null $Interval
  * @property list<Shapes\FilterV2> $Filters
  * @property list<string>|null $Groupings
@@ -20,8 +21,9 @@ class GetMetricDataV2Request extends Request
     /**
      * @param array{
      *     ResourceArn: string,
-     *     StartTime: \Aws\Api\DateTimeResult,
-     *     EndTime: \Aws\Api\DateTimeResult,
+     *     StartTime?: \Aws\Api\DateTimeResult|null,
+     *     EndTime?: \Aws\Api\DateTimeResult|null,
+     *     SnapshotTimes?: list<\Aws\Api\DateTimeResult>|null,
      *     Interval?: Shapes\IntervalDetails|null,
      *     Filters: list<Shapes\FilterV2>,
      *     Groupings?: list<string>|null,

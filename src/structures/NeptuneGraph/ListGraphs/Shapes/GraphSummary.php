@@ -15,7 +15,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property int<0, 2>|null $replicaCount
  * @property string|null $kmsKeyIdentifier
  * @property bool|null $deletionProtection
- * @property ComputeConfiguration|null $computeConfiguration
+ * @property ComputeConfiguration $computeConfiguration
  */
 class GraphSummary extends Shape
 {
@@ -31,7 +31,7 @@ class GraphSummary extends Shape
      *     replicaCount?: int<0, 2>|null,
      *     kmsKeyIdentifier?: string|null,
      *     deletionProtection?: bool|null,
-     *     computeConfiguration?: ComputeConfiguration|null
+     *     computeConfiguration: ComputeConfiguration
      * } $args
      */
     public function __construct(array $args)

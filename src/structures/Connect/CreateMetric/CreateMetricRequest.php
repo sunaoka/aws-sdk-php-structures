@@ -10,6 +10,8 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\MetricCalculation $MetricCalculation
  * @property 'INTEGER'|'DOUBLE'|'PERCENT'|'SECONDS' $Unit
  * @property 'PUBLISHED'|'SAVED'|null $Status
+ * @property list<Shapes\RelatedEventSource>|null $RelatedEventSources
+ * @property string|null $PrimaryEventSource
  * @property string|null $ClientToken
  * @property string|null $Description
  * @property 'POSITIVE'|'NEGATIVE'|'NEUTRAL'|null $PositiveTrendIndicator
@@ -24,6 +26,8 @@ class CreateMetricRequest extends Request
      *     MetricCalculation: Shapes\MetricCalculation,
      *     Unit: 'INTEGER'|'DOUBLE'|'PERCENT'|'SECONDS',
      *     Status?: 'PUBLISHED'|'SAVED'|null,
+     *     RelatedEventSources?: list<Shapes\RelatedEventSource>|null,
+     *     PrimaryEventSource?: string|null,
      *     ClientToken?: string|null,
      *     Description?: string|null,
      *     PositiveTrendIndicator?: 'POSITIVE'|'NEGATIVE'|'NEUTRAL'|null,

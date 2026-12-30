@@ -13,7 +13,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property int<0, 2>|null $replicaCount
  * @property bool|null $deletionProtection
  * @property int<1, 24576>|null $provisionedMemory
- * @property Shapes\ComputeConfiguration|null $computeConfiguration
+ * @property Shapes\ComputeConfiguration $computeConfiguration
  */
 class CreateGraphRequest extends Request
 {
@@ -27,7 +27,7 @@ class CreateGraphRequest extends Request
      *     replicaCount?: int<0, 2>|null,
      *     deletionProtection?: bool|null,
      *     provisionedMemory?: int<1, 24576>|null,
-     *     computeConfiguration?: Shapes\ComputeConfiguration|null
+     *     computeConfiguration: Shapes\ComputeConfiguration
      * } $args
      */
     public function __construct(array $args)

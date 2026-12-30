@@ -12,7 +12,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $statusReason
  * @property \Aws\Api\DateTimeResult|null $createTime
  * @property int<1, 24576>|null $provisionedMemory
- * @property Shapes\ComputeConfiguration|null $computeConfiguration
+ * @property Shapes\ComputeConfiguration $computeConfiguration
  * @property string|null $endpoint
  * @property bool|null $publicConnectivity
  * @property Shapes\VectorSearchConfiguration|null $vectorSearchConfiguration

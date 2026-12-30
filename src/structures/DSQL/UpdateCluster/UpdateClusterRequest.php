@@ -12,6 +12,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property Shapes\MultiRegionProperties|null $multiRegionProperties
  * @property int<0, 35>|null $recoveryPeriodInDays
  * @property list<Shapes\MetricGroupRequest>|null $metricGroups
+ * @property list<Shapes\VersionEntryRequest>|null $versions
  */
 class UpdateClusterRequest extends Request
 {
@@ -23,7 +24,8 @@ class UpdateClusterRequest extends Request
      *     clientToken?: string|null,
      *     multiRegionProperties?: Shapes\MultiRegionProperties|null,
      *     recoveryPeriodInDays?: int<0, 35>|null,
-     *     metricGroups?: list<Shapes\MetricGroupRequest>|null
+     *     metricGroups?: list<Shapes\MetricGroupRequest>|null,
+     *     versions?: list<Shapes\VersionEntryRequest>|null
      * } $args
      */
     public function __construct(array $args)

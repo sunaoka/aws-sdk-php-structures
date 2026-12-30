@@ -25,6 +25,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property bool $SupportsPreaggregateCalculation
  * @property bool $SupportsCustomCalculation
  * @property string|null $PrimaryEventSource
+ * @property list<RelatedEventSource>|null $RelatedEventSources
  * @property string|null $PrimaryEventSourceEffectiveTimestampType
  * @property \Aws\Api\DateTimeResult|null $CreatedTime
  * @property CreatedByInfo|null $CreatedUser
@@ -57,6 +58,7 @@ class MetricDefinition extends Shape
      *     SupportsPreaggregateCalculation: bool,
      *     SupportsCustomCalculation: bool,
      *     PrimaryEventSource?: string|null,
+     *     RelatedEventSources?: list<RelatedEventSource>|null,
      *     PrimaryEventSourceEffectiveTimestampType?: string|null,
      *     CreatedTime?: \Aws\Api\DateTimeResult|null,
      *     CreatedUser?: CreatedByInfo|null,

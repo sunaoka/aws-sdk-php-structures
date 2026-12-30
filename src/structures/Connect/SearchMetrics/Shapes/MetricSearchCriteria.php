@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property list<MetricSearchCriteria>|null $AndConditions
  * @property StringCondition|null $StringCondition
  * @property BooleanCondition|null $BooleanCondition
+ * @property DateTimeCondition|null $DateTimeCondition
  */
 class MetricSearchCriteria extends Shape
 {
@@ -17,7 +18,8 @@ class MetricSearchCriteria extends Shape
      *     OrConditions?: list<MetricSearchCriteria>|null,
      *     AndConditions?: list<MetricSearchCriteria>|null,
      *     StringCondition?: StringCondition|null,
-     *     BooleanCondition?: BooleanCondition|null
+     *     BooleanCondition?: BooleanCondition|null,
+     *     DateTimeCondition?: DateTimeCondition|null
      * } $args
      */
     public function __construct(array $args = [])

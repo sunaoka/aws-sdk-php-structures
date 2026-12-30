@@ -13,6 +13,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property Scte|null $Scte
  * @property Encryption|null $Encryption
  * @property 'PASSTHROUGH'|'REBASED_TO_CHANNEL_START'|null $OutputTimestampMode
+ * @property TsId3Configuration|null $TsId3Configuration
  */
 class Segment extends Shape
 {
@@ -25,7 +26,8 @@ class Segment extends Shape
      *     TsIncludeDvbSubtitles?: bool|null,
      *     Scte?: Scte|null,
      *     Encryption?: Encryption|null,
-     *     OutputTimestampMode?: 'PASSTHROUGH'|'REBASED_TO_CHANNEL_START'|null
+     *     OutputTimestampMode?: 'PASSTHROUGH'|'REBASED_TO_CHANNEL_START'|null,
+     *     TsId3Configuration?: TsId3Configuration|null
      * } $args
      */
     public function __construct(array $args = [])
