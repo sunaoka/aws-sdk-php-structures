@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property string|null $HubDisplayName
  * @property list<string>|null $HubSearchKeywords
  * @property Shapes\HubS3StorageConfig|null $S3StorageConfig
+ * @property Shapes\HubSecurityConfig|null $SecurityConfig
  * @property list<Shapes\Tag>|null $Tags
  */
 class CreateHubRequest extends Request
@@ -21,6 +22,7 @@ class CreateHubRequest extends Request
      *     HubDisplayName?: string|null,
      *     HubSearchKeywords?: list<string>|null,
      *     S3StorageConfig?: Shapes\HubS3StorageConfig|null,
+     *     SecurityConfig?: Shapes\HubSecurityConfig|null,
      *     Tags?: list<Shapes\Tag>|null
      * } $args
      */

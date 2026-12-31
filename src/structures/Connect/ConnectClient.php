@@ -309,6 +309,7 @@ class ConnectClient extends \Aws\Connect\ConnectClient
     use SearchRoutingProfiles\SearchRoutingProfilesTrait;
     use SearchRules\SearchRulesTrait;
     use SearchSecurityProfiles\SearchSecurityProfilesTrait;
+    use SearchTaskTemplates\SearchTaskTemplatesTrait;
     use SearchTestCases\SearchTestCasesTrait;
     use SearchUserHierarchyGroups\SearchUserHierarchyGroupsTrait;
     use SearchUsers\SearchUsersTrait;

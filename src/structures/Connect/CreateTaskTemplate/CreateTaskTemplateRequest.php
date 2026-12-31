@@ -16,6 +16,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property 'ACTIVE'|'INACTIVE'|null $Status
  * @property list<Shapes\TaskTemplateField> $Fields
  * @property string|null $ClientToken
+ * @property array<string, string>|null $Tags
  */
 class CreateTaskTemplateRequest extends Request
 {
@@ -31,7 +32,8 @@ class CreateTaskTemplateRequest extends Request
      *     Defaults?: Shapes\TaskTemplateDefaults|null,
      *     Status?: 'ACTIVE'|'INACTIVE'|null,
      *     Fields: list<Shapes\TaskTemplateField>,
-     *     ClientToken?: string|null
+     *     ClientToken?: string|null,
+     *     Tags?: array<string, string>|null
      * } $args
      */
     public function __construct(array $args)

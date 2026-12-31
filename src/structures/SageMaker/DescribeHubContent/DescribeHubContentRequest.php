@@ -9,6 +9,7 @@ use Sunaoka\Aws\Structures\Request;
  * @property 'Model'|'Notebook'|'ModelReference'|'DataSet'|'JsonDoc' $HubContentType
  * @property string $HubContentName
  * @property string|null $HubContentVersion
+ * @property 'AllData'|'MetadataOnly'|null $IncludedData
  */
 class DescribeHubContentRequest extends Request
 {
@@ -17,7 +18,8 @@ class DescribeHubContentRequest extends Request
      *     HubName: string,
      *     HubContentType: 'Model'|'Notebook'|'ModelReference'|'DataSet'|'JsonDoc',
      *     HubContentName: string,
-     *     HubContentVersion?: string|null
+     *     HubContentVersion?: string|null,
+     *     IncludedData?: 'AllData'|'MetadataOnly'|null
      * } $args
      */
     public function __construct(array $args)

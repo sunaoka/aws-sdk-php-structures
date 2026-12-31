@@ -11,6 +11,7 @@ use Sunaoka\Aws\Structures\Response;
  * @property string|null $HubDescription
  * @property list<string>|null $HubSearchKeywords
  * @property Shapes\HubS3StorageConfig|null $S3StorageConfig
+ * @property Shapes\HubSecurityConfig|null $SecurityConfig
  * @property 'InService'|'Creating'|'Updating'|'Deleting'|'CreateFailed'|'UpdateFailed'|'DeleteFailed' $HubStatus
  * @property string|null $FailureReason
  * @property \Aws\Api\DateTimeResult $CreationTime

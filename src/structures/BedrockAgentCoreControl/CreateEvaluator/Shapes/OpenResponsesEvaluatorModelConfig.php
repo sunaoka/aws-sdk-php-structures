@@ -10,6 +10,7 @@ use Sunaoka\Aws\Structures\Shape;
  * @property float|null $temperature
  * @property float|null $topP
  * @property ReasoningConfiguration|null $reasoning
+ * @property PromptCachingConfiguration|null $promptCachingConfig
  */
 class OpenResponsesEvaluatorModelConfig extends Shape
 {
@@ -19,7 +20,8 @@ class OpenResponsesEvaluatorModelConfig extends Shape
      *     maxOutputTokens?: int<1, max>|null,
      *     temperature?: float|null,
      *     topP?: float|null,
-     *     reasoning?: ReasoningConfiguration|null
+     *     reasoning?: ReasoningConfiguration|null,
+     *     promptCachingConfig?: PromptCachingConfiguration|null
      * } $args
      */
     public function __construct(array $args)

@@ -7,8 +7,8 @@ use Sunaoka\Aws\Structures\Shape;
 /**
  * @property string|null $tagKey
  * @property string|null $tagValue
- * @property 'STARTS_WITH'|'CONTAINS'|'EXACT'|null $tagKeyComparisonType
- * @property 'STARTS_WITH'|'CONTAINS'|'EXACT'|null $tagValueComparisonType
+ * @property 'STARTS_WITH'|'CONTAINS'|'EXACT'|'RELEVANCE'|null $tagKeyComparisonType
+ * @property 'STARTS_WITH'|'CONTAINS'|'EXACT'|'RELEVANCE'|null $tagValueComparisonType
  */
 class TagSearchCondition extends Shape
 {
@@ -16,8 +16,8 @@ class TagSearchCondition extends Shape
      * @param array{
      *     tagKey?: string|null,
      *     tagValue?: string|null,
-     *     tagKeyComparisonType?: 'STARTS_WITH'|'CONTAINS'|'EXACT'|null,
-     *     tagValueComparisonType?: 'STARTS_WITH'|'CONTAINS'|'EXACT'|null
+     *     tagKeyComparisonType?: 'STARTS_WITH'|'CONTAINS'|'EXACT'|'RELEVANCE'|null,
+     *     tagValueComparisonType?: 'STARTS_WITH'|'CONTAINS'|'EXACT'|'RELEVANCE'|null
      * } $args
      */
     public function __construct(array $args = [])
